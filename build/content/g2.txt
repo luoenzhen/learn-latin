@@ -1,0 +1,257 @@
+@2|Third declension: rex, regis|The largest family of nouns
+The nominative varies, so always take the stem from the genitive: *rex, **reg**is*; *pax, **pac**is*; *homo, **homin**is*; *caro, **carn**is*.
+|Case|Singular|Plural
+|Nom.|rex|reg*ēs*
+|Gen.|reg*is*|reg*um*
+|Dat.|reg*ī*|reg*ibus*
+|Acc.|reg*em*|reg*ēs*
+|Abl.|reg*e*|reg*ibus*
+These nouns may be masculine, feminine or neuter. Nouns in *-tas* (*veritas, veritatis*), *-tio* (*oratio, orationis*) and *-tudo* (*multitudo, multitudinis*) are feminine and very common. Nouns in *-or* (*timor, timoris*) are mostly masculine.
+When you meet an unknown form such as *carnem*, take off the ending, then ask which nominative could give *carn-*.
+> Gloria in altissimis Deo, et in terra pax hominibus bonae voluntatis. = Glory to God in the highest; and on earth peace to men of good will. (Lc 2:14)
+> Quid est veritas ? = What is truth? (Jo 18:38)
+? *hominibus* | of men | *to men, or by men | men (object) :: -ibus is dative and ablative plural.
+? *carnis* comes from | carnus | carna | *caro :: caro, carnis: flesh.
+? *regem* is | *accusative singular | genitive plural | ablative singular :: -em marks the object.
+
+@2|Third declension: neuters and i-stems|nomen, corpus, mare, finis
+Neuters keep the two neuter rules: nominative and accusative alike, plural in -a.
+|Case|Singular|Plural|Singular|Plural
+|Nom.|nomen|nomin*a*|mare|mar*ia*
+|Gen.|nomin*is*|nomin*um*|mar*is*|mar*ium*
+|Dat.|nomin*ī*|nomin*ibus*|mar*ī*|mar*ibus*
+|Acc.|nomen|nomin*a*|mare|mar*ia*
+|Abl.|nomin*e*|nomin*ibus*|mar*ī*|mar*ibus*
+Common neuters: *corpus, corporis* body; *opus, operis* work; *tempus, temporis* time; *caput, capitis* head; *cor, cordis* heart; *os, oris* mouth; *lumen, luminis* light.
+Another group, the i-stems, has the genitive plural in **-ium**: *finis, finium*; *gens, gentium*; *mons, montium*; *nox, noctium*.
+> Benedictus qui venit in nomine Domini. = Blessed is he that cometh in the name of the Lord. (Mt 21:9)
+> Lumen ad revelationem gentium. = A light to the revelation of the Gentiles. (Lc 2:32)
+? *corpora* is | *plural of *corpus* | singular feminine | ablative :: Neuter plural in -a.
+? In *opus fecit*, *opus* is | subject | *object | genitive :: “He did a work”. Neuter accusative equals nominative.
+? “of the nations” | gentum | gentis | *gentium :: *gens* has -ium.
+
+@2|The dative|To, for, and the verbs that need it
+|Declension|Singular|Plural
+|1st|-ae|-is
+|2nd|-o|-is
+|3rd|-i|-ibus
+|4th|-ui|-ibus
+|5th|-ei|-ebus
+The dative names the person who receives or benefits: *da mihi*, “give me”; *dixit eis*, “he said to them”.
+With *esse* it shows possession: *nomen illi erat Joannes*, “his name was John” (a name was to him).
+Many verbs take a dative where English has a plain object: *credo* believe, *servio* serve, *noceo* harm, *parco* spare, *placeo* please, *oboedio* obey, *resisto* resist, *impero* command.
+In the Bible you will also see *ad* + accusative with verbs of speaking: *dixit ad eum* = *dixit ei*.
+> Panem nostrum quotidianum da nobis hodie. = Give us this day our daily bread. (Lc 11:3)
+> Nemo potest duobus dominis servire. = No man can serve two masters. (Mt 6:24)
+? *dixit illi* | *he said to him | he said that | those said :: *illi* is dative singular.
+? *Crede mihi* literally uses | the accusative | *the dative | the genitive :: *credo* takes the dative.
+? *est mihi filius* | I am a son | *I have a son | he is my son :: Dative of possession.
+
+@2|The ablative|By, with, from, in
+|Declension|Singular|Plural
+|1st|-ā|-is
+|2nd|-ō|-is
+|3rd|-e or -ī|-ibus
+|4th|-ū|-ibus
+|5th|-ē|-ebus
+Without a preposition the ablative can mean:
+|Use|Example|Meaning
+|instrument|*verbo sanavit*|he healed with a word
+|manner|*magna voce*|in a loud voice
+|time when|*tertia die*|on the third day
+|cause|*timore*|out of fear
+|comparison|*major me*|greater than I
+|respect|*nomine Zachaeus*|Zacchaeus by name
+With a passive verb, the person who acts has *a* or *ab*: *a Deo missus*, “sent by God”. A thing has the plain ablative.
+A few deponent verbs take the ablative: *utor* use, *fruor* enjoy, *vescor* eat. So does *dignus*, worthy of.
+> Tertia die resurget. = The third day he shall rise again. (Mt 20:19)
+> Et clamans voce magna Jesus ait. = And Jesus crying with a loud voice, said. (Lc 23:46)
+? *illo tempore* | of that time | *at that time | that time (object) :: Ablative of time when.
+? *a rege* with a passive verb | *by the king | to the king | the king’s :: *a, ab* + ablative names the doer.
+? *major patre* | the father’s elder | *greater than the father | a great father :: Ablative of comparison.
+
+@2|The imperfect|What was going on
+The imperfect describes background, habit or repeated action. Its sign is **-ba-**.
+|Person|amo|habeo|dico|audio
+|I|amabam|habebam|dicebam|audiebam
+|you|amabas|habebas|dicebas|audiebas
+|he, she|amabat|habebat|dicebat|audiebat
+|we|amabamus|habebamus|dicebamus|audiebamus
+|you all|amabatis|habebatis|dicebatis|audiebatis
+|they|amabant|habebant|dicebant|audiebant
+*Docebat eos* may be “he was teaching them”, “he used to teach them” or “he began to teach them”. The perfect *docuit eos* just says “he taught them”.
+The Vulgate also builds it with *erat* and a participle: *erat docens*, “he was teaching”.
+> Spiritus Dei ferebatur super aquas. = The spirit of God moved over the waters. (Gn 1:2)
+> Et docebat eos in parabolis multa. = And he taught them many things in parables. (Mc 4:2)
+? *dicebant* | they said once | *they were saying | they will say :: -ba- marks the imperfect.
+? *erat docens* | *he was teaching | he is taught | he taught :: *erat* + present participle.
+? The sign of the imperfect is | -bi- | *-ba- | -vi- :: -bi- belongs to the future.
+
+@2|The future|Two different patterns
+The first and second families use **-bo, -bi-, -bu-**. The third and fourth use **-am, -es, -et**.
+|Person|amo|habeo|dico|audio
+|I|amabo|habebo|dicam|audiam
+|you|amabis|habebis|dices|audies
+|he, she|amabit|habebit|dicet|audiet
+|we|amabimus|habebimus|dicemus|audiemus
+|you all|amabitis|habebitis|dicetis|audietis
+|they|amabunt|habebunt|dicent|audient
+Compare *dicit* (he says) with *dicet* (he will say), and *habet* (he has, second family) with *dicet* (he will say, third family). You must know the family of the verb.
+The commandments use the future as an order: *non occides*, “you shall not kill”.
+> Diliges Dominum Deum tuum ex toto corde tuo. = Thou shalt love the Lord thy God with thy whole heart. (Mt 22:37)
+> Caelum et terra transibunt, verba autem mea non praeteribunt. = Heaven and earth shall pass, but my words shall not pass. (Mt 24:35)
+? *mittet* (from *mitto, mittere*) | he sends | *he will send | he sent :: Third family: -et is future.
+? *videbit* | he saw | he was seeing | *he will see :: -bi- is future.
+? *Non furtum facies* is | a question | *a command | a wish :: Future used as an order: “you shall not steal”.
+
+@2|This and that|is, hic, ille, iste, ipse
+|Case|is (sing. m f n)|hic (sing. m f n)|ille (sing. m f n)
+|Nom.|is, ea, id|hic, haec, hoc|ille, illa, illud
+|Gen.|ejus|hujus|illius
+|Dat.|ei|huic|illi
+|Acc.|eum, eam, id|hunc, hanc, hoc|illum, illam, illud
+|Abl.|eo, ea, eo|hoc, hac, hoc|illo, illa, illo
+All of them share the genitive in **-ius** (or -jus) and the dative in **-i**, for all three genders. The plurals mostly follow *bonus*: *ii, eorum, eis, eos*; *hi, horum, his, hos*; *illi, illorum, illis, illos*.
+*Hic* is “this, here”; *ille* “that, over there”; *iste* “that of yours”, though in the Vulgate it often just means “this”. *Is* is the plain “he, she, it”. *Ipse* is “himself”: *ipse dixit*, “he himself said it”; later Latin uses it simply for “he”.
+From *ille* come *il, el, le, la* in the modern Romance languages.
+> Hic est Filius meus dilectus. = This is my beloved Son. (Mt 3:17)
+> Hoc est corpus meum. = This is my body. (Mt 26:26)
+? *ejus* | to him | *his, her, its | him :: Genitive singular of *is*.
+? *haec dixit* | *he said these things | she said | this woman said it to him :: *haec* can be neuter plural.
+? *dedit illi* | those gave | he gave that | *he gave to him or her :: *illi* is dative singular here.
+
+@2|Who and which|The relative qui, quae, quod
+|Case|Singular (m f n)|Plural (m f n)
+|Nom.|qui, quae, quod|qui, quae, quae
+|Gen.|cujus|quorum, quarum, quorum
+|Dat.|cui|quibus
+|Acc.|quem, quam, quod|quos, quas, quae
+|Abl.|quo, qua, quo|quibus
+The relative takes its **gender and number** from the word it refers to, and its **case** from its job in its own clause: *vir quem vidi*, “the man whom I saw”. *Quem* is masculine singular because of *vir*, and accusative because it is the object of *vidi*.
+The word referred to may be missing: *qui credit* means “he who believes”.
+At the start of a sentence, *qui* often just means “and he” or “but he”: *Qui dixit eis…*, “And he said to them…”
+> Qui habet aures audiendi, audiat. = He that hath ears to hear, let him hear. (Mt 11:15)
+> Lapidem, quem reprobaverunt aedificantes, hic factus est in caput anguli. = The stone which the builders rejected, the same is become the head of the corner. (Mt 21:42)
+? *mulier quam vidisti*: *quam* is | subject of *vidisti* | *object of *vidisti* | possessive :: “the woman whom you saw”.
+? *Qui manet in me* | who remains in me? | *he who remains in me | they remain in me :: The “he” is understood.
+? *cujus* | to whom | *whose | by whom :: Genitive.
+
+@2|Asking questions|quis, quid, num, nonne, -ne
+|Word|Meaning
+|quis? quid?|who? what?
+|quid? quare? cur?|why?
+|ubi? unde? quo?|where? from where? to where?
+|quando? quomodo? quantus? quot?|when? how? how big? how many?
+A yes-or-no question may have no marker at all, or one of these:
+|Marker|What the speaker expects
+|-ne (on the first word)|no expectation
+|nonne|“yes”
+|num, numquid|“no”
+The Vulgate also uses *si* for “whether”: *interrogavit si…*
+*Quis* has the same forms as *qui* apart from *quis* and *quid*. After *si, nisi, ne, num*, it means “anyone”: *si quis*, “if anyone”.
+> Quem dicunt homines esse Filium hominis ? = Whom do men say that the Son of man is? (Mt 16:13)
+> Num custos fratris mei sum ego ? = Am I my brother’s keeper? (Gn 4:9)
+? *Nonne* expects the answer | *yes | no | either :: “Surely …?”
+? *si quis* | if who | *if anyone | whoever he is :: After *si*, *quis* is indefinite.
+? *Unde venis?* | Where are you? | Where are you going? | *Where do you come from? :: *unde* is “from where”.
+
+@2|Commands|The imperative, noli, and calling someone
+|Family|To one person|To several
+|1|ama|amate
+|2|habe|habete
+|3|mitte|mittite
+|4|audi|audite
+Four common verbs lose their -e: *dic* say, *duc* lead, *fac* do, *fer* bring.
+“Do not” is *noli* (one) or *nolite* (several) with the infinitive: *noli timere*, “do not be afraid”. You will also meet *ne* with the subjunctive: *ne timeas*.
+Commands often come with a vocative: *Lazare, veni foras*.
+> Surge, et ambula. = Arise, and walk. (Lc 5:23)
+> Nolite judicare, ut non judicemini. = Judge not, that you may not be judged. (Mt 7:1)
+> Venite ad me omnes qui laboratis. = Come to me, all you that labour. (Mt 11:28)
+? *Nolite timere* | they do not fear | *do not be afraid (to several) | I do not want to fear :: *nolite* + infinitive.
+? *Audite* | he hears | hear! (to one) | *hear! (to several) :: -te is plural.
+? “Say!” to one person | dice | *dic | dicis :: One of the four short forms.
+
+@2|The infinitive, and possum, volo, nolo|To be able, to want
+The infinitive is the “to …” form: *amare, habere, dicere, audire, esse*. It is the second form in the dictionary.
+|Person|possum can|volo want|nolo not want
+|I|possum|volo|nolo
+|you|potes|vis|non vis
+|he, she|potest|vult|non vult
+|we|possumus|volumus|nolumus
+|you all|potestis|vultis|non vultis
+|they|possunt|volunt|nolunt
+*Possum* is *pot-* + *sum*, so it follows *sum* in every tense: *poteram* I could, *potero* I will be able, *potui* I was able.
+Other verbs that take an infinitive: *debeo* ought, *coepi* began, *incipio* begin, *soleo* be used to, *jubeo* order. The Vulgate also uses it for purpose: *venit quaerere*, “he came to look for”.
+> Si vis, potes me mundare. = If thou wilt, thou canst make me clean. (Mt 8:2)
+> Non veni pacem mittere, sed gladium. = I came not to send peace, but the sword. (Mt 10:34)
+? *vult* | I want | you want | *he wants :: volo, vis, vult.
+? *non poterant* | they cannot | *they could not | they will not be able :: *pot-* + *erant*.
+? *coepit docere* | *he began to teach | he taught | he will teach :: *coepi* + infinitive.
+
+@2|Irregular verbs: eo, fero, fio|To go, to carry, to become
+|Person|eo go|fero carry|fio become
+|I|eo|fero|fio
+|you|is|fers|fis
+|he, she|it|fert|fit
+|we|imus|ferimus|fimus
+|you all|itis|fertis|fitis
+|they|eunt|ferunt|fiunt
+|Perfect|ii, ivi|tuli|factus sum
+|Infinitive|ire|ferre|fieri
+Their compounds are everywhere: *exeo* go out, *introeo* go in, *transeo* pass, *redeo* return, *pereo* perish; *offero* offer, *aufero* take away, *refero* bring back. The forms of *fero* come from three stems: *fero, tuli, latum*, so *abstulit* belongs to *aufero* and *oblatus* to *offero*.
+*Fio* serves as the passive of *facio*: *fiat*, “let it be made”; *factum est*, “it was made, it happened”.
+> Fiat voluntas tua, sicut in caelo et in terra. = Thy will be done on earth as it is in heaven. (Mt 6:10)
+> Dominus dedit, Dominus abstulit. = The Lord gave, and the Lord hath taken away. (Job 1:21)
+? *exiit* | he goes out | *he went out | he will go out :: Perfect of *exeo*, with -ii-.
+? *abstulit* comes from | absto | *aufero | absum :: aufero, auferre, abstuli, ablatum.
+? *fit* | *it becomes, it is made | he makes | he did :: *fio* is the passive of *facio*.
+
+@2|Fourth and fifth declensions|manus and dies
+|Case|manus sing.|manus pl.|dies sing.|dies pl.
+|Nom.|man*us*|man*ūs*|di*ēs*|di*ēs*
+|Gen.|man*ūs*|man*uum*|di*ēī*|di*ērum*
+|Dat.|man*uī*|man*ibus*|di*ēī*|di*ēbus*
+|Acc.|man*um*|man*ūs*|di*em*|di*ēs*
+|Abl.|man*ū*|man*ibus*|di*ē*|di*ēbus*
+Fourth-declension nouns are mostly masculine: *spiritus* spirit, *fructus* fruit, *exercitus* army, *vultus* face. *Manus* (hand) and *domus* (house) are feminine.
+The form *spiritus* can be nominative singular, genitive singular, nominative plural or accusative plural. Read the words around it.
+The fifth declension is small but common: *dies* day, *fides* faith, *spes* hope, *res* thing, *facies* face.
+> In manus tuas commendo spiritum meum. = Into thy hands I commend my spirit. (Lc 23:46)
+> Filia, fides tua salvam te fecit : vade in pace. = Daughter, thy faith hath made thee whole; go thy way in peace. (Lc 8:48)
+? *fructus ventris tui*: *fructus* follows | the second declension | *the fourth declension | the third declension :: fructus, fructus: fruit.
+? *in diebus illis* | on that day | *in those days | of those days :: -ebus is ablative plural.
+? *manus* in *extendit manus* | subject | *object, “hands” | genitive :: Accusative plural: “he stretched out his hands”.
+
+@2|Third-declension adjectives|omnis, fortis, felix
+|Case|m. and f.|neuter|plural m. f.|plural n.
+|Nom.|omn*is*|omn*e*|omn*ēs*|omn*ia*
+|Gen.|omn*is*|omn*is*|omn*ium*|omn*ium*
+|Dat.|omn*ī*|omn*ī*|omn*ibus*|omn*ibus*
+|Acc.|omn*em*|omn*e*|omn*ēs*|omn*ia*
+|Abl.|omn*ī*|omn*ī*|omn*ibus*|omn*ibus*
+They differ from nouns in three places: ablative singular **-i**, neuter plural **-ia**, genitive plural **-ium**.
+Some have three forms in the nominative (*acer, acris, acre*), and some have one for all genders (*felix, sapiens, potens*, genitive *felicis, sapientis, potentis*).
+*Omnis* in the singular means “every”; in the plural, “all”. *Omnia* is “all things, everything”.
+> Omnia per ipsum facta sunt. = All things were made by him. (Jo 1:3)
+> Omnis arbor bona fructus bonos facit. = Every good tree bringeth forth good fruit. (Mt 7:17)
+? *omnia vidit* | everyone saw | *he saw everything | he saw every woman :: Neuter plural.
+? *cum omni populo*: *omni* is | dative | *ablative | genitive :: After *cum*; these adjectives have ablative -i.
+? *omnis homo* | all men | *every man | of every man :: Singular: “every”.
+
+@2|The perfect family|had done, will have done
+From the perfect stem (*amav-, dix-, fec-*) Latin builds two more tenses by adding forms of *sum*.
+|Person|Pluperfect: had …|Future perfect: will have …
+|I|dixeram|dixero
+|you|dixeras|dixeris
+|he, she|dixerat|dixerit
+|we|dixeramus|dixerimus
+|you all|dixeratis|dixeritis
+|they|dixerant|dixerint
+The future perfect is common after *si, cum, quicumque* where English uses a simple present: *si quis fecerit*, “if anyone does (will have done)”.
+Perfects in -vi- are often shortened: *amasti* for *amavisti*, *audierunt* for *audiverunt*, *nosti* for *novisti*.
+*Novi* (I know), *odi* (I hate), *memini* (I remember) are perfect in form but present in meaning.
+> Et requievit die septimo ab universo opere quod patrarat. = And he rested on the seventh day from all his work which he had done. (Gn 2:2)
+> Qui crediderit, et baptizatus fuerit, salvus erit. = He that believeth and is baptized, shall be saved. (Mc 16:16)
+? *venerat* | he came | *he had come | he will have come :: Perfect stem + *erat*.
+? *si dixeris* is best translated | *if you say | if you were saying | if you had said :: Future perfect after *si*.
+? *novi* | I am new | I knew once | *I know :: Perfect form, present meaning.

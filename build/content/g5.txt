@@ -1,0 +1,158 @@
+@5|Dante’s spelling|terre, celum, michi, phylosophia
+Medieval scribes wrote as they spoke. The words are the ones you know in slightly different clothes.
+|Medieval|Standard|Rule
+|terre, que, hec, celum|terrae, quae, haec, caelum|ae and oe become e
+|michi, nichil|mihi, nihil|h written ch
+|gratia, gracia|gratia|ti and ci mix
+|phylosophia, ymo|philosophia, immo|y for i
+|nunquam, tanquam, nanque|numquam, tamquam, namque|n before q
+|hii, hiis|hi, his|double i
+|dampnum, sompnus|damnum, somnus|an extra p
+|actendo, permicto|attendo, permitto|ct for tt
+|habundantia, honus|abundantia, onus|an extra h
+The first rule matters most. **-e** at the end of a first-declension word may stand for -ae: *vite* = *vitae*, *humane nature* = *humanae naturae*. And *que* standing alone is usually *quae*, “which”.
+> Est et inde alia locutio secundaria nobis, quam Romani gramaticam vocaverunt. = There is also another kind of speech, second for us, which the Romans called grammar. (De vulgari eloquentia 1.1.3)
+? *eterne glorie* is | an adverb | *aeternae gloriae, “of eternal glory” | “eternal glory” as object :: -e for -ae.
+? *que quidem* (alone, not attached) | and indeed | *which indeed | whom indeed :: *que* = *quae*.
+? *nichil* | *nothing | a name | snow :: *nihil*.
+
+@5|The long period|Finding the frame of Dante’s sentences
+Dante builds sentences like buildings: supporting clauses first, main verb late.
+**Example.** *Longe nanque ab offitio se esse non dubitet qui, publicis documentis imbutus, ad rem publicam aliquid afferre non curat.*
+|Piece|Job
+|*non dubitet*|main verb: let him not doubt
+|*se esse longe ab offitio*|what he should not doubt: that he is far from his duty
+|*qui … non curat*|who? the one who does not care
+|*aliquid afferre*|to do what? to contribute something
+|*ad rem publicam*|to the common good
+|*publicis documentis imbutus*|extra detail: steeped in public teaching
+Read once for the verbs only. Then read again and hang each phrase on its verb.
+Relatives at the start (*Quod si, Qui quidem, Que quidem*) link to the sentence before: translate “And if this”, “Now he”, “And these”.
+> Unde manifestum est quod pax universalis est optimum eorum que ad nostram beatitudinem ordinantur. = Hence it is clear that universal peace is the best of the things ordered towards our happiness. (Monarchia 1.4.2)
+? *Quod si ita est* | which if thus | *And if this is so | because if it is :: Linking relative.
+? In the example, *imbutus* agrees with | *offitio* | *the person in *qui* | *rem* :: Nominative masculine singular.
+? In a long sentence, start with | the adjectives | *the finite verbs | the last noun :: Verbs show the frame.
+
+@5|The language of argument|Scholastic signposts
+*Monarchia* and the *Questio* argue like a university debate. A few phrases carry the structure.
+|Phrase|Meaning
+|*utrum … an*|the question: whether … or
+|*videtur quod*|it seems that (often the view to be refuted)
+|*sed contra*|but against this
+|*respondeo, dicendum quod*|I answer that it must be said
+|*ad evidentiam sciendum est*|to make it clear, one must know
+|*maior, minor, conclusio*|the two premises and the conclusion
+|*ergo, igitur, quare, unde*|therefore, hence
+|*patet, constat, manifestum est*|it is clear
+|*per prius, per consequens*|first of all, in consequence
+|*simpliciter; secundum quid*|absolutely; in a certain respect
+|*genus, species, differentia*|class, kind, distinguishing mark
+|*potentia, actus*|potential, actuality
+|*instantia, instare*|an objection, to object
+|*tum quia … tum quia*|both because … and because
+These come from Aristotle through his Latin translators. Dante expects you to know them.
+> Solus eligit Deus, solus ipse confirmat, cum superiorem non habeat. = God alone chooses, he alone confirms, since he has no superior. (Monarchia 3.15.13)
+? *utrum* tells you that what follows is | a conclusion | *a question for debate | an example :: whether.
+? *sciendum est quod* | *one must know that | knowing which | it is known by :: Gerundive of necessity.
+? *patet* | he is patient | *it is clear | he suffers :: *pateo*, lie open.
+
+@5|Reported thought in Dante|quod beside the infinitive
+Dante uses both ways of saying “that”, sometimes in the same paragraph.
+|Pattern|Example
+|accusative + infinitive|*vulgarem locutionem appellamus eam qua …*; *dicimus illam esse*
+|*quod* + indicative|*dicimus quod prima fuit*
+|*quod* + subjunctive|someone else’s view
+|passive verb + infinitive|*videtur esse*: it seems to be; *dicitur fuisse*: is said to have been
+|participle + infinitive|*putantes se esse*
+With *videtur, dicitur, creditur* the subject stays nominative: *homo dicitur esse animal*, “man is said to be an animal”.
+*Quod* also means “the fact that” (*eo quod*, “because”; *ex hoc quod*, “from the fact that”; *preter quod*, “except that”).
+> Libri titulus est : Incipit Comedia Dantis Alagherii, florentini natione, non moribus. = The title of the book is: Here begins the Comedy of Dante Alighieri, a Florentine by birth, not by character. (Letter 13.28)
+? *homo dicitur esse mortalis*: *homo* is | *nominative, subject of *dicitur* | accusative | vocative :: Personal passive.
+? *eo quod* | in that place which | *because | by which :: Reason.
+? *videtur quod* | he sees that | *it seems that | it was seen by :: *videor*, seem.
+
+@5|Although, since, provided that|licet, cum, dum, dummodo
+|Word|With|Meaning
+|*licet, quamvis*|subjunctive|although
+|*quamquam, etsi, tametsi*|usually indicative|although
+|*cum*|subjunctive|since, when, although
+|*cum … tum*|indicative|both … and especially
+|*dum, donec*|indicative|while, until
+|*dum, dummodo, modo*|subjunctive|provided that
+|*quatenus*|subjunctive|so that (medieval)
+|*quin*|subjunctive|but that, without
+|*quominus*|subjunctive|from (doing)
+|*ut … ne, ne … quidem*|–|not even
+After *non dubito*, *quin* means “that”: *non dubito quin sit*, “I do not doubt that it is”.
+An opening *cum* in Dante usually gives a reason and is answered by the main verb much later. *Cum neminem ante nos … inveniamus … temptabimus*: “Since we find that no one before us … we shall try”.
+> Quod si ita est, quis erit qui humanum genus optime se habere non dicat ? = And if this is so, who will there be to deny that the human race is at its best? (Monarchia 1.12.7)
+? *licet divisa sit* | it is allowed to divide | *although it is divided | let it be divided :: *licet* + subjunctive.
+? *dummodo sequamur* | *provided that we follow | while we were following | until we follow :: Condition.
+? *cum* + subjunctive opening an argument | with | *since | whenever :: Reason.
+
+@5|“Must be said”|Gerundives and impersonal argument
+Philosophical Latin avoids “I”. It says *dicendum est*, “it must be said”.
+|Latin|Meaning
+|*sciendum est quod*|one must know that
+|*considerandum est*|we must consider
+|*ad hoc intelligendum*|to understand this
+|*in hac questione solvenda*|in solving this question
+|*tribus modis dici potest*|it can be said in three ways
+|*queritur, queri potest*|it is asked, one may ask
+|*itur, venitur, vivitur*|people go, come, live
+|*datur intelligi*|we are given to understand
+Dante’s defence of world peace ends with an impersonal: *ut … libere cum pace vivatur*, “that people may live freely and in peace”.
+> Ad has quidem beatitudines, velut ad diversas conclusiones, per diversa media venire oportet. = To these kinds of happiness, as to different conclusions, one must come by different means. (Monarchia 3.15.8)
+? *vivitur* | he is alive | *people live | he was lived :: Impersonal passive.
+? *ad veritatem inveniendam* | *to find the truth | having found the truth | the truth must be found :: *ad* + gerundive.
+? *dicendum quod* (with no *est*) | saying that | *it must be said that | said because :: *est* is often left out.
+
+@5|The high style of the Letters|Rhythm, metaphor and word order
+Dante’s letters are public speeches. Three habits make them harder than the treatises.
+**Word order as music.** Adjective and noun are pulled apart: *longa substiterunt suspiria*, “the long sighs stopped”. Match endings, not neighbours.
+**Sentence endings with a rhythm**, called the *cursus*:
+|Name|Shape|Example
+|planus|óo oóo|íllum dedúxit
+|tardus|óo oóoo|íre tentáverit
+|velox|óoo ooóo|hóminem recepístis
+**Biblical echo.** Dante speaks in the words of the Vulgate. *Super flumina confusionis deflevimus* repeats Psalm 136, *Super flumina Babylonis illic sedimus et flevimus*. The reading you did in the Bible stages now pays off.
+Greetings have a fixed form: the person addressed in the dative, the sender in the nominative, and no verb. *Domino Henrico … Dantes Alagherii … exul inmeritus*.
+> Non est hec via redeundi ad patriam, pater mi. = This is not the way to return to my homeland, father. (Letter 12.8)
+? In a letter’s opening line, the dative is | the sender | *the person addressed | the messenger :: “To …”
+? *nova spes Latio seculi melioris*: *melioris* goes with | spes | Latio | *seculi :: Both genitive singular.
+? *super flumina* recalls | *Psalm 136 | Genesis 1 | John 1 :: “By the rivers of Babylon”.
+
+@5|Reading verse|The hexameter of the Eclogues
+Dante’s eclogues use the metre of Virgil: six feet to a line. Each foot is **long short short** or **long long**, the fifth is usually long short short, and the sixth has two syllables.
+|Line|Victus amore sui, posito vix denique risu
+|Feet|Vīctŭs ă · mōrĕ sŭ · ī, pŏsĭ · tō vīx · dēnĭquĕ · rīsū
+A syllable is long if its vowel is long, if it has a diphthong, or if two consonants follow. A final vowel or -m drops before a vowel: *multum ille* is read *mult’ ille*.
+Verse separates words even more than the letters do. First collect the words that agree, then build the sentence.
+Poetic habits: plural for singular (*pascua*), simple verb for compound, *-que … -que* for “both … and”, dative for the doer.
+> Ridebam, Mopse; magis et magis ille premebat. = I was laughing, Mopsus; he pressed me more and more. (Eclogue 2)
+? The fifth foot of a hexameter is usually | long long | *long short short | short short :: A dactyl.
+? *multum ille* is read | mul-tum-il-le | *mult’ ille | multi ille :: -m drops before a vowel.
+? In verse, first match | neighbouring words | *words with agreeing endings | first and last words :: Agreement, not position.
+
+@5|From Latin to the Commedia|How your Latin opens Dante’s Italian
+The *Commedia* is in Italian, not Latin. But your Latin gives you most of its vocabulary, and the changes follow rules.
+|Latin|Italian|Change
+|medium|mezzo|final -m drops, u becomes o
+|vitam|vita|the noun usually comes from the accusative
+|noctem|notte|ct becomes tt
+|plenum|pieno|pl- becomes pi-
+|clarum|chiaro|cl- becomes chi-
+|flammam|fiamma|fl- becomes fi-
+|filium|figlio|li + vowel becomes gli
+|bonum|buono|stressed short o becomes uo
+|pedem|piede|stressed short e becomes ie
+|dictum|detto|short i becomes e
+|illum, illam|il, lo, la|“that” becomes “the”
+|cantare habeo|canterò|a new future: “I have to sing”
+|-tatem|-tà|*civitatem, città*
+Cases disappear, so Italian uses prepositions (*di, a, da*) and fixed word order instead. Verbs keep their personal endings: *amo, ami, ama, amiamo, amate, amano*.
+Try the opening of *Inferno* in the Dante readings. You will recognise more than you expect, but reading it fluently needs a course in Italian.
+> Et per hoc patet quod Comedia dicitur presens opus. = And from this it is clear why the present work is called a Comedy. (Letter 13.31)
+? Latin *noctem* gives Italian | *notte | noce | nocte :: ct becomes tt.
+? Italian *pieno* comes from | *pium* | *plenum | *penam* :: pl- becomes pi-.
+? Italian *la* comes from Latin | *lata* | ea | *illa :: “that” became “the”.

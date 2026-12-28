@@ -1,0 +1,133 @@
+@a1|1|Deus et mundus|God makes the world, in twelve short sentences
+Deus est. = God exists.
+Mundus non est. = The world does not exist.
+Deus lucem facit. = God makes light.
+Lux bona est. = The light is good.
+Deus caelum et terram facit. = God makes heaven and earth.
+Terra bona est, et aqua bona est. = The earth is good, and the water is good.
+Deus solem et lunam et stellas facit. = God makes the sun and the moon and the stars.
+Deus hominem facit. = God makes man.
+Homo non est solus. = The man is not alone.
+Deus et mulierem facit. = God makes a woman too.
+Vir et mulier in terra habitant. = The man and the woman live on the earth.
+Et vidit Deus quod omnia bona sunt. = And God saw that all things are good.
+? Who makes the light? | *God | the man | the sun
+? Where do the man and woman live? | in heaven | *on the earth | in the water
+@a2|1|Familia|A father, a mother and their children
+Abraham vir justus est. = Abraham is a just man.
+Uxor ejus Sara est. = His wife is Sarah.
+Sara pulchra et bona est. = Sarah is beautiful and good.
+Abraham multas oves habet, sed filium non habet. = Abraham has many sheep, but he does not have a son.
+Servi Abrahae in agris laborant. = Abraham’s servants work in the fields.
+Ancillae aquam portant. = The maidservants carry water.
+Deus dicit ad Abraham : “Filium habebis.” = God says to Abraham: “You will have a son.”
+Sara audit et ridet. = Sarah hears and laughs.
+Post annum Sara filium habet. = After a year Sarah has a son.
+Nomen filii est Isaac. = The name of the son is Isaac.
+Nunc pater et mater gaudent. = Now the father and mother rejoice.
+? What does Abraham lack at first? | sheep | servants | *a son
+? *Servi Abrahae* means | Abraham is a servant | *Abraham’s servants | servants for Abraham
+@a3|1|Pastor et ovis|The lost sheep, told simply
+Pastor centum oves habet. = A shepherd has a hundred sheep.
+Oves in monte sunt. = The sheep are on the mountain.
+Vespere pastor oves numerat. = In the evening the shepherd counts the sheep.
+Una ovis non est ibi. = One sheep is not there.
+Pastor oves ceteras relinquit et ovem unam quaerit. = The shepherd leaves the other sheep and looks for the one sheep.
+Per montes et per campos ambulat. = He walks through the mountains and through the fields.
+Clamat, et ovis vocem pastoris audit. = He shouts, and the sheep hears the shepherd’s voice.
+Pastor ovem invenit et in umeros suos ponit. = The shepherd finds the sheep and puts it on his shoulders.
+Domum venit, et amicos vocat. = He comes home, and calls his friends.
+“Gaudete mecum,” dicit, “quia ovem meam inveni.” = “Rejoice with me,” he says, “because I have found my sheep.”
+? What does the shepherd leave behind? | one sheep | *ninety-nine sheep | his friends
+? *Vocem pastoris audit*: who hears? | the shepherd | *the sheep | the friends
+@a4|1|In templo|A boy hears his name in the night
+Samuel puer in templo Domini dormiebat. = The boy Samuel was sleeping in the temple of the Lord.
+Heli sacerdos senex erat, et oculi ejus non videbant. = Eli the priest was old, and his eyes did not see.
+Dominus vocavit : “Samuel, Samuel !” = The Lord called: “Samuel, Samuel!”
+Puer surrexit et ad Heli venit. = The boy got up and came to Eli.
+“Ecce ego,” dixit, “vocavisti enim me.” = “Here I am,” he said, “for you called me.”
+Sacerdos respondit : “Non vocavi te, fili mi ; dormi.” = The priest answered: “I did not call you, my son; sleep.”
+Iterum Dominus vocavit, et iterum puer ad Heli venit. = Again the Lord called, and again the boy came to Eli.
+Tunc sacerdos intellexit quia Dominus puerum vocabat. = Then the priest understood that the Lord was calling the boy.
+“Vade,” inquit, “et dic : Loquere, Domine, quia audit servus tuus.” = “Go,” he said, “and say: Speak, Lord, for your servant is listening.”
+Et locutus est Dominus ad Samuel, et puer audivit. = And the Lord spoke to Samuel, and the boy heard.
+? Who was calling Samuel? | Eli | *the Lord | another boy
+? *intellexit quia* here means | he understood because | *he understood that | he understood who
+@a5|2|Duo fratres|Cain and Abel
+Adam et Eva duos filios habuerunt, Cain et Abel. = Adam and Eve had two sons, Cain and Abel.
+Cain agricola erat, Abel autem pastor ovium. = Cain was a farmer, but Abel was a shepherd of sheep.
+Ambo Domino munera obtulerunt. = Both offered gifts to the Lord.
+Cain fructus terrae dedit, Abel agnum optimum. = Cain gave the fruits of the earth, Abel his best lamb.
+Munus Abel placuit Domino, sed munus Cain non placuit ei. = Abel’s gift pleased the Lord, but Cain’s gift did not please him.
+Iratus est Cain, et facies ejus cecidit. = Cain was angry, and his face fell.
+Dixit fratri suo : “Eamus foras.” = He said to his brother: “Let us go outside.”
+Cum essent in agro, surrexit Cain contra fratrem suum et interfecit eum. = When they were in the field, Cain rose up against his brother and killed him.
+Et ait Dominus ad Cain : “Ubi est Abel frater tuus ?” = And the Lord said to Cain: “Where is Abel your brother?”
+Qui respondit : “Nescio. Num custos fratris mei sum ego ?” = He answered: “I do not know. Am I my brother’s keeper?”
+? *Munus Abel placuit Domino*: what case is *Domino*? | ablative | *dative | nominative
+? What was Abel’s work? | *keeping sheep | farming | selling fruit
+@a6|2|Pater et duo filii|The prodigal son, shortened
+Homo quidam habuit duos filios. = A certain man had two sons.
+Filius minor dixit patri : “Pater, da mihi partem meam.” = The younger son said to his father: “Father, give me my share.”
+Pater ei pecuniam dedit, et filius in regionem longinquam abiit. = The father gave him money, and the son went off to a distant country.
+Ibi omnia consumpsit, et facta est fames magna in terra illa. = There he used up everything, and there was a great famine in that land.
+Porcos pascebat, et nemo illi panem dabat. = He was feeding pigs, and no one gave him bread.
+Tunc dixit : “Quanti servi in domo patris mei panem habent, ego autem hic fame pereo !” = Then he said: “How many servants in my father’s house have bread, while I am dying of hunger here!”
+“Surgam, et ibo ad patrem meum.” = “I will get up and go to my father.”
+Cum adhuc longe esset, vidit illum pater, et cucurrit, et osculatus est eum. = While he was still far off, his father saw him, and ran, and kissed him.
+Filius dixit : “Pater, peccavi in caelum et coram te ; non sum dignus vocari filius tuus.” = The son said: “Father, I have sinned against heaven and before you; I am not worthy to be called your son.”
+Pater autem dixit servis : “Hic filius meus mortuus erat, et revixit ; perierat, et inventus est.” = But the father said to the servants: “This son of mine was dead, and has come back to life; he was lost, and is found.”
+? *perierat* means | he is lost | *he had been lost | he will be lost
+? What was the son doing when he decided to return? | *feeding pigs | selling bread | sleeping
+@a7|2|Mare et tempestas|A storm at sea
+Vespere Jesus et discipuli ejus navem ascenderunt. = In the evening Jesus and his disciples went aboard a boat.
+Mare tranquillum erat, et Jesus in navi dormiebat. = The sea was calm, and Jesus was sleeping in the boat.
+Subito ventus magnus surrexit, et fluctus in navem intrabant. = Suddenly a great wind rose, and the waves were coming into the boat.
+Discipuli timuerunt et eum excitaverunt. = The disciples were afraid and woke him.
+“Magister,” clamaverunt, “nonne vides quia perimus ?” = “Master,” they shouted, “don’t you see that we are perishing?”
+Ille surgens dixit vento et mari : “Tacete !” = He got up and said to the wind and the sea: “Be silent!”
+Et cessavit ventus, et facta est tranquillitas magna. = And the wind stopped, and there was a great calm.
+Tunc dixit eis : “Quid timetis ? Ubi est fides vestra ?” = Then he said to them: “Why are you afraid? Where is your faith?”
+Illi autem mirati sunt et inter se dicebant : “Quis est hic ?” = But they were amazed and said to one another: “Who is this?”
+“Nam venti et mare oboediunt ei.” = “For the winds and the sea obey him.”
+? *Nonne vides* expects the answer | *yes | no | neither
+? *oboediunt ei*: why is *ei* dative? | it is a place | *oboedio takes the dative | it is an object of motion
+@a8|2|Turris|The tower of Babel
+Olim omnes homines una lingua loquebantur. = Once all people spoke one language.
+Venerunt in campum magnum et ibi habitaverunt. = They came to a great plain and lived there.
+Dixerunt : “Venite, faciamus nobis civitatem et turrim altissimam.” = They said: “Come, let us make ourselves a city and a very high tower.”
+Lapides portabant, muros aedificabant, et turris in dies crescebat. = They carried stones, built walls, and the tower grew day by day.
+Superbi erant, et caelum ascendere volebant. = They were proud, and wanted to climb up to heaven.
+Dominus autem descendit ut videret civitatem et turrim. = But the Lord came down to see the city and the tower.
+“Ecce,” inquit, “unus est populus ; confundamus linguam eorum.” = “Look,” he said, “they are one people; let us confuse their language.”
+Postea nemo vocem proximi sui intellegebat. = Afterwards no one understood his neighbour’s speech.
+Alius lapidem petebat, alius aquam dabat. = One asked for a stone, another gave water.
+Ita opus relictum est, et homines per omnes terras dispersi sunt. = So the work was abandoned, and people were scattered over all lands.
+? *faciamus* means | we make | we made | *let us make
+? *ut videret* tells us | *why he came down | when he came down | how he came down
+@a9|3|Daniel et leones|A night among lions
+Darius rex Danielem amabat, quia spiritus sapientiae in eo erat. = King Darius loved Daniel, because the spirit of wisdom was in him.
+Principes autem, invidia moti, causam contra eum quaerebant. = But the princes, moved by envy, were looking for a charge against him.
+Scientes eum ter in die Deum suum orare, regi persuaserunt ut legem novam scriberet. = Knowing that he prayed to his God three times a day, they persuaded the king to write a new law.
+“Si quis,” inquiunt, “ab aliquo deo petierit nisi a te, o rex, mittatur in lacum leonum.” = “If anyone,” they said, “asks anything of any god except of you, O king, let him be thrown into the lions’ den.”
+Daniel, lege audita, domum suam ingressus est et, fenestris apertis, Deum adoravit. = Daniel, when he had heard the law, went into his house and, with the windows open, worshipped God.
+Comprehensus est igitur, et ad regem ductus. = He was therefore arrested and brought to the king.
+Rex, quamvis contristatus esset, legem suam mutare non poterat. = The king, although he was saddened, could not change his law.
+Missus est Daniel in lacum, et lapis super os laci positus est. = Daniel was thrown into the den, and a stone was placed over its mouth.
+Rex tota nocte non dormivit ; mane autem cucurrit ad lacum et voce magna clamavit. = The king did not sleep all night; but in the morning he ran to the den and shouted in a loud voice.
+Et Daniel de profundo respondit : “Deus meus misit angelum suum, et conclusit ora leonum.” = And Daniel answered from the depths: “My God sent his angel, and shut the lions’ mouths.”
+? *fenestris apertis* is | the object | *an ablative absolute | a dative
+? *eum … Deum suum orare* is | *accusative with infinitive | a purpose clause | a command
+@a10|3|De duabus viis|Two roads and a choice
+Erat quidam juvenis qui viam ad civitatem sanctam quaerebat. = There was a young man who was looking for the road to the holy city.
+Cum ad locum venisset ubi duae viae erant, nesciebat utram eligeret. = When he had come to a place where there were two roads, he did not know which of the two to choose.
+Una lata erat et multos habebat viatores ; altera angusta, per montes ducens. = One was broad and had many travellers; the other was narrow, leading through the mountains.
+Senex quidam, juxta viam sedens, interrogatus est ab eo : “Pater, quae via ducit ad vitam ?” = An old man sitting by the road was asked by him: “Father, which road leads to life?”
+Qui respondit : “Si latam viam ingressus eris, facile ambulabis, sed ad noctem venies.” = He answered: “If you take the broad road, you will walk easily, but you will come to night.”
+“Si angustam elegeris, laborandum erit tibi ; videbis tamen solem orientem.” = “If you choose the narrow one, you will have to work hard; yet you will see the sun rising.”
+“Cur ergo,” inquit juvenis, “tam multi per latam eunt ?” = “Why then,” said the young man, “do so many go by the broad one?”
+“Quia pauci interrogant,” ait senex, “quo via ducat.” = “Because few ask,” said the old man, “where the road leads.”
+His auditis, juvenis gratias egit et montem ascendere coepit. = When he had heard this, the young man gave thanks and began to climb the mountain.
+Quanto altius ascendebat, tanto clarior fiebat lux. = The higher he climbed, the brighter the light became.
+? *laborandum erit tibi* | you will be at work | *you will have to work | he will work for you
+? *quo via ducat* is subjunctive because it is | a wish | a command | *an indirect question

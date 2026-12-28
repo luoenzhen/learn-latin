@@ -1,0 +1,180 @@
+@4|The accusative with infinitive|“He says him to be”
+After verbs of saying, thinking, knowing and perceiving, older and more literary Latin puts the subject in the accusative and the verb in the infinitive.
+|Infinitive|Active|Passive
+|present|dicere|dici
+|perfect|dixisse|dictum esse
+|future|dicturum esse|–
+*Dicit eum venire*, “he says that he is coming”. *Dicit eum venisse*, “… that he came”. *Dicit eum venturum esse*, “… that he will come”.
+The infinitive shows time compared with the main verb: present = same time, perfect = before, future = after.
+*Se* in the accusative means the speaker himself: *dixit se esse regem*, “he said that he (himself) was king”.
+Paul, the later books and all of Dante use this construction freely. It is the key to reading them.
+> Quem me esse dicitis ? = Whom do you say that I am? (Mc 8:29)
+> Traxerunt extra civitatem, existimantes eum mortuum esse. = They drew him out of the city, thinking him to be dead. (Act 14:18)
+? *credo eum vivere* | I believe him and live | *I believe that he is alive | I believe in life :: Accusative + infinitive.
+? *dixit se venisse* | *he said that he had come | he said to himself: come | he said that he would come :: Perfect infinitive = earlier.
+? *scio te facturum esse* | I know you did it | *I know that you will do it | I know what you do :: Future infinitive.
+
+@4|Gerund and gerundive|-ndi, -ndo, -ndum, -ndus
+The **gerund** is a verb used as a noun, “the doing”. It appears only in some cases:
+|Case|Example|Meaning
+|Gen.|*tempus tacendi*|a time of keeping silent
+|Dat.|*aptus docendo*|fit for teaching
+|Acc.|*ad audiendum*|in order to hear
+|Abl.|*docendo*|by teaching
+The **gerundive** is an adjective, *faciendus, -a, -um*, “to be done”. It has two uses:
+|Use|Example|Meaning
+|must|*hoc faciendum est*|this must be done
+|instead of a gerund with an object|*ad faciendam voluntatem*|to do the will
+The person who must act is in the dative: *mihi faciendum est*, “I must do it”.
+*Causa* or *gratia* after a genitive means “for the sake of”: *orandi causa*, “in order to pray”.
+> Tempus tacendi, et tempus loquendi. = A time to keep silence, and a time to speak. (Ecl 3:7)
+> Qui habet aures audiendi, audiat. = He that hath ears to hear, let him hear. (Mt 13:9)
+? *ad videndum* | *in order to see | having been seen | he must see :: *ad* + gerund = purpose.
+? *laudandus est* | he is praising | he was praised | *he is to be praised :: Gerundive + *est* = must.
+? *legendo discimus* | *we learn by reading | we read to learn | we must learn to read :: Ablative of the gerund.
+
+@4|If|Conditions, real and unreal
+|Type|Verbs|Meaning
+|open|indicative: *si credis, vides*|if you believe, you see
+|future|future perfect + future: *si credideris, videbis*|if you believe, you will see
+|unlikely|present subjunctive: *si credas, videas*|if you should believe
+|unreal now|imperfect subjunctive: *si crederes, videres*|if you believed, you would see
+|unreal past|pluperfect subjunctive: *si credidisses, vidisses*|if you had believed, you would have seen
+Look at the mood first. An imperfect or pluperfect subjunctive after *si* means “but it is not so”.
+*Nisi* is “unless, if not”; *sin* “but if”; *etsi, etiamsi* “even if”. The Vulgate sometimes adds *utique* to the result, “surely”.
+> Domine, si fuisses hic, non esset mortuus frater meus. = Lord, if thou hadst been here, my brother had not died. (Jo 11:32)
+> Si Deus pro nobis, quis contra nos ? = If God be for us, who is against us? (Rom 8:31)
+? *si scires* | if you know | *if you knew (but you do not) | if you had known :: Imperfect subjunctive: unreal now.
+? *nisi venisset* | *if he had not come | unless he comes | if he came :: Pluperfect subjunctive: unreal past.
+? *si petieritis, dabo* | if you had asked, I would give | *if you ask, I will give | whether you ask or not :: Future perfect + future.
+
+@4|Questions inside sentences|I know who, I know why
+A question inside another sentence normally has its verb in the subjunctive: *scio quis **sis***, “I know who you are”.
+Common openers: *quis, quid, quare, unde, ubi, quomodo, quantus, utrum … an* (whether … or), *an*, *si* (in the Vulgate).
+Do not add “may” or “might” in English. The subjunctive here is only grammar.
+The Vulgate sometimes keeps the indicative instead, and the meaning is the same.
+> Nescitis qua hora Dominus vester venturus sit. = You know not what hour your Lord will come. (Mt 24:42)
+> Nesciat sinistra tua quid faciat dextera tua. = Let not thy left hand know what thy right hand doth. (Mt 6:3)
+? *nescio quid faciam* | I do not know what I did | *I do not know what to do | I know nothing :: Present subjunctive in an indirect question.
+? *interrogavit unde esset* | *he asked where he was from | he asked whence and he was | he asked him to be :: *unde* + subjunctive.
+? *utrum … an* | either … or (a choice offered) | *whether … or | both … and :: Double question.
+
+@4|qui with the subjunctive|The kind of person who
+Compare:
+|Latin|Meaning
+|*qui credit*|the one who believes (a fact)
+|*nemo est qui credat*|there is no one who believes (no such kind)
+|*misit servum qui diceret*|he sent a servant to say
+|*dignus qui accipiat*|worthy to receive
+|*quicumque dixerit*|whoever says
+After *nemo est qui, quis est qui, sunt qui*, the subjunctive describes a type. After a verb of sending it shows purpose. It can also give a reason: *beatus es qui audias*, “happy are you, since you hear”.
+> Non est qui faciat bonum, non est usque ad unum. = There is none that doth good, no not one. (Ps 13:1)
+> Quis est homo qui vivet et non videbit mortem ? = Who is the man that shall live, and not see death? (Ps 88:49)
+? *misit nuntium qui diceret* | he sent a messenger who was saying | *he sent a messenger to say | a messenger sent him word :: Purpose.
+? *non est qui adjuvet* | *there is no one to help | he who helps is not here | he does not help :: Type clause.
+? *sunt qui dicant* | they are said | *there are people who say | those who say are right :: “There are those who …”
+
+@4|Some, any, each, none|aliquis, quidam, quisquam, quisque
+|Word|Meaning
+|aliquis, aliquid|someone, something
+|quidam, quaedam, quoddam|a certain (known, not named)
+|quisquam, ullus|any at all (with negatives)
+|quisque, unusquisque|each one
+|quivis, quilibet|any you like
+|uterque|each of two
+|alius … alius|one … another
+|alter … alter|the one … the other
+|nullus, nemo, nihil|no, no one, nothing
+Only the first part changes: *cujusdam, cuidam, quemdam*; *unicuique*, “to each one”.
+The Vulgate uses *quidam* to begin parables: *homo quidam habuit duos filios*. Paul’s letters are full of *unusquisque*.
+In the Vulgate a double negative is still a negative, so *nemini quidquam* means “to no one anything”.
+> Homo quidam habuit duos filios. = A certain man had two sons. (Lc 15:11)
+> Alii quidem per Spiritum datur sermo sapientiae : alii autem sermo scientiae. = To one indeed, by the Spirit, is given the word of wisdom: and to another, the word of knowledge. (1Cor 12:8)
+? *quidam* | anybody | *a certain man | nobody :: Real but unnamed.
+? *unicuique* | from one | *to each one | of anyone :: Dative of *unusquisque*.
+? *alii … alii* as subjects | *some … others | to another … | all :: Nominative plural.
+
+@4|How the Psalms speak|Parallel lines and strange tenses
+Hebrew poetry says a thing twice in different words. The colon in the middle of a verse marks the hinge: *Caeli enarrant gloriam Dei, et opera manuum ejus annuntiat firmamentum*. If one half is hard, the other half often explains it.
+The tenses follow the Hebrew loosely. A perfect may describe what is always true (*dilexisti justitiam*), and a future may describe what someone does habitually (*meditabitur die ac nocte*). Translate by sense.
+|Habit|Example
+|*quoniam* = for|*quoniam bonus*
+|*super* + accusative with feelings|*laetati super …*
+|*in* + ablative after verbs|*speravi in Domino*
+|*a, prae* for comparison|*prae omnibus*
+|*Dominus* for the divine name|*Dominus regit me*
+The numbering follows the Greek. From Psalm 10 to 147, the Vulgate is usually one behind modern Bibles, so *Dominus regit me* is Psalm 22 here and 23 there.
+> De profundis clamavi ad te, Domine. = Out of the depths I have cried to thee, O Lord. (Ps 129:1)
+> Caeli enarrant gloriam Dei. = The heavens shew forth the glory of God. (Ps 18:2)
+? In a modern Bible, Vulgate Psalm 129 is usually | 128 | *130 | 129 :: One higher in modern Bibles.
+? *speravi in Domino* is best read | I hoped inside the Lord | *I have put my hope in the Lord | I will hope :: *in* + ablative after *spero*.
+? Two halves of a verse usually | *say a similar thing twice | tell two stories | ask and answer :: Parallelism.
+
+@4|Verbs with no person|oportet, licet, placet, paenitet
+|Verb|Meaning|With
+|oportet|it is necessary|accusative + infinitive
+|licet|it is allowed|dative
+|placet, libet|it pleases|dative
+|expedit|it is useful|dative
+|decet|it is fitting|accusative
+|paenitet, pudet, taedet|it makes (me) sorry, ashamed, weary|accusative + genitive
+|pluit|it rains|–
+|contigit, accidit, evenit|it happened|*ut* + subjunctive
+English needs a personal subject: *oportet me ire*, “I must go”; *non licet tibi*, “you are not allowed”; *paenitet me*, “I am sorry”.
+Verbs of movement can be used this way in the passive: *itur*, “people go”; *ventum est*, “they came”. Dante does this often.
+*Licet* with the subjunctive means “although”.
+> Oportet vos nasci denuo. = You must be born again. (Jo 3:7)
+> Non licet tibi habere eam. = It is not lawful for thee to have her. (Mt 14:4)
+? *licet mihi* | I allow | *I am allowed | although I :: Dative of the person.
+? *oportet eum regnare* | he likes to rule | *he must reign | he ought to be ruled :: Accusative + infinitive.
+? *itur in montem* | *people go up the mountain | he is a mountain goer | the mountain moves :: Impersonal passive.
+
+@4|Building words|Prefixes and endings that explain themselves
+|Prefix|Sense|Example
+|ab-, a-|away|abeo, aufero
+|ad-|to|accedo, assumo
+|con-|together, fully|convenio, consummo
+|de-|down, off|descendo, depono
+|dis-, di-|apart|disperdo, divido
+|ex-, e-|out|exeo, educo
+|in-|into; or not|induco; injustus
+|ob-|against|occurro, offero
+|per-|through, thoroughly|perficio, pereo
+|prae-|before|praecedo
+|re-|back, again|redeo, resurgo
+|sub-|under|subicio, sustineo
+|trans-|across|transeo, trado
+Prefixes change to match the next letter (*ad + fero = affero*), and an inner -a- or -e- often weakens to -i- (*facio, perficio*; *teneo, contineo*).
+|Ending|Makes|Example
+|-tio, -sio|action|oratio, visio
+|-tor, -sor|doer|salvator, creator
+|-tas|quality|veritas, bonitas
+|-mentum|means, result|testamentum
+|-bilis|can be|mirabilis
+|-ter, -e|adverb|fideliter, digne
+|-osus|full of|gloriosus
+With these you can guess hundreds of words you have never studied.
+> Surrexit, non est hic. = He is risen, he is not here. (Mc 16:6)
+? *resurgo* = re + surgo | *rise again | stand under | rise together :: re- is “again”.
+? *creator* | creation | *one who creates | created :: -tor is the doer.
+? *incredibilis* | fully believed | *unbelievable | believing in :: in- “not” + -bilis “can be”.
+
+@4|Reading long sentences|The style of Paul
+Paul’s sentences run for many lines. Work in this order:
+**1.** Find the main verb: indicative, not inside a *qui*, *ut*, *cum* or *si* clause.
+**2.** Find its subject, a nominative or just the verb ending.
+**3.** Put brackets around each clause from its opening word to its own verb.
+**4.** Attach participles to the noun they agree with.
+|Signal|What follows
+|*non solum … sed et*|not only … but also
+|*sicut … ita, sic*|as … so
+|*sive … sive*|whether … or
+|*quidem … autem*|on the one hand … on the other
+|*id est, hoc est*|an explanation
+|*propter quod, ideo*|a conclusion
+When you are lost, read to the end of the clause before going back. Latin often holds the important word until last.
+> Nunc autem manent fides, spes, caritas, tria haec : major autem horum est caritas. = And now there remain faith, hope, and charity, these three: but the greatest of these is charity. (1Cor 13:13)
+> Quod enim operor, non intelligo. = For that which I work, I understand not. (Rom 7:15)
+? The first thing to find is | the first word | *the main verb | every adjective :: Everything else hangs from it.
+? *non solum … sed et* | *not only … but also | neither … nor | not alone … but with :: A fixed pair.
+? *id est* introduces | a contrast | *an explanation | a question :: i.e.

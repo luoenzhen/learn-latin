@@ -1,0 +1,103 @@
+@d1|5|DVE-49|The world is my homeland|De vulgari eloquentia 1.6.3|Dante, exiled from Florence, on loving a city without being fooled by love.
+DVE-49=We, however, for whom the world is our homeland as the sea is for fish, although we drank from the Arno before we had teeth, and love Florence so much that, because we loved her, we suffer exile unjustly, rest the shoulders of our judgement on reason rather than on feeling.
+? *Quanquam … biberimus* means | *although we drank | because we drank | when we shall drink
+? *exilium patiamur iniuste* | we unjustly exile others | *we suffer exile unjustly | we allow injustice
+@d2|5|DVE-65,DVE-66,DVE-67,DVE-68,DVE-69,DVE-70,DVE-71|Babel|De vulgari eloquentia 1.7.4–7|The tower again, now as a theory of why languages differ: each trade got its own.
+DVE-65=So man, past curing, persuaded by the giant Nimrod, presumed in his heart to surpass by his art not only nature but even the maker of nature, who is God, and began to build a tower in Shinar, which was afterwards called Babel, that is “confusion”, by which he hoped to climb to heaven, intending in his ignorance not to equal but to surpass his Maker.
+DVE-66=O boundless mercy of the heavenly empire!
+DVE-67=What father would bear so many insults from a son?
+DVE-68=But rising up, not with an enemy’s whip but with a father’s, one used to such blows before, he punished the rebellious son with a correction both loving and memorable.
+DVE-69=For almost the whole human race had come together for this work of wickedness: some gave orders, some drew plans, some raised walls, some set them straight with rules, some plastered them with trowels, some were bent on splitting rocks, some on carrying them by sea, some by land, and various groups gave themselves to various other tasks; when they were struck from heaven by such confusion that those who had all served the work with one and the same language left the work, made different by many languages, and never again came together in the same exchange.
+DVE-70=For the same language remained only to those who joined in one activity: for example, one for all the architects, one for all who rolled stones, one for all who prepared them; and so it happened with each group of workers.
+DVE-71=And as many as were the kinds of labour that served the work, into so many languages was the human race then divided; and the more skilled their work had been, the rougher and more barbarous is the way they now speak.
+? *pars imperabant, pars …* means | *some … others … | apart from … | the part of the emperor
+? Who kept the same language? | everyone | no one | *people who did the same work
+@d3|5|DVE-2,DVE-3,DVE-4,DVE-5|The mother tongue is nobler|De vulgari eloquentia 1.1.2–4|A bold claim, made in Latin: the language learned from a nurse is nobler than Latin.
+DVE-2=But since every science must not prove but lay open its subject, so that it may be known what it deals with, we say, coming quickly to the point, that we call vernacular speech that to which infants are accustomed by those around them when they first begin to distinguish sounds; or, as can be said more briefly, we declare that vernacular speech is that which we learn without any rule, by imitating a nurse.
+DVE-3=There is also another kind of speech, second for us, which the Romans called grammar.
+DVE-4=The Greeks and others have this secondary speech too, but not all; and few come to command it, because we are ruled and taught in it only over a length of time and by constant study.
+DVE-5=Of these two the vernacular is the nobler: both because it was the first used by the human race, and because the whole world enjoys it, though it is divided into different pronunciations and words, and because it is natural to us, while the other is rather artificial.
+? *gramaticam* here means | spelling | *Latin, as a learned language | a school
+? How many reasons does Dante give in the last sentence? | two | *three | four
+@d4|5|DVE-173,DVE-179|The scented panther|De vulgari eloquentia 1.16.1, 5|Dante hunts for the ideal Italian, which leaves its scent in every city and lives in none.
+DVE-173=Now that we have hunted the woods and pastures of Italy and have not found the panther we are pursuing, let us track her in a more reasoned way, so that we may discover her, and with skilful effort wrap entirely in our nets the one whose scent is everywhere and who appears nowhere.
+DVE-179=Yet it can be scented more in one than in another, just as the simplest of substances, which is God, is scented more in man than in a beast, more in an animal than in a plant, more in this than in a mineral, more in that than in an element, more in fire than in earth; and the simplest quantity, which is one, is scented more in an odd number than in an even; and the simplest colour, which is white, is scented more in yellow than in green.
+? The panther stands for | Florence | *the ideal vernacular | God
+? *magis in homine quam in bruto* | *more in man than in a beast | greater men than beasts | in a great man like a beast
+@d5|5|Epi-259,Epi-260,Epi-261,Epi-262,Epi-263|How to read the Commedia|Letter 13.20–22|The letter to Cangrande explains literal and hidden senses with a psalm you have read.
+Epi-259=To make clear what is to be said, then, one must know that the meaning of this work is not simple; rather it can be called polysemous, that is, of several senses; for the first sense is the one we have through the letter, the other is the one we have through the things signified by the letter.
+Epi-260=And the first is called literal, but the second allegorical, or moral, or anagogical.
+Epi-261=This way of treating can be considered, so that it may be clearer, in these verses: “When Israel went out of Egypt, the house of Jacob from a barbarous people, Judea was made his sanctuary, Israel his dominion.”
+Epi-262=For if we look at the letter alone, the departure of the children of Israel from Egypt in the time of Moses is signified to us; if at the allegory, our redemption accomplished through Christ; if at the moral sense, the turning of the soul from the grief and misery of sin to a state of grace; if at the anagogical, the departure of the holy soul from the slavery of this corruption to the freedom of eternal glory.
+Epi-263=And although these mystical senses are called by various names, in general they can all be called allegorical, since they are different from the literal or historical.
+? In the literal sense the psalm is about | *Israel leaving Egypt | the soul after death | Dante’s exile
+? *polisemos* is explained as | *of several senses | of one sense | without sense
+@d6|5|Epi-275,Epi-276,Epi-277,Epi-279,Epi-282,Epi-283|Why it is called a Comedy|Letter 13.28–31|The title, its meaning, and why a journey through Hell is a comedy.
+Epi-275=The title of the book is: “Here begins the Comedy of Dante Alighieri, a Florentine by birth, not by character.”
+Epi-276=To understand it one must know that comedy is so called from “comos”, village, and “oda”, which is song, so that comedy is, as it were, “village song”.
+Epi-277=And comedy is a certain kind of poetic narrative, different from all others.
+Epi-279=Comedy begins with some harshness, but its matter ends happily, as is clear from Terence in his comedies.
+Epi-282=And from this it is clear why the present work is called a Comedy.
+Epi-283=For if we look at the matter, at the beginning it is horrible and foul, since it is Hell; at the end it is happy, desirable and pleasing, since it is Paradise. If we look at the manner of speaking, it is relaxed and humble, since it is the vernacular speech in which even ordinary women talk.
+? According to this letter, a comedy | *begins harshly and ends well | is always funny | is written in Latin
+? *florentini natione, non moribus* is | praise of Florence | *a jab at Florence | an address
+@d7|5|Mon-1,Mon-2,Mon-3,Mon-6,Mon-7|Why write at all?|Monarchia 1.1.1–6|Those who have received must give. Listen for Psalm 1 and the parable of the talents.
+Mon-1=For all people on whom the higher nature has stamped a love of truth, this seems to matter most: that, just as they have been enriched by the work of the ancients, so they too should work for those who come after, so that posterity may have from them something to be enriched by.
+Mon-2=For let him not doubt that he is far from his duty who, steeped in public teaching, does not care to contribute anything to the common good; for he is not “a tree that bears fruit by the running waters in its season”, but rather a destructive whirlpool, always swallowing and never giving back what it has swallowed.
+Mon-3=Thinking this over often, then, so that I may not one day be accused of burying my talent, I desire not only to swell but to bear fruit for the public benefit, and to show truths that others have not attempted.
+Mon-6=And since, among other truths that are hidden and useful, knowledge of temporal monarchy is the most useful and the most hidden, and, because it has no direct bearing on profit, has been attempted by no one, my purpose is to bring it out of its hiding places, both so that I may keep watch usefully for the world, and also so that I may be the first to win the palm of so great a prize for my own glory.
+Mon-7=I take on a hard task indeed and one beyond my strength, trusting not so much in my own ability as in the light of that Giver “who gives to all abundantly and does not reproach”.
+? *lignum quod secus decursus aquarum* quotes | John 1 | *Psalm 1 | Genesis 3
+? Why has no one written on monarchy, says Dante? | it is forbidden | *there is no money in it | it is too easy
+@d8|5|Mon-34,Mon-35,Mon-36,Mon-37|Peace above all|Monarchia 1.4.2–4|The human race reaches its purpose only in peace. The shepherds of Luke 2 are called as witnesses.
+Mon-34=And since what is true of the part is true of the whole, and it happens that an individual person is made perfect in prudence and wisdom by sitting and being at rest, it is clear that the human race is most freely and easily disposed to its proper work, which is almost divine (as it says, “You have made him a little less than the angels”), in the quiet or tranquillity of peace.
+Mon-35=Hence it is clear that universal peace is the best of the things ordered towards our happiness.
+Mon-36=This is why there sounded to the shepherds from on high not riches, not pleasures, not honours, not length of life, not health, not strength, not beauty, but peace; for the heavenly host says: “Glory to God in the highest, and on earth peace to men of good will.”
+Mon-37=This is also why the Saviour of men greeted them with “Peace be with you”; for it was fitting that the highest Saviour should express the highest greeting; and his disciples, and Paul in his greetings, wished to keep this custom, as can be clear to everyone.
+? *sedendo et quiescendo* are | *gerunds: “by sitting and resting” | future verbs | nouns in the dative
+? What did the angels offer the shepherds? | riches | health | *peace
+@d9|5|Mon-667,Mon-668,Mon-671|Two goals, two guides|Monarchia 3.15.7–10|The heart of Dante’s politics: two kinds of happiness, so two authorities.
+Mon-667=That unutterable Providence, then, has set before man two ends to aim at: the happiness of this life, which consists in the exercise of his own powers and is represented by the earthly paradise; and the happiness of eternal life, which consists in the enjoyment of the sight of God, to which our own powers cannot rise unless helped by divine light, and which is given to us to understand by the heavenly paradise.
+Mon-668=To these kinds of happiness, as to different conclusions, one must come by different means.
+Mon-671=For this reason man needed a double guide, in keeping with his double end: that is, the supreme Pontiff, to lead the human race to eternal life according to what has been revealed, and the Emperor, to direct the human race to happiness in time according to the teachings of philosophy.
+? Who leads people to happiness in this life? | the Pope | *the Emperor | the philosophers alone
+? *opus fuit homini* means | *man needed | man’s work was | he worked for man
+@d10|5|Mon-679,Mon-680,Mon-681,Mon-682|The last lines of Monarchia|Monarchia 3.15.16–18|Dante sums up his three questions and ends with a son and a father.
+Mon-679=And now I think that I have come close enough to the goal I set myself.
+Mon-680=For the truth has been extracted about the question whether the office of Monarch is necessary for the good of the world, and the one whether the Roman people took the Empire to itself by right, and also the last, whether the authority of the Monarch depends directly on God or on someone else.
+Mon-681=The truth of this last question is not to be taken so strictly that the Roman Prince is not in some respect subject to the Roman Pontiff, since this mortal happiness is in some way ordered towards immortal happiness.
+Mon-682=Let Caesar, then, show Peter the reverence that a firstborn son should show his father, so that, lit by the light of a father’s grace, he may shine more powerfully on the world, over which he has been set by him alone who is ruler of all things spiritual and temporal.
+? *Cesar utatur* is | a statement of fact | *a wish or command: “let Caesar show” | a question
+? How many questions does he list? | two | *three | five
+@d11|5|Epi-219,Epi-221,Epi-222,Epi-223,Epi-225,Epi-226,Epi-227,Epi-228,Epi-229,Epi-230|Not by this road|Letter 12.3–9|In 1315 Florence offered exiles a pardon if they paid and did public penance. Dante says no.
+Epi-219=This, then, is what has been made known to me through your letters and my nephew’s, and those of many other friends, by the decree recently made in Florence on the pardon of the banished: that if I were willing to pay a certain sum of money, and willing to suffer the shame of the offering, I could both be pardoned and return at once.
+Epi-221=Is this the gracious recall by which Dante Alighieri is called back to his homeland, after suffering exile for almost fifteen years?
+Epi-222=Is this what his innocence, plain to everyone, has deserved?
+Epi-223=Is this the reward of sweat and unbroken labour in study?
+Epi-225=Far be it from a man who preaches justice that, having suffered wrongs, he should pay his money to those who did the wrong, as if they had deserved well of him!
+Epi-226=This is not the way to return to my homeland, father; but if another is found, by you first or then by others, which does not take away from Dante’s fame and honour, I will accept it with no slow steps. But if Florence is entered by no such road, I will never enter Florence.
+Epi-227=What then?
+Epi-228=Shall I not see the mirrors of the sun and stars everywhere?
+Epi-229=Shall I not be able to contemplate the sweetest truths anywhere under heaven, without first giving myself back to the city inglorious, even disgraced in the eyes of the people of Florence?
+Epi-230=And certainly I shall not lack bread.
+? *Non est hec via redeundi*: *redeundi* is | a participle | *a genitive gerund, “of returning” | an imperative
+? On what condition will Dante return? | if he is paid | *if his honour is not harmed | if the Emperor orders it
+@d12|5|Epi-119,Epi-121,Epi-122|By the rivers of confusion|Letter 7.2–5|To the emperor Henry VII, 1311. Psalm 136 stands behind the third sentence.
+Epi-119=As the immense love of God bears witness, the inheritance of peace was left to us, so that in its wonderful sweetness the hardships of our service might grow mild, and in its use we might deserve the joys of the triumphant homeland.
+Epi-121=Hence we long wept by the rivers of confusion, and called without ceasing for the protection of a just king, to scatter the followers of the cruel tyrant and restore us in our justice.
+Epi-122=And when you, successor of Caesar and Augustus, leaping over the ridges of the Apennines, brought back the revered Tarpeian standards, at once the long sighs stopped and the floods of tears ceased; and, like the longed-for sun rising, new hope of a better age shone upon Italy.
+? *longa substiterunt suspiria*: *longa* agrees with | the rivers | *suspiria | the king
+? *satellitium … disperderet* is subjunctive because the clause shows | *the purpose of the king | a condition | a fear
+@d13|5|Egl-19,Egl-20,Egl-21,Egl-22,Egl-23|A poem on the pasture|Eclogue 2, opening lines|Giovanni del Virgilio had urged Dante to write in Latin verse. He answers as Virgil’s shepherd Tityrus.
+Egl-19=In black letters on a white page that bore them, we saw the songs drawn from the Muses’ breast and sent to us.
+Egl-20=It happened that I and my Meliboeus were then under an oak, counting, as usual, our little goats that had been fed.
+Egl-21=And he, for he longed to know the song, said: “Tityrus, what does Mopsus want? Tell me.”
+Egl-22=I was laughing, Mopsus; he pressed me more and more.
+Egl-23=Won over by love for him, and with my laughter hardly put aside, I said at last: “Foolish man, why this madness? Your goats need you, your own care, though your poor little supper worries you.”
+? *nigris … lituris* are | black sheep | *black letters | dark nights
+? *premebat* is imperfect because he | asked once | *kept on pressing | will press
+@d14|5|Que-132,Que-133|Verona, 20 January 1320|Questio de aqua et terra 87–88|The signature of a public lecture on why land stands above the sea.
+Que-132=This philosophical question was settled, under the rule of the unconquered lord Can Grande della Scala, on behalf of the holy Roman Empire, by me, Dante Alighieri, least of philosophers, in the famous city of Verona, in the chapel of glorious Helen, before the whole clergy of Verona, except for some who, burning with too much charity, do not accept the invitations of others, and who, out of the virtue of humility, poor in the Holy Spirit, avoid being present at their talks, so as not to seem to approve the excellence of others.
+Que-133=And this was done in the year one thousand three hundred and twenty from the birth of our Lord Jesus Christ, on a Sunday, which our Saviour named before bade us revere through his glorious birth and his wonderful resurrection; and that day was the seventh from the Ides of January and the thirteenth before the Kalends of February.
+? *nimia caritate ardentes* is | *sarcasm about his critics | praise of the clergy | a prayer
+? *philosophorum minimum* describes | Can Grande | *Dante himself | the clergy

@@ -1,0 +1,229 @@
+@1|Endings do the work|How a Latin sentence tells you who did what
+English shows who did what by word order: “God sees the man” is not “the man sees God”. Latin shows it by the *ending* of each word, so the order is free.
+|Latin|Meaning
+|*Deus hominem videt.*|God sees the man.
+|*Hominem Deus videt.*|God sees the man.
+|*Deum homo videt.*|The man sees God.
+*Deus* and *homo* are subject forms. *Deum* and *hominem* are object forms. When you read, look at the end of each word before you decide what it is doing.
+Latin has no word for “the” or “a”. *Homo* is “man”, “a man” or “the man”; the context tells you which.
+> In principio creavit Deus caelum et terram. = In the beginning God created heaven and earth. (Gn 1:1)
+> Deus caritas est. = God is love. (1Jo 4:8)
+? *Hominem Deus videt.* Who sees? | *God | the man | both :: *Deus* has the subject ending -us. *Hominem* ends in -em, an object ending.
+? How does Latin say “the light” rather than “a light”? | with an extra word | *it does not; context decides | by putting it first :: Latin has no articles.
+? In *creavit Deus caelum*, what is *Deus*? | *the subject | the object | the verb :: The subject may stand after the verb.
+
+@1|Gender, number and case|The three facts every noun carries
+Every noun has a **gender** (masculine, feminine or neuter), a **number** (singular or plural) and a **case**, which is its job in the sentence.
+|Case|Main job|Rough English
+|Nominative|subject|*the king* comes
+|Genitive|possession|*of* the king
+|Dative|receiver|*to* or *for* the king
+|Accusative|object|I see *the king*
+|Ablative|by, with, from, in|*with* the king
+|Vocative|calling someone|*O king!*
+Gender is a fact about the word, not about the thing: *terra* (earth) is feminine, *mundus* (world) masculine and *verbum* (word) neuter.
+A dictionary gives a noun as nominative, genitive and gender: *terra, terrae* f. The genitive tells you which of the five families, called **declensions**, the noun belongs to.
+> Verbum caro factum est. = The Word was made flesh. (Jo 1:14)
+? Which case shows possession? | dative | *genitive | accusative :: The genitive answers “of whom?”
+? Why learn *terra, terrae* and not only *terra*? | *the genitive shows the declension | the second word is the plural | it shows the verb :: The genitive ending is the key to all the other forms.
+? Which case is the direct object? | nominative | ablative | *accusative :: The object of the verb goes in the accusative.
+
+@1|First declension: terra|Nouns in -a, nearly all feminine
+|Case|Singular|Plural
+|Nom.|terr*a*|terr*ae*
+|Gen.|terr*ae*|terr*ārum*
+|Dat.|terr*ae*|terr*īs*
+|Acc.|terr*am*|terr*ās*
+|Abl.|terr*ā*|terr*īs*
+The ending -ae can be genitive singular, dative singular or nominative plural. The rest of the sentence settles it. The long -ā of the ablative is not marked in ordinary texts, so *terra* can also be ablative, usually after a preposition: *in terra*, “on earth”.
+A few nouns in -a are masculine because of their meaning: *propheta* (prophet), *scriba* (scribe), *poeta* (poet).
+> Ego sum via, et veritas, et vita. = I am the way, and the truth, and the life. (Jo 14:6)
+> Beati pauperes spiritu : quoniam ipsorum est regnum caelorum. = Blessed are the poor in spirit, for theirs is the kingdom of heaven. (Mt 5:3)
+? *vitam* is | nominative | *accusative | genitive :: -am marks the accusative singular.
+? *in terra*: which case is *terra*? | nominative | *ablative | accusative :: After *in* meaning “in, on” comes the ablative.
+? “of the prophets” | *prophetarum | prophetas | prophetis :: Genitive plural ends in -ārum.
+
+@1|Second declension: dominus, puer, vir|Masculine nouns in -us and -er
+|Case|Singular|Plural
+|Nom.|domin*us*|domin*ī*
+|Gen.|domin*ī*|domin*ōrum*
+|Dat.|domin*ō*|domin*īs*
+|Acc.|domin*um*|domin*ōs*
+|Abl.|domin*ō*|domin*īs*
+|Voc.|domin*e*|domin*ī*
+Some nouns drop the -us: *puer, pueri* (boy); *ager, agri* (field); *vir, viri* (man). Everything after the nominative follows *dominus*.
+The word *Deus* is a little irregular: its vocative is *Deus*, and its plural is often *dii* or *dei*, with dative and ablative *diis*.
+The special vocative in -e exists only for nouns in -us. *Filius* has *fili*, and *Jesus* has *Jesu*.
+> Dominus regit me, et nihil mihi deerit. = The Lord ruleth me: and I shall want nothing. (Ps 22:1)
+> Domine, exaudi orationem meam. = Hear, O Lord, my prayer. (Ps 101:2)
+? *Domine* means | *O Lord | of the Lord | to the Lord :: -e is the vocative of nouns in -us.
+? “the servants” as object (from *servus*) | servi | *servos | servis :: Accusative plural ends in -ōs.
+? *filii* can be | only plural | *“of the son” or “sons” | only genitive :: -ī is genitive singular and nominative plural.
+
+@1|Second declension neuter: verbum|Neuter nouns in -um
+|Case|Singular|Plural
+|Nom.|verb*um*|verb*a*
+|Gen.|verb*ī*|verb*ōrum*
+|Dat.|verb*ō*|verb*īs*
+|Acc.|verb*um*|verb*a*
+|Abl.|verb*ō*|verb*īs*
+Two rules hold for every neuter word in Latin. The nominative and the accusative are always the same, and in the plural both end in -a.
+So a word in -a may be a feminine singular (*terra*) or a neuter plural (*verba*, *regna*, *peccata*). Knowing the dictionary form saves you here.
+> In principio erat Verbum, et Verbum erat apud Deum, et Deus erat Verbum. = In the beginning was the Word, and the Word was with God, and the Word was God. (Jo 1:1)
+> Verba vitae aeternae habes. = Thou hast the words of eternal life. (Jo 6:69)
+? *peccata* (from *peccatum*, sin) is | feminine singular | *neuter plural | ablative singular :: Neuter plurals end in -a.
+? In *Verba habes*, *verba* is | subject | *object | possessive :: *Habes* means “you have”, so “words” are what you have.
+? “of the kingdom” (*regnum*) | *regni | regno | regna :: Genitive singular in -ī.
+
+@1|To be: sum, es, est|The most common verb
+|Person|Present|Imperfect (was)|Future (will be)
+|I|sum|eram|ero
+|you (one)|es|eras|eris
+|he, she, it|est|erat|erit
+|we|sumus|eramus|erimus
+|you (several)|estis|eratis|eritis
+|they|sunt|erant|erunt
+You do not need a word for “I” or “he”: the verb ending already says it. *Est* alone can mean “he is”, “she is”, “it is” or “there is”.
+Both sides of “to be” stand in the nominative: *Deus lux est*, “God is light”. Latin often leaves *est* out altogether: *Beatus vir*, “Blessed (is) the man”.
+> Ego sum lux mundi. = I am the light of the world. (Jo 8:12)
+> Vos estis sal terrae. = You are the salt of the earth. (Mt 5:13)
+> Beatus vir qui non abiit in consilio impiorum. = Blessed is the man who hath not walked in the counsel of the ungodly. (Ps 1:1)
+? *erat* means | he is | *he was | he will be :: The stem era- is past.
+? *erunt* means | they were | they are | *they will be :: Future: ero, eris, erit, erimus, eritis, erunt.
+? *Sumus* means | I am | *we are | you are :: -mus always means “we”.
+
+@1|Present tense: four families of verbs|amo, habeo, dico, audio
+Latin verbs fall into four **conjugations**, known by the infinitive (“to …”).
+|Person|1 amāre|2 habēre|3 dīcere|4 audīre
+|I|amō|habeō|dīcō|audiō
+|you|amās|habēs|dīcis|audīs
+|he, she|amat|habet|dīcit|audit
+|we|amāmus|habēmus|dīcimus|audīmus
+|you all|amātis|habētis|dīcitis|audītis
+|they|amant|habent|dīcunt|audiunt
+The personal endings are the same everywhere: **-o** or **-m** I, **-s** you, **-t** he/she/it, **-mus** we, **-tis** you all, **-nt** they. Learn these six and you can read the person of almost any active verb.
+Verbs such as *facio, capio, accipio* belong to the third family but keep an -i-: *facio, facis, facit … faciunt*.
+*Amat* covers “he loves”, “he is loving” and “he does love”.
+> Quid me interrogas de bono ? = Why askest thou me concerning good? (Mt 19:17)
+> Oculos habent, et non videbunt. = They have eyes and see not. (Ps 113:13)
+? *dicunt* means | he says | we say | *they say :: -nt is “they”.
+? *habetis* means | *you all have | they have | we have :: -tis is “you” to several people.
+? Which is “we hear”? | audiunt | *audimus | auditis :: -mus is “we”.
+
+@1|The accusative|Object, and motion towards
+The accusative marks the thing the verb acts on: *Deus fecit caelum*, “God made heaven”.
+|Declension|Singular|Plural
+|1st|-am|-as
+|2nd masculine|-um|-os
+|2nd neuter|-um|-a
+|3rd|-em|-es
+Notice the pattern: singular in **-m**, plural in **-s** (except neuters).
+The accusative also follows many prepositions, such as *ad* (to), *per* (through), *propter* (because of), *ante* (before) and *post* (after). It can show how long something lasts: *quadraginta dies*, “for forty days”.
+> Et vidit Deus lucem quod esset bona. = And God saw the light that it was good. (Gn 1:4)
+> Pater diligit Filium. = The Father loveth the Son. (Jo 3:35)
+? *Filium pater diligit.* Who is loved? | the father | *the son | no one :: *Filium* is accusative.
+? *septem dies* in a sentence about time | *for seven days | on the seventh day | seven gods :: Accusative of duration.
+? The accusative plural of *servus* | servum | servi | *servos :: -ōs.
+
+@1|The genitive|“Of”: possession, part and description
+|Declension|Singular|Plural
+|1st|-ae|-arum
+|2nd|-i|-orum
+|3rd|-is|-um or -ium
+|4th|-us|-uum
+|5th|-ei|-erum
+The genitive usually follows its noun: *filius hominis*, “the son of man”; *regnum Dei*, “the kingdom of God”.
+Biblical Latin likes chains of genitives (*in saecula saeculorum*, “for ages of ages”) and uses the genitive where English has an adjective: *vir sanguinum*, “a man of blood”.
+Some verbs and adjectives take a genitive: *plenus* (full of), *memor* (mindful of), *misereor* (I pity), *obliviscor* (I forget).
+> Sanctum nomen ejus. = Holy is his name. (Lc 1:49)
+> Initium sapientiae timor Domini. = The fear of the Lord is the beginning of wisdom. (Ps 110:10)
+? *timor Domini* | the Lord fears | *the fear of the Lord | for the Lord :: -i is genitive.
+? *rex regum* | *king of kings | the king’s kingdom | kings and kings :: *regum* is genitive plural of *rex*.
+? *miserere mei* (*misereor* takes the genitive) | give to me | *have mercy on me | my mercy :: *mei* is the genitive of *ego*.
+
+@1|Adjectives like bonus|Matching gender, number and case
+An adjective agrees with its noun in gender, number and case. Adjectives like *bonus, bona, bonum* borrow the endings of *dominus*, *terra* and *verbum*.
+|Masculine|Feminine|Neuter
+|servus bonus|terra bona|verbum bonum
+|servi boni|terrae bonae|verba bona
+|servum bonum|terram bonam|verbum bonum
+They agree in case, not in spelling: *propheta magnus*, “a great prophet”, since *propheta* is masculine; *manus dextera*, “right hand”, since *manus* is feminine.
+An adjective without a noun stands for people or things: *boni* “good people”, *bona* “good things”, *omnia* “everything”.
+> Bonum est nos hic esse. = It is good for us to be here. (Mt 17:4)
+> Euge serve bone, et fidelis. = Well done, good and faithful servant. (Mt 25:21)
+? *magnus* agrees with *propheta* because *propheta* is | *masculine | feminine | neuter :: Agreement follows gender, not the letter.
+? *mala* standing alone most often means | a bad woman | *evil things | badly :: Neuter plural used as a noun.
+? “of good land” (*terra bona*) | terra boni | *terrae bonae | terram bonam :: Both words go into the genitive singular.
+
+@1|Prepositions|in, ad, ab, de, ex, cum, per
+A preposition fixes the case of the noun after it.
+|With the ablative|With the accusative
+|*a, ab* from, by|*ad* to, at
+|*cum* with|*ante* before; *post* after
+|*de* from, about|*apud* with, at the house of
+|*e, ex* out of|*inter* between, among
+|*pro* for|*per* through
+|*sine* without|*propter* because of
+|*coram* in front of|*contra* against; *secundum* according to
+Two of them take both. *In* and *sub* with the **ablative** mean place where; with the **accusative**, movement.
+|Latin|Meaning
+|*in domo*|in the house
+|*in domum*|into the house
+*Cum* joins on behind pronouns: *mecum* with me, *tecum* with you, *vobiscum* with you all.
+In the Bible *in* + ablative often means “by means of”: *in gladio*, “with the sword”.
+> Dominus tecum : benedicta tu in mulieribus. = The Lord is with thee: blessed art thou among women. (Lc 1:28)
+> Et ne nos inducas in tentationem. = And lead us not into temptation. (Mt 6:13)
+? *in caelum* | in heaven | *into heaven | from heaven :: *in* + accusative means movement.
+? *vobiscum* | without you | *with you | for you :: *cum* attached to *vobis*.
+? *ex* takes the | accusative | genitive | *ablative :: *ex Aegypto*, “out of Egypt”.
+
+@1|I, you, we, and mine, yours|Personal pronouns
+|Case|I|you|we|you all|himself, themselves
+|Nom.|ego|tu|nos|vos|–
+|Gen.|mei|tui|nostri|vestri|sui
+|Dat.|mihi|tibi|nobis|vobis|sibi
+|Acc.|me|te|nos|vos|se
+|Abl.|me|te|nobis|vobis|se
+*Ego* and *tu* as subjects add emphasis: *ego sum*, “it is I”.
+The possessives *meus, tuus, suus, noster, vester* are adjectives. They agree with the thing owned, not with the owner: *mater mea* is “my mother” whoever speaks.
+Classical Latin keeps *suus* for the subject’s own thing and *ejus* for someone else’s. The Vulgate usually does the same, but not always.
+> Pater noster, qui es in caelis, sanctificetur nomen tuum. = Our Father who art in heaven, hallowed be thy name. (Mt 6:9)
+> Pacem meam do vobis. = My peace I give unto you. (Jo 14:27)
+? *nobis* can be | *to us, or with us after a preposition | we as subject | our :: Dative and ablative share this form.
+? *mater tua* said to a man | wrong, it must be *tuus* | *your mother | his mother :: The possessive agrees with *mater*.
+? *sibi* means | to me | to you | *to himself, herself or themselves :: Reflexive dative.
+
+@1|The perfect: dixit, fecit, venit|What happened
+Bible stories run on the **perfect** tense: *dixit* he said, *fecit* he made, *venit* he came. It has its own set of endings, the same for every verb in the language.
+|Person|Ending|dico|amo
+|I|-ī|dixi|amavi
+|you|-istī|dixisti|amavisti
+|he, she|-it|dixit|amavit
+|we|-imus|diximus|amavimus
+|you all|-istis|dixistis|amavistis
+|they|-ērunt or -ēre|dixerunt|amaverunt
+The dictionary gives the perfect as the third form: *dico, dicere, **dixi**, dictum*. Many first-family verbs add -v-; others change their stem and must be learned: *facio, feci*; *video, vidi*; *mitto, misi*.
+Watch pairs such as *venit*: “he comes” (short e) and “he came” (long ē) look alike in print.
+> Dixitque Deus : Fiat lux. Et facta est lux. = And God said: Be light made. And light was made. (Gn 1:3)
+> Consummatum est. Et inclinato capite tradidit spiritum. = It is consummated. And bowing his head, he gave up the ghost. (Jo 19:30)
+? *viderunt* | they see | *they saw | we saw :: -erunt on a perfect stem is “they did”.
+? *fecisti* | *you made | he made | I made :: -isti is “you”, one person.
+? The perfect of *mitto* is | mitti | *misi | mitavi :: Learned from the dictionary: mitto, mittere, misi, missum.
+
+@1|Joining words|et, -que, autem, enim, ergo, vero
+|Word|Meaning|Place
+|et, atque, ac|and|before the word
+|-que|and|attached to the second word
+|sed, at|but|first
+|autem, vero|but, now|second in its clause
+|enim|for|second
+|nam, quia|for, because|first
+|ergo, igitur, itaque|therefore|first or second
+*Dixitque* is *dixit* + *que*, “and he said”. When a long word ends in -que and does not look familiar, take the -que off. (A few words, such as *quoque*, *usque*, *neque*, really end that way.)
+*Et … et* means “both … and”; *aut … aut* “either … or”; *nec … nec* “neither … nor”.
+Hebrew stories begin almost every sentence with “and”, and the Vulgate keeps this. Do not look for a deep meaning in every *et*.
+> Appellavitque lucem Diem, et tenebras Noctem. = And he called the light Day, and the darkness Night. (Gn 1:5)
+> Multi enim sunt vocati, pauci vero electi. = For many are called, but few are chosen. (Mt 22:14)
+? *terramque* | *and the land | the land which | through the land :: -que is “and”.
+? *Jesus autem dixit* | therefore Jesus said | *but Jesus said | Jesus also said :: *autem* is a light “but”, placed second.
+? *enim* means | but | *for | or :: It gives a reason.

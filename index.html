@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Latin from zero</title>
+<meta name="claude:search" content="A Latin course in English for complete beginners that ends in reading the Vulgate Bible and Dante's Latin works. The learner opens it daily to review words along a spaced schedule, learn new words and grammar, hear church pronunciation, and read graded texts, Bible passages and Dante with every word tappable. It holds the whole Vulgate with an English translation, placement and stage tests, and a starry vault that fills with gold as words are learned. Similar to Anki, Lingua Latina, Duolingo Latin, Vulgate reader.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,interactive-widget=resizes-content">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400..800;1,400..700&family=Alegreya+Sans:ital,wght@0,400;0,500;0,700;0,800;1,400&display=swap">
+<link rel="stylesheet" href="css/app.css">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#15171c" media="(prefers-color-scheme: dark)">
+</head>
+<body>
+<a class="skip" href="#main" id="skip">Skip to content</a>
+<header class="top">
+  <a class="brand" href="#today"><svg viewBox="-10 -10 20 20" aria-hidden="true"><path d="M0-9 1.9-4.6 6.4-6.4 4.6-1.9 9 0 4.6 1.9 6.4 6.4 1.9 4.6 0 9-1.9 4.6-6.4 6.4-4.6 1.9-9 0-4.6-1.9-6.4-6.4-1.9-4.6Z"/></svg><b>Latin from zero</b></a>
+  <nav id="nav" aria-label="Main">
+    <a href="#today">Today</a><a href="#sounds" class="side">Sounds</a><a href="#words">Words</a><a href="#grammar">Grammar</a><a href="#read">Read</a><a href="#progress">Progress</a>
+  </nav>
+  <span id="sync" class="sync" role="status"></span>
+  <a class="gear" href="#prefs">Preferences</a>
+  <claude-share></claude-share>
+</header>
+<main id="main" tabindex="-1"><p class="loading">Opening your progress…</p></main>
+<aside id="gloss" aria-label="Word under your finger" aria-live="polite" hidden></aside>
+<dialog id="dlg" aria-label="Details"></dialog>
+<div id="toast" class="toast" role="status" hidden></div>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>

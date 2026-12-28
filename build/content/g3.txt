@@ -1,0 +1,221 @@
+@3|The passive|-r, -ris, -tur, -mur, -mini, -ntur
+Swap the active endings for passive ones and “he loves” becomes “he is loved”.
+|Person|Active|Passive|Example
+|I|-o, -m|-or, -r|amor, amabar
+|you|-s|-ris, -re|amaris
+|he, she|-t|-tur|amatur, dicitur
+|we|-mus|-mur|amamur
+|you all|-tis|-mini|amamini
+|they|-nt|-ntur|amantur, dicuntur
+This works in the present, imperfect and future: *vocatur* he is called, *vocabatur* he was being called, *vocabitur* he will be called.
+The passive infinitive ends in **-ri**, or just **-i** in the third family: *amari, haberi, dici, audiri*. *Dici potest*, “it can be said”.
+> Beati pacifici : quoniam filii Dei vocabuntur. = Blessed are the peacemakers: for they shall be called children of God. (Mt 5:9)
+> Petite, et dabitur vobis. = Ask, and it shall be given you. (Mt 7:7)
+? *videntur* | they see | *they are seen, they seem | he is seen :: -ntur is “they”, passive.
+? *mitti* (third family) | he sent | send! | *to be sent :: Passive infinitive in -i.
+? *judicabimini* | *you will be judged | they will judge | we will be judged :: -mini is “you all”, passive; -bi- is future.
+
+@3|The perfect passive|factum est, dictum est
+The fourth dictionary form, the participle (*factus, dictus, missus*), joins with *sum*.
+|Form|Meaning
+|missus est|he was sent, he has been sent
+|missa est|she was sent
+|missi sunt|they were sent
+|missus erat|he had been sent
+|missus erit|he will have been sent
+The participle agrees with the subject: *verbum dictum est*, *verba dicta sunt*.
+*Missus est* does not mean “he is sent”; that is *mittitur*. Later Latin also writes *missus fuit* and *missus fuerat* with the same meanings.
+> Fuit homo missus a Deo, cui nomen erat Joannes. = There was a man sent from God, whose name was John. (Jo 1:6)
+> Scriptum est : Non in solo pane vivit homo. = It is written, Not in bread alone doth man live. (Mt 4:4)
+? *scriptum est* | it is being written | *it was written, it has been written | it will be written :: Participle + *est* = perfect.
+? “they were called” | vocantur | vocatus est | *vocati sunt :: The participle is plural to match.
+? *missa erat* | *she had been sent | she was sending | she is sent :: Participle + *erat* = had been.
+
+@3|Deponent verbs|Passive in form, active in meaning
+Some very common verbs have only passive forms but active meanings. The dictionary shows them with **-or**: *loquor, loqui, locutus sum*.
+|Verb|Meaning|Perfect
+|loquor|speak|locutus est
+|sequor|follow|secutus est
+|egredior|go out|egressus est
+|morior|die|mortuus est
+|nascor|be born|natus est
+|patior|suffer|passus est
+|confiteor|confess|confessus est
+|miror|wonder|miratus est
+|revertor|return|reversus est
+So *loquitur* is “he speaks”, never “he is spoken”. When a form ending in -tur makes no sense as a passive, suspect a deponent.
+The command form looks like a passive infinitive: *sequere me*, “follow me”; *loquere*, “speak”.
+A few verbs are half deponent: *audeo, ausus sum* dare; *gaudeo, gavisus sum* rejoice; *soleo, solitus sum* be used to.
+> Et ait illi : Sequere me. = And he saith to him: Follow me. (Mt 9:9)
+> Et locutus est eis multa in parabolis. = And he spoke to them many things in parables. (Mt 13:3)
+? *locutus est* | he was spoken | *he spoke | it was said :: Deponent: active meaning.
+? *moriuntur* | they are killed | *they die | they were dead :: *morior*, die.
+? *sequere!* | to follow | he follows | *follow! :: Deponent imperative.
+
+@3|The present participle|dicens, videns, credentes
+|Case|Singular|Plural m. f.|Plural n.
+|Nom.|dicen*s*|dicent*es*|dicent*ia*
+|Gen.|dicent*is*|dicent*ium*|dicent*ium*
+|Dat.|dicent*i*|dicent*ibus*|dicent*ibus*
+|Acc.|dicent*em* (n. dicens)|dicent*es*|dicent*ia*
+|Abl.|dicent*e*|dicent*ibus*|dicent*ibus*
+It is an active adjective made from a verb: *dicens*, “saying”. It happens at the same time as the main verb.
+It can stand for a person: *credentes*, “those who believe”; *habitantes*, “the inhabitants”.
+The Gospels love it: *respondens dixit*, “answering he said”; *videns autem turbas*, “and seeing the crowds”.
+*Eo* has *iens, euntis*, so its compounds give *exiens, exeuntis* and *euntes*.
+> Vox clamantis in deserto : Parate viam Domini. = The voice of one crying in the desert: Prepare ye the way of the Lord. (Mc 1:3)
+> Videns autem Jesus turbas, ascendit in montem. = And seeing the multitudes, he went up into a mountain. (Mt 5:1)
+? *vox clamantis* | a crying voice | *the voice of one crying | the voice cries :: *clamantis* is genitive.
+? *credentibus* | *to those who believe | believing (subject) | they believe :: Dative plural.
+? *euntes* belongs to | *eo, go | sum, be | habeo, have :: eunt- is the stem of the participle of *eo*.
+
+@3|Perfect and future participles|missus and venturus
+The perfect participle is usually passive and earlier in time: *missus*, “(having been) sent”. From a deponent it is active: *egressus*, “having gone out”.
+Latin packs into it what English says in a separate clause: *acceptum panem fregit*, “he took the bread and broke it”.
+The future participle ends in **-urus**: *venturus*, “about to come”; *facturus*, “about to do”. With *sum* it makes a “going to”: *venturus est*, “he is going to come”.
+> Et egressus foras, flevit amare. = And going forth, he wept bitterly. (Mt 26:75)
+> Tu es qui venturus es, an alium exspectamus ? = Art thou he that art to come, or look we for another? (Mt 11:3)
+? *egressus* (deponent) | having been sent out | *having gone out | about to go out :: Active meaning.
+? *moriturus* | having died | dying | *about to die :: -urus is future.
+? *vocatus venit* | he came to call | *he was called and came | he will come when called :: Perfect participle = earlier action.
+
+@3|The ablative absolute|A side scene in two words
+A noun and a participle, both in the ablative, form a phrase that stands apart from the rest of the sentence.
+|Latin|Word for word|Natural English
+|*his dictis*|these things having been said|after he had said this
+|*clausis januis*|the doors having been shut|with the doors shut
+|*eo loquente*|him speaking|while he was speaking
+|*Herode rege*|Herod (being) king|when Herod was king
+With a perfect participle the action is finished; with a present participle it is going on. The Vulgate uses it constantly to translate Greek phrases.
+To read one, find the two ablatives with no preposition, then translate with “when”, “after” or “while”.
+> Adhuc eo loquente, ecce nubes lucida obumbravit eos. = And as he was yet speaking, behold a bright cloud overshadowed them. (Mt 17:5)
+> Et ascendente eo in naviculam, secuti sunt eum discipuli ejus. = And when he entered into the boat, his disciples followed him. (Mt 8:23)
+? *sole orto* (*orior*, rise) | the sun rises | *when the sun had risen | from the risen sun :: Perfect participle: finished.
+? *illis abeuntibus* | *as they were going away | for those who leave | they went away :: Present participle: going on.
+? What marks an ablative absolute? | a preposition | *two ablatives apart from the rest | the word *cum* :: No preposition, no link to the main clause.
+
+@3|The present subjunctive|Wishes, commands and “let us”
+|Family|Vowel|Example
+|1|-e-|amem, ames, amet, amemus, ametis, ament
+|2|-ea-|habeam, habeas, habeat …
+|3|-a-|dicam, dicas, dicat …
+|4|-ia-|audiam, audias, audiat …
+|sum|-i-|sim, sis, sit, simus, sitis, sint
+A useful rhyme for the vowels: “sh**e** w**ea**rs **a** d**ia**mond”.
+In a main clause it expresses a wish or command: *fiat lux*, “let there be light”; *eamus*, “let us go”; *ne timeas*, “do not fear”.
+Notice how one letter changes the meaning: *amat* he loves, *amet* let him love; *dicit* he says, *dicat* let him say, *dicet* he will say.
+> Sanctificetur nomen tuum. Adveniat regnum tuum. = Hallowed be thy name. Thy kingdom come. (Mt 6:9-10)
+> Si quis sitit, veniat ad me et bibat. = If any man thirst, let him come to me, and drink. (Jo 7:37)
+? *veniat* | he comes | *let him come | he will come :: Fourth family with -ia-.
+? *eamus* | we go | we went | *let us go :: Subjunctive of *eo*.
+? *laudet* (from *laudare*) | he praises | *let him praise | he will praise :: First family changes -a- to -e-.
+
+@3|ut and ne|Purpose, result, and things asked for
+*Ut* with the subjunctive answers “what for?”, and *ne* is “so that … not”.
+|Type|Clue|Example
+|purpose|a deliberate action|*venit ut videat*: he comes to see
+|result|*sic, ita, tam, tantus* before it|*ita ut mirarentur*: so that they were amazed
+|request|a verb of asking or ordering|*rogo ut venias*: I ask you to come
+|fear|*timeo ne*|*timeo ne veniat*: I fear that he may come
+A negative purpose uses *ne*; a negative result uses *ut non*.
+*Ut* with the **indicative** is different. It means “as” or “when”: *ut scriptum est*, “as it is written”.
+> Sic enim Deus dilexit mundum, ut Filium suum unigenitum daret. = For God so loved the world, as to give his only begotten Son. (Jo 3:16)
+> Vigilate et orate ut non intretis in tentationem. = Watch ye, and pray that ye enter not into temptation. (Mt 26:41)
+? *ut vidit* (indicative) | in order to see | *when he saw | so that he saw :: *ut* + indicative: as, when.
+? *ne moriatur* | *so that he may not die | he does not die | because he dies :: Negative purpose.
+? What does *ita … ut* introduce? | purpose | *result | fear :: “in such a way that”.
+
+@3|Past subjunctives and cum|“When he had said this”
+The **imperfect** subjunctive is the whole infinitive plus endings: *amare-m, dicere-t, esse-nt*. The **pluperfect** is the perfect infinitive plus endings: *dixisse-t, venisse-nt*. The **perfect** has *-erim, -eris, -erit*.
+Which tense appears depends on the main verb:
+|Main verb|Same time or later|Earlier
+|present, future|present: *ut veniat*|perfect: *venerit*
+|past|imperfect: *ut veniret*|pluperfect: *venisset*
+In stories, *cum* + subjunctive means “when” or “since”: *cum venisset*, “when he had come”; *cum esset*, “while he was”. It can also mean “although”, especially with *tamen* later on.
+*Cum* + indicative is a plain “when”, often “whenever”: *cum oratis*, “when you pray”.
+> Cum ergo natus esset Jesus in Bethlehem Juda. = When Jesus therefore was born in Bethlehem of Juda. (Mt 2:1)
+> Cum autem jejunatis, nolite fieri sicut hypocritae, tristes. = And when you fast, be not as the hypocrites, sad. (Mt 6:16)
+? *cum audisset* | when he hears | *when he had heard | while he heard :: Shortened pluperfect subjunctive of *audio*.
+? *diceret* is built from | the perfect stem | *the infinitive *dicere* | the participle :: Infinitive + t.
+? *venerunt ut viderent* | *they came to see | they came and saw | they come to see :: Past main verb, so imperfect subjunctive.
+
+@3|“That” in the Bible|dico quod, quia, quoniam
+Classical Latin says “I say that he is coming” with an infinitive. The Vulgate more often follows Greek and uses *quod*, *quia* or *quoniam* with an ordinary verb.
+|Latin|Meaning
+|*scimus quia verax es*|we know that you are truthful
+|*vidit quod esset bonum*|he saw that it was good
+|*dico vobis quoniam …*|I tell you that …
+So after a verb of saying, knowing, seeing or believing, translate *quia* and *quoniam* as “that”, not “because”.
+Sometimes *quia* only opens direct speech, like a quotation mark: *dixit quia non sum*, “he said, ‘I am not’”.
+*An* and *si* introduce “whether”.
+> Scimus quia a Deo venisti magister. = We know that thou art come a teacher from God. (Jo 3:2)
+> Amen dico vobis, quia unus vestrum me traditurus est. = Amen I say to you, that one of you is about to betray me. (Mt 26:21)
+? *scio quia vivit* | I know because he lives | *I know that he lives | I know who lives :: After *scio*, *quia* is “that”.
+? *non veni quia timebam* | *I did not come because I was afraid | I did not come that I feared | I came :: Here *quia* gives a reason.
+? *vidit quod* | he saw which | *he saw that | he saw because :: A verb of seeing + *quod*.
+
+@3|Comparison|major, melior, sanctissimus
+|Plain|More|Most
+|sanctus holy|sanctior, sanctius|sanctissimus
+|fortis strong|fortior, fortius|fortissimus
+|bonus good|melior, melius|optimus
+|malus bad|pejor, pejus|pessimus
+|magnus great|major, majus|maximus
+|parvus small|minor, minus|minimus
+|multus much|plus, plures|plurimus
+The “more” form has third-declension endings: *majorem, majores, majora*. The forms in -ius are neuter, and they serve as adverbs too: *fortius*, “more strongly”.
+“Than” is *quam*, or simply the ablative: *major Salomone* = *major quam Salomon*.
+The “most” form often just means “very”: *altissimus*, “the Most High”. The Vulgate also says it in Hebrew style: *bonum est … quam*, “it is better … than”, and *sanctum sanctorum*, “the holy of holies”.
+> Major autem horum est caritas. = But the greatest of these is charity. (1Cor 13:13)
+> Ecce plus quam Salomon hic. = Behold a greater than Solomon here. (Mt 12:42)
+? *fortior me* | my strong one | *stronger than I | strongest to me :: Ablative of comparison.
+? *minimus* | smaller | *smallest, least | small :: parvus, minor, minimus.
+? *melius* | the best | *better | well :: Neuter or adverb of *melior*.
+
+@3|Numbers|unus to mille
+|Number|Cardinal|Ordinal
+|1|unus, una, unum|primus
+|2|duo, duae, duo|secundus, alter
+|3|tres, tria|tertius
+|4|quattuor|quartus
+|5|quinque|quintus
+|6|sex|sextus
+|7|septem|septimus
+|8|octo|octavus
+|9|novem|nonus
+|10|decem|decimus
+|12|duodecim|duodecimus
+|20|viginti|vicesimus
+|40|quadraginta|quadragesimus
+|100|centum|centesimus
+|1000|mille, millia|millesimus
+Only *unus, duo, tres* and the hundreds from *ducenti* change their endings. *Unus* has the genitive *unius* and dative *uni*, like *ille*.
+*Millia* takes a genitive: *quinque millia virorum*, “five thousand men”.
+Hours count from sunrise: *hora tertia* is about nine in the morning, *hora nona* about three in the afternoon. *Septies* is “seven times”, *bis* “twice”, *ter* “three times”.
+> Sex diebus operaberis, et facies omnia opera tua. = Six days shalt thou labour, and shalt do all thy works. (Ex 20:9)
+> Ego et Pater unum sumus. = I and the Father are one. (Jo 10:30)
+? *hora nona* is about | nine in the morning | *three in the afternoon | nine at night :: Nine hours after sunrise.
+? *duo millia hominum* | two men in a thousand | *two thousand people | the second thousand :: *millia* + genitive.
+? *septimus* | seven | *seventh | seven times :: Ordinal.
+
+@3|Hebrew habits in Latin|et factum est, respondens dixit
+Jerome kept many turns of phrase from Hebrew and Greek. Once you know them, whole pages open up.
+|Latin|Word for word|Sense
+|*et factum est*|and it was done|it came to pass
+|*respondens dixit*|answering said|answered
+|*multiplicans multiplicabo*|multiplying I will multiply|I will surely multiply
+|*morte morieris*|you will die by death|you will certainly die
+|*vir ad proximum suum*|a man to his neighbour|to one another
+|*in manu*|in the hand|by means of
+|*a facie*|from the face|from before, because of
+|*omnis caro*|all flesh|everybody
+|*non … omnis*|not … all|no … at all
+|*filii Israel*|sons of Israel|Israelites
+|*apposuit dicere*|he added to say|he said again
+Names from Hebrew often have no endings: *Dominus dixit ad Abraham*, *filius David*. Only the context gives their case.
+*Si* in an oath means “certainly not”: *si introibunt in requiem meam*, “they shall not enter my rest”.
+> Et factum est vespere et mane, dies secundus. = And the evening and morning were the second day. (Gn 1:8)
+> Pulvis es et in pulverem reverteris. = Dust thou art, and into dust thou shalt return. (Gn 3:19)
+? *morte morieris* | you will die in death’s place | *you will certainly die | death will die :: Hebrew emphasis by repeating the idea.
+? *et factum est* at the start of a story | and he made it | *it came to pass that | and it is a fact :: A story opener.
+? The case of *Abraham* in *dixit ad Abraham* | nominative | *accusative, though it has no ending | genitive :: *ad* takes the accusative.

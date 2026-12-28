@@ -1,0 +1,10 @@
+apostolus.n=apostle, one sent
+euangelium.n=gospel, good news
+scriptura.n=scripture, writing
+christus.n=anointed one; Christ
+iudaeus.n=Jew; of Judaea
+pharisaeus.n=Pharisee
+excelsus.a=high, lofty; the Most High
+pascha.n=Passover, Easter
+oriens.n=east; rising sun
+leuites.n=Levite

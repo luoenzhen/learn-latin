@@ -2,6 +2,8 @@
 
 A Latin course in English for complete beginners. It ends in reading the Vulgate and Dante's Latin works.
 
+Live at https://luoenzhen.github.io/learn-latin/
+
 - 2,118 words in five stages, chosen by how often they appear in the Vulgate and in Dante
 - 61 grammar lessons with recorded examples and questions
 - 50 passages with recordings and translations

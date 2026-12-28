@@ -124,6 +124,10 @@ function prefs() {
   $('#exp').onclick = async () => {
     const data = store.exportAll(), name = `latin-from-zero-${srs.dayKey(Date.now())}.json`;
     if (window.claude?.use) { try { const dl = await claude.use('downloads'); if (dl) { await dl.save({ filename: name, data }); return; } } catch { return toast('The backup was not saved.'); } }
+    else { // a plain website: an ordinary download
+      const link = document.createElement('a'); link.href = URL.createObjectURL(new Blob([data], { type: 'application/json' })); link.download = name;
+      link.click(); setTimeout(() => URL.revokeObjectURL(link.href), 10000); return;
+    }
     openDialog(`<h2>Backup</h2><p>Copy this text and keep it in a file ending in .json.</p><textarea readonly rows="8" aria-label="Backup text">${esc(data)}</textarea><div class="row"><button class="btn" id="cp">Copy</button><button class="btn quiet" data-close>Close</button></div>`, 'Backup');
     dlg.onclick = null; $('#cp').onclick = async () => { try { await navigator.clipboard.writeText(data); toast('Copied.'); } catch { $('textarea', dlg).select(); toast('Press copy on your keyboard.'); } };
   };
@@ -151,7 +155,7 @@ function sources() {
 // ---- sync, routes
 function syncText() {
   const s = store.sync, t = s.blocked ? 'Not being saved' : { local: '', connecting: '', saving: 'Saving', synced: 'Saved', error: 'Saved on this device' }[s.state]; $('#sync').textContent = t || '';
-  const w = $('#where'); if (w) w.textContent = s.blocked ? 'This browser does not let the page store anything, so progress is lost when you close it. Save a backup before you go.' : s.state === 'synced' || s.state === 'saving' ? 'Your progress is saved to your account and follows you to your other devices. Only you can see it.' : 'Your progress is saved in this browser.' + (s.state === 'error' ? ' It could not reach your account just now and will try again.' : '');
+  const w = $('#where'); if (w) w.textContent = s.blocked ? 'This browser does not let the page store anything, so progress is lost when you close it. Save a backup before you go.' : s.state === 'synced' || s.state === 'saving' ? 'Your progress is saved to your account and follows you to your other devices. Only you can see it.' : 'Your progress is saved in this browser.' + (s.state === 'error' ? ' It could not reach your account just now and will try again.' : window.claude?.use ? '' : ' To move it to another device, save a backup here and restore it there.');
 }
 let turn = 0, busy = false;
 const TITLES = { today: 'Today', sounds: 'Sounds', words: 'Words', grammar: 'Grammar', read: 'Read', bible: 'The Vulgate', dante: 'Dante', progress: 'Progress', prefs: 'Preferences', sources: 'Sources', lesson: 'Study', test: 'Test' };

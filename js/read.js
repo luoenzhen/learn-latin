@@ -83,6 +83,7 @@ panel.addEventListener('click', e => { if (e.target.closest('[data-x]')) { const
 
 export async function text(id, still) {
   const t = await d.text(id); if (!still()) return;
+  if (!t) { location.replace('#read'); return; }
   const meta = d.texts.find(x => x.id === id), i = d.texts.indexOf(meta), nx = d.texts[i + 1];
   main.innerHTML = `<article class="read"><p class="crumb"><a href="#read">Passages</a>, stage ${ROMAN[t.s]}</p><h1${t.k === 'graded' ? ' lang="la"' : ''}>${esc(t.t)}</h1><p class="lead">${md(t.d)}</p>
   <p class="meta">${t.ref ? (t.b ? `<a href="#b-${t.b[0]}${t.b[1] ? '-' + t.b[1] : ''}">${esc(t.ref)}</a>. ` : esc(t.ref) + '. ') : ''}${t.k === 'italian' ? 'Under each English line are the Latin words behind the Italian.' : `You have learned ${pct(d.coverage(meta))} of its words.`}</p>
@@ -105,13 +106,17 @@ export function bible() {
   <form class="jump"><label for="ref">Go to a passage</label><input id="ref" placeholder="John 3:16" autocomplete="off" autocapitalize="off" spellcheck="false"><button class="btn">Open</button></form>
   <h2>New Testament</h2>${grid(d.idx.b.slice(nt))}<h2>Old Testament</h2>${grid(d.idx.b.slice(0, nt))}`;
   $('.jump').onsubmit = e => {
-    e.preventDefault(); const m = /^\s*(\d?\s*[\p{L} ]+?)\s*(\d+)?(?:\s*[:.,]\s*(\d+))?\s*$/u.exec($('#ref').value), k = s => s.toLowerCase().replace(/\s/g, '');
-    const b = m && (d.idx.b.find(x => k(x[0]) === k(m[1]) || k(x[1]) === k(m[1])) || d.idx.b.find(x => k(x[1]).startsWith(k(m[1]))));
+    e.preventDefault(); const m = /^\s*(\d?\s*[\p{L} ]+?)\s*(\d+)?(?:\s*[:.,]\s*(\d+)(?:\s*[-–—]\s*\d+)?)?\s*$/u.exec($('#ref').value), k = s => s.toLowerCase().replace(/\s/g, '');
+    const n = m && (ALIAS[k(m[1])] || k(m[1])), b = n && (d.idx.b.find(x => k(x[0]) === n || k(x[1]) === n) || d.idx.b.find(x => k(x[1]).startsWith(n)));
     if (!b) return toast('No book by that name. Try “Genesis 1” or “John 3:16”.');
     const ch = Math.min(+m[2] || 1, b[2]); goto = +m[3] || 0; location.hash = `#b-${b[0]}-${ch}`;
   };
 }
 let goto = 0;
+// other names and short forms people type for the books; the values are the keys in index.json, in lower case
+const ALIAS = Object.fromEntries('jn=jo,mk=mc,lk=lc,1jn=1jo,2jn=2jo,3jn=3jo,jas=jac,rv=apc,apocalypse=apc,php=phlp,phm=phlm,canticle=ct,canticles=ct,canticleofcanticles=ct,sg=ct,songofsolomon=ct,ecclesiasticus=sir,qoheleth=ecl,jdg=jdc,jgs=jdc,ezk=ez,isaias=is,jeremias=jr,ezechiel=ez,osee=os,abdias=abd,jonas=jon,micheas=mch,habacuc=hab,sophonias=soph,aggeus=agg,zacharias=zach,malachias=mal,tobias=tob,josue=jos,nehemias=neh,esdras=esr,1esdras=esr,2esdras=neh,1paralipomenon=1par,2paralipomenon=2par,1kgs=3rg,2kgs=4rg,1sm=1rg,2sm=2rg,3kings=3rg,4kings=4rg,1machabees=1mcc,2machabees=2mcc,1mc=1mcc,2mc=2mcc,ti=tit,wis=sap,actsoftheapostles=act,psalmi=ps'.split(',').map(x => x.split('=')));
+// the Vulgate counts most psalms one lower than Hebrew and most English Bibles
+const hebrew = n => n < 9 || n > 147 ? '' : n === 9 ? 'Psalms 9 and 10' : n < 113 ? `Psalm ${n + 1}` : n === 113 ? 'Psalms 114 and 115' : n < 116 ? 'part of Psalm 116' : n < 146 ? `Psalm ${n + 1}` : 'part of Psalm 147';
 export function dante() {
   main.innerHTML = `<h1>Read</h1>${tabs('dante')}<p class="lead">Everything Dante wrote in Latin, with every word analysed. There is no translation here: by stage V you read it with the word notes alone. The Commedia itself is in Italian, and <a href="#t-i1">its opening lines</a> show how close that is.</p>
   <ul class="works">${DAN().map(w => `<li><a href="#b-${w.k}"><b lang="la">${esc(w.t)}</b><span>${esc(w.desc)}</span></a></li>`).join('')}</ul>
@@ -132,7 +137,7 @@ export async function book(id, ch, still) {
   const i = bk.ch.findIndex(c => hash(c[0]) === ch), c = bk.ch[i]; if (!c) { location.replace('#b-' + id); return; }
   const name = b ? (id === 'Ps' ? `Psalm ${c[0]}` : `${title} ${c[0]}`) : bk.ch.length === 1 ? title : `${title}, ${part.toLowerCase()} ${c[0]}`;
   const link = k => bk.ch[k] ? `#b-${id}-${hash(bk.ch[k][0])}` : '';
-  main.innerHTML = `<article class="read"><p class="crumb"><a href="#${bk.ch.length > 1 ? 'b-' + id : home}">${esc(title)}</a></p><h1${b ? '' : ' lang="la"'}>${esc(name)}</h1><p class="meta">You have learned ${pct(chCover(bk, c))} of its words.${b ? '' : ' Tap a word for its meaning.'}</p>
+  main.innerHTML = `<article class="read"><p class="crumb"><a href="#${bk.ch.length > 1 ? 'b-' + id : home}">${esc(title)}</a></p><h1${b ? '' : ' lang="la"'}>${esc(name)}</h1><p class="meta">${id === 'Ps' && hebrew(+c[0]) ? `This is ${hebrew(+c[0])} in most modern Bibles. ` : ''}You have learned ${pct(chCover(bk, c))} of its words.${b ? '' : ' Tap a word for its meaning.'}</p>
   ${tools(audio.hasVoice(), !!b, true)}<div class="reader">${c[1].map(l => lineHtml(bk, l, false)).join('')}</div>
   <div class="row">${link(i - 1) ? `<a class="btn quiet" href="${link(i - 1)}">Previous</a>` : ''}${link(i + 1) ? `<a class="btn" href="${link(i + 1)}">Next: ${esc(bk.ch[i + 1][0])}</a>` : ''}</div></article>`;
   wire(bk, c[1], null);

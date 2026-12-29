@@ -5,6 +5,8 @@ export const main = $('#main');
 export const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 // **bold** and *Latin* in the lessons
 export const md = s => esc(s).replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>').replace(/\*(.+?)\*/g, '<i lang="la">$1</i>');
+export const note = w => w.x ? `<p class="note">${md(w.x)}</p>` : '';
+export const head = w => w.h.split(/[,(;/]/)[0].trim(); // the word itself, without its other dictionary forms
 export const plain = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/j/g, 'i').replace(/v/g, 'u').replace(/æ/g, 'ae').replace(/œ/g, 'oe').trim();
 export const count = (n, one, many = one + 's') => `${n.toLocaleString('en')} ${n === 1 ? one : many}`;
 export const pct = x => Math.round(x * 100) + '%';

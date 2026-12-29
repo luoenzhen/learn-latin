@@ -82,7 +82,7 @@ With *videtur, dicitur, creditur* the subject stays nominative: *homo dicitur es
 |*quatenus*|subjunctive|so that (medieval)
 |*quin*|subjunctive|but that, without
 |*quominus*|subjunctive|from (doing)
-|*ut … ne, ne … quidem*|–|not even
+|*ne … quidem*|–|not even
 After *non dubito*, *quin* means “that”: *non dubito quin sit*, “I do not doubt that it is”.
 An opening *cum* in Dante usually gives a reason and is answered by the main verb much later. *Cum neminem ante nos … inveniamus … temptabimus*: “Since we find that no one before us … we shall try”.
 > Quod si ita est, quis erit qui humanum genus optime se habere non dicat ? = And if this is so, who will there be to deny that the human race is at its best? (Monarchia 1.12.7)

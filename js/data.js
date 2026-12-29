@@ -3,11 +3,11 @@ import * as store from './store.js';
 import * as srs from './srs.js';
 const json = u => fetch(u).then(r => { if (!r.ok) throw new Error(u + ' ' + r.status); return r.json(); });
 export let idx = null, grammar = null, texts = null;
-export const words = []; // id -> {id,h,l,g,f,e,n,d,s}
+export const words = []; // id -> {id,h,l,g,f,e,n,d,x,s}; x is a line on spelling or look-alikes
 export async function boot() {
   const parts = await Promise.all([json('data/index.json'), json('data/grammar.json'), json('data/texts.json'), ...[1, 2, 3, 4, 5].map(s => json(`data/w${s}.json`))]);
   [idx, grammar, texts] = parts;
-  parts.slice(3).forEach((list, k) => { for (const [id, h, l, g, f, e, n, d] of list) words[id] = { id, h, l, g, f, e, n, d, s: k + 1 }; });
+  parts.slice(3).forEach((list, k) => { for (const [id, h, l, g, f, e, n, d, x] of list) words[id] = { id, h, l, g, f, e, n, d, x, s: k + 1 }; });
 }
 const kept = new Map();
 const keep = (key, f) => { if (!kept.has(key)) { kept.set(key, f().catch(e => { kept.delete(key); throw e; })); if (kept.size > 12) kept.delete(kept.keys().next().value); } return kept.get(key); };

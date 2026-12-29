@@ -7,12 +7,13 @@ import * as gram from './grammar.js';
 import * as exam from './exam.js';
 import * as read from './read.js';
 import { vault } from './vault.js';
-import { $, $$, main, esc, md, plain, shuffle, playBtn, wordBtn, count, pct, ROMAN, toast, dlg, openDialog, sound } from './ui.js';
+import { $, $$, main, esc, md, head, plain, shuffle, playBtn, wordBtn, count, pct, ROMAN, toast, dlg, openDialog, sound } from './ui.js';
 import { openWord, status, when } from './entry.js';
 const sizes = () => [1, 2, 3, 4, 5].map(s => d.idx.start[s] - d.idx.start[s - 1]);
 
 // ---- today
 function today() {
+  shownPlan = planKey();
   const p = d.plan(), t = d.tally(), newcomer = !t.n && !t.g, pic = vault(t.per, sizes()), todo = p.reviews.length + p.fresh.length + (p.lesson >= 0 ? 1 : 0), run = d.streak();
   const bits = [p.reviews.length && count(p.reviews.length, 'review'), p.lesson >= 0 && 'one grammar lesson', p.fresh.length && count(p.fresh.length, 'new word')].filter(Boolean);
   const said = bits.length > 1 ? bits.slice(0, -1).join(', ') + ' and ' + bits.at(-1) : bits[0] || '';
@@ -56,6 +57,7 @@ async function sounds(still) {
 // ---- words
 // the unchanging part of each dictionary form: fac-, fec-, fact-
 const stems = w => /noun|verb$|adjective/.test(w.l) ? plain(w.h).split(/,\s*/).map(x => x.split(' ')[0].replace(/(?:are|ere|ire|ari|iri|eri|ium|ius|um|us|is|es|ae|em|or|os|a|o|i|e)$/, '')).filter(x => x.length > 2) : [];
+const fold = s => s.replace(/[ao]e/g, 'e').replace(/ph/g, 'f').replace(/h/g, '').replace(/y/g, 'i').replace(/ti(?=[aeiou])/g, 'ci').replace(/(.)\1/g, '$1');
 let filt = { stage: '1', q: '', st: '', kind: '' }, shownWords = 60, keys = null;
 function wordsPage() {
   const t = d.tally();
@@ -66,7 +68,7 @@ function wordsPage() {
   <label>Progress <select id="wt"><option value="">All</option><option value="no">Not started</option><option value="on">In review</option><option value="hard">Often forgotten</option><option value="ok">Known</option></select></label></form>
   <p id="wn" class="meta" role="status"></p><ul class="words" id="wl"></ul><button class="btn quiet" id="wm">Show more</button>${d.own().length ? `<h2>Words you added while reading</h2><ul class="words">${d.own().map(o => `<li><div><b lang="la">${esc(o.h)}</b><span>${esc(o.g)}</span></div><em>${status(o.c)}</em><button class="btn quiet small" data-rm="${esc(o.key)}">Remove</button></li>`).join('')}</ul>` : ''}`;
   $('#ws').value = filt.stage; $('#wk').value = filt.kind; $('#wt').value = filt.st;
-  keys ||= d.words.map(w => [plain(w.h), plain([...(w.f || [])].join(' ')), w.g.toLowerCase(), stems(w)]);
+  keys ||= d.words.map(w => [plain(w.h), plain([...(w.f || []), ...(w.x || '').split('*').filter((_, i) => i % 2)].join(' ')), w.g.toLowerCase(), stems(w)]);
   const bent = (w, q) => keys[w.id][3].some(x => q.startsWith(x) && q.length - x.length < 7);
   const draw = () => {
     const q = plain(filt.q), qe = filt.q.trim().toLowerCase(), re = qe && new RegExp('(^|[^a-z])' + qe.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'));
@@ -74,16 +76,17 @@ function wordsPage() {
       if (filt.kind && !w.l.startsWith(filt.kind)) return false;
       if (!q && filt.stage && w.s !== +filt.stage) return false;
       const c = d.card(w.id); if (filt.st && !{ no: !d.started(c), on: srs.isActive(c), ok: !!c && c[0] >= srs.DONE, hard: !!c && c[4] >= 2 }[filt.st]) return false;
-      return !q || keys[w.id][0].split(/[ ,]+/).some(x => x.startsWith(q)) || (' ' + keys[w.id][1]).includes(' ' + q) || re.test(keys[w.id][2]);
+      return !q || keys[w.id][0].split(/[ ,;()/]+/).some(x => x.startsWith(q)) || (' ' + keys[w.id][1]).includes(' ' + q) || re.test(keys[w.id][2]);
     });
+    if (q.length > 2 && !l.length) { const fq = fold(q); l = d.words.filter(w => fold(keys[w.id][0] + ' ' + keys[w.id][1]).split(/[ ,;()/]+/).includes(fq)); } // coelum, celum, charitas
     if (q.length > 3 && !l.length) l = d.words.filter(w => bent(w, q)).sort((a, b) => fit(b, q) - fit(a, q)).slice(0, 12); // a form no table holds, such as fecerunt
     if (q) l.sort((a, b) => rank(a, q, qe) - rank(b, q, qe) || a.id - b.id);
     $('#wn').textContent = l.length ? `${count(l.length, 'word')}${q ? ' in all stages' : ''}` : 'Nothing found. Rarer words can still be looked up by tapping them in the library.';
-    $('#wl').innerHTML = l.slice(0, shownWords).map(w => { const c = d.card(w.id); return `<li>${wordBtn(w.id, w.h.split(',')[0])}<button class="open" data-id="${w.id}"><b lang="la">${esc(w.h)}</b><span>${esc(w.g)}</span></button><i class="dots" data-s="${c && c[0] >= 0 ? c[0] : ''}" title="${status(c)}"><svg viewBox="-10 -10 20 20" aria-hidden="true"><path d="M0-9 1.9-4.6 6.4-6.4 4.6-1.9 9 0 4.6 1.9 6.4 6.4 1.9 4.6 0 9-1.9 4.6-6.4 6.4-4.6 1.9-9 0-4.6-1.9-6.4-6.4-1.9-4.6Z"/></svg><span class="vh">${status(c)}</span></i></li>`; }).join('');
+    $('#wl').innerHTML = l.slice(0, shownWords).map(w => { const c = d.card(w.id); return `<li>${wordBtn(w.id, head(w))}<button class="open" data-id="${w.id}"><b lang="la">${esc(w.h)}</b><span>${esc(w.g)}</span></button><i class="dots" data-s="${c && c[0] >= 0 ? c[0] : ''}" title="${status(c)}"><svg viewBox="-10 -10 20 20" aria-hidden="true"><path d="M0-9 1.9-4.6 6.4-6.4 4.6-1.9 9 0 4.6 1.9 6.4 6.4 1.9 4.6 0 9-1.9 4.6-6.4 6.4-4.6 1.9-9 0-4.6-1.9-6.4-6.4-1.9-4.6Z"/></svg><span class="vh">${status(c)}</span></i></li>`; }).join('');
     $('#wm').hidden = l.length <= shownWords;
   };
   const fit = (w, q) => Math.max(...keys[w.id][3].map(x => q.startsWith(x) ? x.length : 0));
-  const rank = (w, q, qe) => { const h = keys[w.id][0].split(/[ ,]+/); return h[0] === q ? 0 : keys[w.id][2].split(/[,;(]/).some(x => x.trim() === qe) ? 1 : h.includes(q) || keys[w.id][1].split(' ').includes(q) ? 2 : 3; };
+  const rank = (w, q, qe) => { const h = keys[w.id][0].split(/[ ,;()/]+/); return h[0] === q ? 0 : keys[w.id][2].split(/[,;(]/).some(x => x.trim() === qe) ? 1 : h.includes(q) || keys[w.id][1].split(' ').includes(q) ? 2 : 3; };
   $('.filters').onsubmit = e => e.preventDefault();
   $('#wq').oninput = e => { filt.q = e.target.value; shownWords = 60; draw(); };
   for (const [id, k] of [['ws', 'stage'], ['wk', 'kind'], ['wt', 'st']]) $('#' + id).onchange = e => { filt[k] = e.target.value; shownWords = 60; draw(); };
@@ -146,7 +149,7 @@ function applyPrefs() { audio.opts.speed = d.pref('speed', 1); }
 
 function sources() {
   main.innerHTML = `<article class="lesson"><h1>Sources</h1><p class="lead">What this course is built from, and how far to trust it.</p>
-  <h2>Texts</h2><p>The Bible is the Clementine Vulgate from the <a href="https://vulsearch.sourceforge.net/" target="_blank" rel="noopener">Clementine Text Project</a>. The English is the Douay-Rheims version as printed in 1899. Both are in the public domain. Chapters 11 to 16 of Esther have no English here, because the edition used leaves them out.</p><p>Dante’s Latin works come from <a href="https://github.com/UniversalDependencies/UD_Latin-UDante" target="_blank" rel="noopener">UDante</a>, and part of the New Testament analysis from <a href="https://github.com/UniversalDependencies/UD_Latin-PROIEL" target="_blank" rel="noopener">PROIEL</a>. Both are shared under <a href="https://creativecommons.org/licenses/by-nc-sa/3.0/" target="_blank" rel="noopener">CC BY-NC-SA 3.0</a>: free to share and change with credit, not for sale, and under the same terms.</p>
+  <h2>Texts</h2><p>The Bible is the Clementine Vulgate from the <a href="https://vulsearch.sourceforge.net/" target="_blank" rel="noopener">Clementine Text Project</a>. The English is the Douay-Rheims version in Bishop Challoner’s revision, taken from <a href="https://www.gutenberg.org/ebooks/8300" target="_blank" rel="noopener">Project Gutenberg</a>. Both are in the public domain. The English was made in the eighteenth century from an older printing of the Vulgate, so now and then a verse does not match the Latin word for word.</p><p>Dante’s Latin works come from <a href="https://github.com/UniversalDependencies/UD_Latin-UDante" target="_blank" rel="noopener">UDante</a>, and part of the New Testament analysis from <a href="https://github.com/UniversalDependencies/UD_Latin-PROIEL" target="_blank" rel="noopener">PROIEL</a>. Both are shared under <a href="https://creativecommons.org/licenses/by-nc-sa/3.0/" target="_blank" rel="noopener">CC BY-NC-SA 3.0</a>: free to share and change with credit, not for sale, and under the same terms.</p>
   <h2>Word notes</h2><p>In Dante and in much of the New Testament, scholars parsed each word by hand, and the note says so. Elsewhere a program trained on their work chose the parsing. On sample pages it found the right dictionary word about 99 times in 100 and the right form about 94 times in 100, though those pages were of the same kind it learned from, so expect somewhat more slips in the Old Testament.</p><p>Meanings of rarer words come from Whitaker’s Words. Vowel lengths come from the data of <a href="https://github.com/Alatius/latin-macronizer" target="_blank" rel="noopener">latin-macronizer</a> (GPL 3).</p>
   <h2>Lessons and translations</h2><p>The grammar lessons, the easy readings, the meanings of the course words and the translations of Dante were written by Claude for this course. No Latin teacher has checked them.</p>
   <h2>Voice</h2><p>The recordings are made with a synthetic Italian voice, Paola from the <a href="https://github.com/rhasspy/piper" target="_blank" rel="noopener">Piper</a> project, following the rules of church pronunciation. The whole Vulgate and Dante’s complete works are read by your device’s Italian voice instead, if it has one.</p></article>`;
@@ -183,6 +186,11 @@ store.onChange(why => {
   if (why === 'sync' || why === 'blocked') syncText();
   if (why === 'remote' && d.idx) { applyPrefs(); if (!busy && ['today', 'progress'].includes(document.body.dataset.page) && !dlg.open) route(); }
 });
+// a page left open overnight, or until a review falls due, brings itself up to date
+let shownPlan = '';
+const planKey = () => { const p = d.plan(); return [srs.dayKey(Date.now()), p.reviews.length, p.fresh.length, p.lesson, when(d.nextDue())].join(); };
+function refresh() { if (!d.idx || busy || document.hidden || dlg.open || document.body.dataset.page !== 'today' || planKey() === shownPlan) return; today(); }
+setInterval(refresh, 20000); document.addEventListener('visibilitychange', refresh);
 async function open() {
   try { await d.boot(); } catch (e) { console.error(e); main.innerHTML = '<p class="loading">The course could not be loaded. Check your connection.</p><button class="btn">Try again</button>'; $('button', main).onclick = open; return; }
   applyPrefs(); route(); store.connect();

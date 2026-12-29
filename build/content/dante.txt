@@ -63,7 +63,7 @@ Mon-671=For this reason man needed a double guide, in keeping with his double en
 ? Who leads people to happiness in this life? | the Pope | *the Emperor | the philosophers alone
 ? *opus fuit homini* means | *man needed | man’s work was | he worked for man
 @d10|5|Mon-679,Mon-680,Mon-681,Mon-682|The last lines of Monarchia|Monarchia 3.15.16–18|Dante sums up his three questions and ends with a son and a father.
-Mon-679=And now I think that I have come close enough to the goal I set myself.
+Mon-679=And now I think I have well enough reached the goal I set myself.
 Mon-680=For the truth has been extracted about the question whether the office of Monarch is necessary for the good of the world, and the one whether the Roman people took the Empire to itself by right, and also the last, whether the authority of the Monarch depends directly on God or on someone else.
 Mon-681=The truth of this last question is not to be taken so strictly that the Roman Prince is not in some respect subject to the Roman Pontiff, since this mortal happiness is in some way ordered towards immortal happiness.
 Mon-682=Let Caesar, then, show Peter the reverence that a firstborn son should show his father, so that, lit by the light of a father’s grace, he may shine more powerfully on the world, over which he has been set by him alone who is ruler of all things spiritual and temporal.

@@ -27,14 +27,21 @@ Then open http://localhost:8000. As a plain website, progress is kept in the bro
 | `audio/` | recordings, many clips to a file; `data/audio.json` has their byte lengths |
 | `build/` | the scripts and hand-written content that made `data/` and `audio/` |
 
-The scripts ran in the order `s1.py` to `s9.py`, then `tts.py` for the voice, then `s9.py` again to pack the audio. They read downloaded sources from `/tmp/src` and the voice from `/tmp/voice`, and work in `/tmp/b` with the lessons and passages (`build/content/`) as `/tmp/b/c`. Afterwards the files in `data/t/` were merged into `data/passages.json`. Corrections to headwords go in `fixes()` in `s6.py`.
+The scripts ran in the order `s1.py` to `s9.py`, then `tts.py` for the voice, then `s9.py` again to pack the audio. They read downloaded sources from `/tmp/src` and the voice from `/tmp/voice`, and work in `/tmp/b` with the lessons and passages (`build/content/`) as `/tmp/b/c`. Afterwards the files in `data/t/` were merged into `data/passages.json`.
+
+Since then the files in `data/` are corrected in place, so `s1.py` to `s9.py` must not be run over them again. These scripts do it, and running one twice is harmless:
+
+- `build/fix.py`: headwords, word tables, meanings, notes on spelling and look-alikes. New corrections go here.
+- `build/unknown.py`: meanings for Bible words outside the course, from Whitaker's Words, the course's own headwords and `build/extra.txt`.
+- `build/english.py`: the English Bible.
+- `build/clips.py`: finds the recordings that a corrected headword needs made again, and packs them.
 
 ## Sources and licences
 
 | Part | Source | Terms |
 | --- | --- | --- |
 | Latin Bible | Clementine Text Project | public domain |
-| English Bible | Douay-Rheims, 1899 printing | public domain |
+| English Bible | Douay-Rheims, Challoner revision, from [Project Gutenberg](https://www.gutenberg.org/ebooks/8300) by way of [douay-rheims-json](https://github.com/isaacronan/douay-rheims-json) (MIT) | public domain |
 | Dante's Latin works, analysed | [UD Latin UDante](https://github.com/UniversalDependencies/UD_Latin-UDante) | CC BY-NC-SA 3.0 |
 | New Testament analysis | [UD Latin PROIEL](https://github.com/UniversalDependencies/UD_Latin-PROIEL) | CC BY-NC-SA 3.0 |
 | Vowel lengths | [latin-macronizer](https://github.com/Alatius/latin-macronizer) | GPL 3 |

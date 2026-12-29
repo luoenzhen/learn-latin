@@ -13,31 +13,41 @@ function pick() {
 if (synth) { pick(); synth.addEventListener?.('voiceschanged', () => { pick(); dispatchEvent(new Event('voice')); }); }
 export const hasVoice = () => !!voice;
 
-const load = (url, kind) => fetch(url).then(r => { if (!r.ok) throw new Error(url + ' ' + r.status); return r[kind](); });
+const load = (url, kind) => fetch(url, fresh).then(r => { if (!r.ok) throw new Error(url + ' ' + r.status); return r[kind](); });
 export const loadIndex = () => ready ||= load('data/audio.json', 'json').then(x => (lens = x)).catch(e => { ready = null; throw e; });
+// after an update of the course a browser may still hold an older list or an older pack: then the sizes disagree and both are fetched anew
+let fresh = {};
+const size = name => lens[name].reduce((a, b) => a + b, 0), check = (name, n) => { if (n !== size(name)) throw new Error('stale'); };
 const span = (list, i) => { let at = 0; for (let k = 0; k < i; k++) at += list[k]; return [at, list[i]]; };
 function pack(name) {
   if (!packs.has(name)) {
-    packs.set(name, load(`audio/${name}.mp3`, 'arrayBuffer').catch(e => { packs.delete(name); throw e; }));
+    packs.set(name, load(`audio/${name}.mp3`, 'arrayBuffer').then(b => { check(name, b.byteLength); return b; }).catch(e => { packs.delete(name); throw e; }));
     if (packs.size > 24) packs.delete(packs.keys().next().value);
   }
   return packs.get(name);
 }
 // a word is a few KB of a much larger file, so only its own bytes are asked for
-async function part(name, from, size) {
-  const r = await fetch(`audio/${name}.mp3`, { headers: { Range: `bytes=${from}-${from + size - 1}` } });
-  if (r.status === 206 && (r.headers.get('content-range') || '').startsWith(`bytes ${from}-`)) { const b = await r.arrayBuffer(); if (b.byteLength === size) return b; }
-  else if (r.status === 200) { const b = await r.arrayBuffer(); packs.set(name, Promise.resolve(b)); return b.slice(from, from + size); }
-  return (await pack(name)).slice(from, from + size);
+async function part(name, from, bytes) {
+  const r = await fetch(`audio/${name}.mp3`, { ...fresh, headers: { Range: `bytes=${from}-${from + bytes - 1}` } });
+  const range = r.headers.get('content-range') || '';
+  if (r.status === 206 && range.startsWith(`bytes ${from}-`)) { const total = +range.split('/')[1]; if (total) check(name, total); const b = await r.arrayBuffer(); if (b.byteLength === bytes) return b; }
+  else if (r.status === 200) { const b = await r.arrayBuffer(); check(name, b.byteLength); packs.set(name, Promise.resolve(b)); return b.slice(from, from + bytes); }
+  return (await pack(name)).slice(from, from + bytes);
 }
-async function clip(name, from, size) {
-  if (packs.has(name) || !/^[wg]\d/.test(name)) return (await pack(name)).slice(from, from + size);
+async function clip(name, i) {
+  const [from, bytes] = span(lens[name], i);
+  if (packs.has(name) || !/^[wg]\d/.test(name)) return (await pack(name)).slice(from, from + bytes);
   const key = name + ':' + from;
   if (!clips.has(key)) {
-    clips.set(key, part(name, from, size).catch(e => { clips.delete(key); throw e; }));
+    clips.set(key, part(name, from, bytes).catch(e => { clips.delete(key); throw e; }));
     if (clips.size > 80) clips.delete(clips.keys().next().value);
   }
   return (await clips.get(key)).slice(0); // decoding empties the buffer it is given
+}
+async function again(e, name, i) {
+  if (e.message !== 'stale') throw e;
+  fresh = { cache: 'reload' }; ready = null; packs.clear(); clips.clear();
+  try { await loadIndex(); return await clip(name, i); } finally { fresh = {}; }
 }
 // Sound goes through a media element: Web Audio alone is silent on an iPhone whose side switch is on mute.
 let el = null, freed = false, webOnly = false, url = '', node = null, ticket = 0, finish = () => {}, ended = Promise.resolve(false);
@@ -81,7 +91,7 @@ export async function play(name, i, through) {
   const key = [name, i, opts.speed].join();
   let buf = last.key === key ? last.buf : null;
   if (!buf) {
-    const raw = await decode(await clip(name, ...span(lens[name], i)));
+    const raw = await decode(await clip(name, i).catch(e => again(e, name, i)));
     if (t !== ticket) return false;
     buf = await stretch(ctx, raw, opts.speed); last = { key, buf };
   }
@@ -101,13 +111,16 @@ export async function play(name, i, through) {
 export const word = id => play('w' + Math.floor(id / 100), id % 100);
 export const line = (id, i) => play('t-' + id, i, true);
 export async function preload(id) {
-  try { await loadIndex(); const n = 'w' + Math.floor(id / 100); clip(n, ...span(lens[n], id % 100)).catch(() => {}); } catch { /* it will be fetched when played */ }
+  try { await loadIndex(); const n = 'w' + Math.floor(id / 100); clip(n, id % 100).catch(() => {}); } catch { /* it will be fetched when played */ }
 }
-// Church Latin spelled so that an Italian voice reads it well enough
+// Church Latin spelled so that an Italian voice reads it well enough. In some words, mostly names, a and e are two sounds
+const APART = /^(isra|micha|rapha|misa|nathana|isma|haza|asae|jezra|suba|joe|noe|gelboe|introe|poe(?=[mst])|aer(?=$|em$|a$))/i;
+export const italian = text => text.replace(/\s*\/\s*/g, ', ').replace(/\p{L}+/gu, w => (APART.test(w) ? w : w.replace(/[ao]e/g, 'e').replace(/^[AO]e/, 'E').replace(/^[AO]E/, 'E')))
+  .replace(/j/g, 'i').replace(/J/g, 'I').replace(/([^stx\s])ti(?=[aeiou])/g, '$1zi').replace(/ph/g, 'f').replace(/Ph/g, 'F').replace(/([mn])ihi/gi, '$1ichi').replace(/x/g, 'cs').replace(/y/g, 'i');
 export function speak(text) {
   if (!voice) return Promise.resolve(false);
   stop();
-  const t = ticket, u = new SpeechSynthesisUtterance(text.replace(/\s*\/\s*/g, ', ').replace(/j/g, 'i').replace(/J/g, 'I').replace(/ti(?=[aeiou])/g, 'zi').replace(/ph/g, 'f').replace(/([ao])e/g, 'e').replace(/([mn])ihi/g, '$1ichi').replace(/x/g, 'cs').replace(/y/g, 'i'));
+  const t = ticket, u = new SpeechSynthesisUtterance(italian(text));
   u.voice = voice; u.lang = 'it-IT'; u.rate = 0.85 * opts.speed;
   return new Promise(r => { u.onend = () => r(t === ticket); u.onerror = () => r(false); synth.speak(u); });
 }

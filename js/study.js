@@ -2,7 +2,7 @@
 import * as d from './data.js';
 import * as srs from './srs.js';
 import * as audio from './audio.js';
-import { $, $$, main, esc, md, plain, shuffle, wordBtn, playBtn, count, sound } from './ui.js';
+import { $, $$, main, esc, md, note, head, plain, shuffle, wordBtn, playBtn, count, sound } from './ui.js';
 import { example, when } from './entry.js';
 import { lessonBody } from './grammar.js';
 let q = [], at = 0, tot = null, shown = 0, live = false, keys = null;
@@ -52,8 +52,8 @@ function step() {
 }
 function present(it) {
   const w = d.words[it.id];
-  frame(`<p class="cue">New word</p><div class="big"><h1 lang="la">${esc(w.h.split(',')[0])}</h1>${wordBtn(w.id, w.h.split(',')[0])}</div>
-  ${w.h.includes(',') ? `<p class="parts" lang="la">${esc(w.h)}</p>` : ''}<p class="kind">${esc(w.l)}</p><p class="gloss">${esc(w.g)}</p>${example(w, false)}
+  frame(`<p class="cue">New word</p><div class="big"><h1 lang="la">${esc(head(w))}</h1>${wordBtn(w.id, head(w))}</div>
+  ${w.h.includes(',') ? `<p class="parts" lang="la">${esc(w.h)}</p>` : ''}<p class="kind">${esc(w.l)}</p><p class="gloss">${esc(w.g)}</p>${note(w)}${example(w, false)}
   <div class="row"><button class="btn" data-next>Next</button><button class="btn quiet" data-know>I already know it</button></div>`);
   $('[data-next]').onclick = next; focus('[data-next]'); say(w.id);
   $('[data-know]').onclick = () => {
@@ -70,31 +70,32 @@ function options(list, right, done) {
   };
 }
 function choose(it, kind) {
-  const w = d.words[it.id], list = shuffle([w, ...d.decoys(w, 3)]), right = list.indexOf(w), first = w.h.split(',')[0];
+  const w = d.words[it.id], list = shuffle([w, ...d.decoys(w, 3)]), right = list.indexOf(w), first = head(w);
   const ask = kind === 'la' ? `<p class="cue">What does it mean?</p><div class="big"><h1 lang="la">${esc(first)}</h1>${wordBtn(w.id, first)}</div>`
     : kind === 'hear' ? `<p class="cue">Listen. What does it mean?</p><div class="big ear">${wordBtn(w.id, 'the word')}</div><button class="link" data-show>I can’t listen now</button>`
       : `<p class="cue">Which is the Latin word?</p><div class="big"><h1>${esc(w.g)}</h1></div>`;
-  frame(`${ask}<div class="opts">${list.map((x, i) => `<button data-k="${i}"${kind === 'en' ? ' lang="la"' : ''}>${esc(kind === 'en' ? x.h.split(',')[0] : x.g)}</button>`).join('')}</div><div class="after"></div>`);
+  frame(`${ask}<div class="opts">${list.map((x, i) => `<button data-k="${i}"${kind === 'en' ? ' lang="la"' : ''}>${esc(kind === 'en' ? head(x) : x.g)}</button>`).join('')}</div><div class="after"></div>`);
   if (kind !== 'en') say(w.id);
   const sh = $('[data-show]'); if (sh) sh.onclick = () => { const h = document.createElement('h1'); h.lang = 'la'; h.textContent = first; $('.big').prepend(h); sh.remove(); };
   options(list, right, ok => after(it, ok, kind !== 'la'));
 }
 function typed(it) {
-  const w = d.words[it.id], first = w.h.split(',')[0];
+  const w = d.words[it.id];
   frame(`<p class="cue">Type the Latin word (dictionary form)</p><div class="big"><h1>${esc(w.g)}</h1></div><p class="kind">${esc(w.l)}</p>
   <form class="type"><input name="a" aria-label="Your answer in Latin" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" lang="la" placeholder="No need for long marks"><button class="btn">Check</button></form><button class="link" data-give>I don’t remember</button><div class="after"></div>`);
+  const other = /writes|written|shortened/.test(w.x || '') ? w.x.split('*').filter((_, i) => i % 2).map(plain) : [];
   const f = $('.type'); f.a.focus({ preventScroll: true });
   const end = ok => { f.a.disabled = true; f.querySelector('button').remove(); $('[data-give]')?.remove(); f.a.classList.add(ok ? 'right' : 'wrong'); after(it, ok, true); };
-  f.onsubmit = e => { e.preventDefault(); if (f.a.value.trim()) { const v = plain(f.a.value); end(v === plain(first) || v === plain(w.h) || w.h.split(',').some(x => plain(x) === v)); } };
+  f.onsubmit = e => { e.preventDefault(); if (f.a.value.trim()) { const v = plain(f.a.value); end(v === plain(w.h) || w.h.split(/[,;()/]/).some(x => plain(x) === v) || other.includes(v)); } };
   $('[data-give]').onclick = () => end(false);
 }
 function reveal(it) { // you judge yourself
   const o = it.t === 'o' ? d.own().find(x => x.key === it.id) : null, w = o || d.words[it.id];
   if (!w) return next();
-  frame(`<p class="cue">Say the meaning to yourself, then check</p><div class="big"><h1 lang="la">${esc(w.h.split(',')[0])}</h1>${o ? '' : wordBtn(w.id, w.h.split(',')[0])}</div><div class="after"><button class="btn" data-next>Show the answer</button></div>`);
+  frame(`<p class="cue">Say the meaning to yourself, then check</p><div class="big"><h1 lang="la">${esc(head(w))}</h1>${o ? '' : wordBtn(w.id, head(w))}</div><div class="after"><button class="btn" data-next>Show the answer</button></div>`);
   focus('[data-next]'); if (!o) say(w.id);
   $('[data-next]').onclick = () => {
-    $('.after').innerHTML = `<div class="answer">${parts(w)}<p class="gloss">${esc(w.g)}</p>${o ? '' : example(w, false)}</div>
+    $('.after').innerHTML = `<div class="answer">${parts(w)}<p class="gloss">${esc(w.g)}</p>${o ? '' : note(w) + example(w, false)}</div>
     <div class="grades"><button class="btn quiet" data-g="forget">Forgot</button><button class="btn quiet" data-g="vague">Unsure</button><button class="btn" data-g="know" data-next>Knew it</button><button class="btn quiet" data-g="easy">Easy</button></div>`;
     focus('[data-next]'); $('.grades').onclick = e => { const g = e.target.closest('button')?.dataset.g; if (g) { grade(it, g); next(); } };
   };
@@ -111,7 +112,7 @@ function grade(it, g) {
 const parts = w => w.h.includes(',') ? `<p class="parts" lang="la">${esc(w.h)}</p>` : ''; // a word with one form needs no second line
 function after(it, ok, kindShown) {
   const w = d.words[it.id], box = $('.after');
-  const info = `<div class="answer ${ok ? 'good' : 'bad'}" role="status"><p class="verdict">${ok ? 'Right.' : 'Not this time.'}</p>${kindShown || parts(w) ? `<p class="parts" lang="la">${esc(w.h)}</p>` : ''}<p class="gloss">${esc(w.g)}</p>${example(w, false)}</div>`;
+  const info = `<div class="answer ${ok ? 'good' : 'bad'}" role="status"><p class="verdict">${ok ? 'Right.' : 'Not this time.'}</p>${kindShown || parts(w) ? `<p class="parts" lang="la">${esc(w.h)}</p>` : ''}<p class="gloss">${esc(w.g)}</p>${note(w)}${example(w, false)}</div>`;
   if (kindShown) say(w.id);
   if (it.mode === 'first' || it.again) {
     if (it.mode === 'first' && !d.started(d.card(w.id))) { d.setCard(w.id, srs.learn(Date.now())); d.log(0); tot.new++; }

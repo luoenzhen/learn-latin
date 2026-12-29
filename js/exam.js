@@ -1,10 +1,10 @@
 // Tests are drawn fresh each time from the words and questions of a stage.
 import * as d from './data.js';
 import * as store from './store.js';
-import { $, $$, main, esc, md, shuffle, count, ROMAN, toast } from './ui.js';
+import { $, $$, main, esc, md, head, shuffle, count, ROMAN, toast } from './ui.js';
 import { STAGES } from './grammar.js';
 const take = (a, n) => shuffle(a).slice(0, n);
-function wordQ(w, back) { const list = shuffle([w, ...d.decoys(w, 3)]); return { ask: back ? esc(w.g) : `<i lang="la">${esc(w.h.split(',')[0])}</i>`, cue: back ? 'Which is the Latin word?' : 'What does it mean?', opts: list.map(x => back ? `<i lang="la">${esc(x.h.split(',')[0])}</i>` : esc(x.g)), a: list.indexOf(w) }; }
+function wordQ(w, back) { const list = shuffle([w, ...d.decoys(w, 3)]); return { ask: back ? esc(w.g) : `<i lang="la">${esc(head(w))}</i>`, cue: back ? 'Which is the Latin word?' : 'What does it mean?', opts: list.map(x => back ? `<i lang="la">${esc(head(x))}</i>` : esc(x.g)), a: list.indexOf(w) }; }
 function gramQ(i) { const g = d.grammar[i], q = g.q[Math.floor(Math.random() * g.q.length)], o = shuffle([0, 1, 2]); return { cue: g.t, ask: md(q[0]), opts: o.map(k => md(q[1][k])), a: o.indexOf(q[2]), why: q[3] }; }
 function draw(s, nw, ng) {
   const ws = take(d.words.filter(w => w.s === s), nw).map((w, i) => ({ ...wordQ(w, i % 3 === 2), s })), gs = take(d.idx.gs.map((x, i) => x === s ? i : -1).filter(i => i >= 0), ng).map(i => ({ ...gramQ(i), s }));

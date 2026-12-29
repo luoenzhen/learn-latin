@@ -25,6 +25,7 @@ Then open http://localhost:8000. As a plain website, progress is kept in the bro
 | `index.html`, `css/`, `js/` | the page |
 | `data/` | words, lessons, passages, and one file per book in `data/b/` |
 | `audio/` | recordings, many clips to a file; `data/audio.json` has their byte lengths |
+| `manifest.json`, `sw.js`, `icons/` | what makes the site installable and lets it work offline |
 | `build/` | the scripts and hand-written content that made `data/` and `audio/` |
 
 The scripts ran in the order `s1.py` to `s9.py`, then `tts.py` for the voice, then `s9.py` again to pack the audio. They read downloaded sources from `/tmp/src` and the voice from `/tmp/voice`, and work in `/tmp/b` with the lessons and passages (`build/content/`) as `/tmp/b/c`. Afterwards the files in `data/t/` were merged into `data/passages.json`.
@@ -35,6 +36,14 @@ Since then the files in `data/` are corrected in place, so `s1.py` to `s9.py` mu
 - `build/unknown.py`: meanings for Bible words outside the course, from Whitaker's Words, the course's own headwords and `build/extra.txt`.
 - `build/english.py`: the English Bible.
 - `build/clips.py`: finds the recordings that a corrected headword needs made again, and packs them.
+
+## Publish a change
+
+GitHub Pages serves `main`. Before a push that changes the site, run
+
+    python3 build/sw.py
+
+It writes the list of files and their hashes into `sw.js`. Installed copies only notice a new version when that list has changed.
 
 ## Sources and licences
 

@@ -7,6 +7,7 @@ import * as gram from './grammar.js';
 import * as exam from './exam.js';
 import * as read from './read.js';
 import { vault } from './vault.js';
+import * as pwa from './pwa.js';
 import { $, $$, main, esc, md, head, plain, shuffle, playBtn, wordBtn, count, pct, ROMAN, toast, dlg, openDialog, sound } from './ui.js';
 import { openWord, status, when } from './entry.js';
 const sizes = () => [1, 2, 3, 4, 5].map(s => d.idx.start[s] - d.idx.start[s - 1]);
@@ -121,13 +122,16 @@ function prefs() {
   ${sel('auto', 'Play words by themselves', [[1, 'Yes'], [0, 'No']], d.pref('auto', 1))}
   ${sel('type', 'Ask me to type words I know well', [[1, 'Yes'], [0, 'No']], d.pref('type', 1))}
   <h2>Your progress</h2><p id="where"></p><div class="row"><button class="btn quiet" id="exp">Save a backup</button><label class="btn quiet">Restore a backup<input type="file" id="imp" accept=".json,application/json" class="vh"></label><button class="btn quiet danger" id="reset">Start over</button></div>
+  <div id="device"></div>
   <h2>About</h2><p><a class="arrow" href="#sources">Where the texts, translations and voice come from</a></p>`;
   $$('.pref select').forEach(s => { s.onchange = () => { d.setPref(s.id, +s.value); if (s.id === 'speed') { audio.opts.speed = +s.value; sound(() => audio.word(13)); } if (s.id === 'perDay') $('.pref small').textContent = `At this pace the course takes ${pace()}.`; }; });
-  syncText();
+  syncText(); pwa.prefs();
   $('#exp').onclick = async () => {
     const data = store.exportAll(), name = `latin-from-zero-${srs.dayKey(Date.now())}.json`;
     if (window.claude?.use) { try { const dl = await claude.use('downloads'); if (dl) { await dl.save({ filename: name, data }); return; } } catch { return toast('The backup was not saved.'); } }
-    else { // a plain website: an ordinary download
+    else { // a plain website: an ordinary download, or the share sheet in an installed app on a phone, where downloads can go nowhere
+      const file = new File([data], name, { type: 'application/json' });
+      if (pwa.installed() && matchMedia('(pointer: coarse)').matches && navigator.canShare?.({ files: [file] })) { try { await navigator.share({ files: [file] }); return; } catch (e) { if (e.name === 'AbortError') return; } }
       const link = document.createElement('a'); link.href = URL.createObjectURL(new Blob([data], { type: 'application/json' })); link.download = name;
       link.click(); setTimeout(() => URL.revokeObjectURL(link.href), 10000); return;
     }
@@ -193,6 +197,6 @@ function refresh() { if (!d.idx || busy || document.hidden || dlg.open || docume
 setInterval(refresh, 20000); document.addEventListener('visibilitychange', refresh);
 async function open() {
   try { await d.boot(); } catch (e) { console.error(e); main.innerHTML = '<p class="loading">The course could not be loaded. Check your connection.</p><button class="btn">Try again</button>'; $('button', main).onclick = open; return; }
-  applyPrefs(); route(); store.connect();
+  applyPrefs(); route(); store.connect(); pwa.start(() => !busy && !dlg.open && !['t', 'b', 'g'].includes(document.body.dataset.page));
 }
 open();

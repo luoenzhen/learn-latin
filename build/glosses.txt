@@ -1,0 +1,1975 @@
+# heading as it stands in the library | right meaning | right heading (empty: keep it)
+castigō, castigāre, castigāvī, castigātum|punish, correct|castīgō, castīgāre, castīgāvī, castīgātum
+dēglutiō, dēglutīre, dēglutīvī, dēglutītum|swallow up|dēglūtiō, dēglūtīre, dēglūtīvī, dēglūtītum
+exinānīō, exinānīre, exinānīvī, exinānītum|empty out, lay bare|exināniō, exinānīre, exinānīvī, exinānītum
+commisceō, commiscēre, commiscuī, commīstum|mix together|commisceō, commiscēre, commiscuī, commixtum
+misceō, miscēre, miscuī, mistum|mix|misceō, miscēre, miscuī, mixtum
+permisceō, permiscēre, permiscuī, permistum|mix together|permisceō, permiscēre, permiscuī, permixtum
+sculptilis, sculptile|carved; (neuter) idol, graven image|
+gymnasium, gymnasiī|training place, school|
+clērus, clērī|lot, share; clergy|
+corrīgia, corrīgiae|shoelace, sandal strap|corrigia, corrigiae
+adūstiō, adūstiōnis|burning, burn|adustiō, adustiōnis
+exāmen, exāminis|swarm; balance; weighing, judgement|
+adoleō|burn (incense, an offering)|
+aēneus|bronze, of bronze|
+serō, serere|sow, plant|
+paveō|be afraid, tremble|
+adjiciō|add, increase; (+ infinitive) do again|
+suburbānum|land around a city, suburb|
+suburbānī|lands around a city, suburbs|suburbāna, suburbānōrum
+fabricō|make, build, forge|
+dējiciō|throw down, cast down|
+abjiciō|throw away, cast off|
+accingō|gird; get ready|
+recēnseō|count, number|
+conculcō|trample, tread down|
+expandō|spread out, stretch out|
+rōbur|strength; oak|
+cōnsulō|ask for advice, consult|
+cōnsecrō|consecrate, dedicate|
+ēn|behold! see!|
+humus|ground, earth|
+adversum, adversī|opposite side: ex adverso = opposite|
+sileō|be silent, be still|
+rōs|dew|
+clipeus|round shield|clipeus, clipeī
+īnferus|lower, below; (plural) the world below|
+lībāmen|drink-offering, libation|
+trānsgredior|cross, pass over; transgress|
+intereō|perish, die|
+incēdō|walk, go, march|
+nimius|too much, too great|
+irrītō|provoke, anger|
+comminuō|break in pieces, crush|
+occupō|seize, take hold of|
+rītus|rite, ceremony, custom|
+lēgitimus|lawful; (neuter) law, ordinance|
+collocō|place, set, station|
+intrīnsecus|inside, within|
+dēlectō|delight, please|
+būcina|trumpet, horn|
+superexaltō|exalt above|
+arx|citadel, stronghold|
+expugnō|take by storm, conquer|
+exterminō|drive out, destroy|
+adulēscentia|youth|
+ēnārrō|tell in full, relate|
+dīlātō|widen, enlarge|
+exquīrō|seek out, search for|
+compōnō|put together, arrange; compare|
+sculpō|carve, engrave|
+pangō|fix, fasten; make (a covenant)|
+tingō|dip, wet, dye|
+plānctus|wailing, mourning|
+repōnō|put back; lay up, store|
+vīcēsimus|twentieth|
+uigesimus|twentieth|vīcēsimus, vīcēsima, vīcēsimum
+rēgius|royal, of a king|
+ānulus|ring|
+vēlōx|swift, quick|
+sublīmis|high, lofty|
+ēveniō|happen, turn out; come out|
+vulnus|wound|
+ūber, ūberis|breast; richness|
+hyacinthus|violet-blue cloth; jacinth (a gem)|
+dēlinquō|do wrong, offend, fail|
+immittō|send in, let loose|
+cubīle|bed; lair, den|
+arō|plough|
+color|colour|
+minuō|lessen, reduce|
+imber|rain, shower|
+turpitūdō|shame, disgrace; nakedness|
+aedēs|temple; house|
+cultus|worship; care; dress, adornment|
+peregrīnor|live as a stranger, travel abroad|
+gressus|step, going|
+centēsimus|hundredth; a hundredfold|
+sollemnis|solemn, festal; (neuter) feast|
+exerceō|exercise, practise, carry on|
+commoror|stay, remain, linger|
+hordeum|barley|
+aequus|equal, level; fair, just|
+adjūrō|put under oath, charge solemnly|
+lūcus|grove, sacred grove|
+rapīna|robbery, plunder|
+dēmōlior|tear down, destroy|
+arripiō|seize, take hold of|
+aciēs|battle line; edge|
+prōsperus|prosperous, favourable|
+retrorsus|back, backwards|
+adnūntiat|announce, proclaim|annūntiō, annūntiāre, annūntiāvī, annūntiātum
+chorus|dance; choir|
+splendor|brightness, splendour|
+ortus|rising (of the sun), dawn, east|
+congregātiō|gathering, assembly, congregation|
+ventilō|winnow, fan; toss|
+ērumpō|burst out, break forth|
+assistō|stand by, stand before|
+efferō, efferāre|carry out, lift up|efferō, efferre, extulī, ēlātum
+cisterna|cistern, well|
+flōs|flower|
+tābēscō|melt, waste away|
+expiō|atone for, cleanse|
+compellō|force, compel|
+expellō|drive out|
+longinquus|distant, far off|
+fornāx|furnace, oven|
+bellō|fight, wage war|
+decima|tithe, tenth part|
+byssus|fine linen|
+byssum|fine linen|byssus, byssī
+plaustrum|wagon, cart|
+augeō|increase, enlarge|
+austrālis|southern, of the south|
+memorō|mention, call to mind|
+palātium|palace|
+līlium|lily|
+acervus|heap, pile|
+calumnia|false accusation, oppression|
+allēlūja|alleluia (praise the Lord)|
+pōtō|drink; give to drink|
+marītus, marītī|husband|
+marītus, marīta|married; (noun) husband|
+cilicium|sackcloth, goat-hair cloth|
+rugiō|roar|
+formīdō, formīdinis|fear, dread|
+superus|upper, above|
+dēfluō|flow down; fall away|
+deinceps|in succession; from then on|
+necnon|and also, and indeed|
+dīmicō|fight, struggle|
+incurvō|bend, bow down|
+negōtiātor|merchant, trader|
+stupor|amazement, numbness|
+flagellum|whip, scourge|
+siccō|dry, dry up|
+cōnfugiō|flee for refuge|
+extollō|lift up, raise|
+pedes|foot soldier; on foot|
+flectō|bend, bow; turn|
+jūgīs|continually, always|jūgiter
+jūgis|continual, unending|
+cōnsuēscō|be accustomed, get used to|
+rādō|shave, scrape|
+amātor|lover|
+cēlō|hide, conceal|
+līmen|threshold, entrance|
+faber|craftsman, smith, carpenter|
+quaesō|I beg, please|
+fīniō|end, finish|
+ōrāculum|oracle; mercy seat, inner shrine|
+dorsum|back|
+cōnflō|melt, cast (metal); blow up (a fire)|
+spīca|ear of corn|
+catulus|young animal, cub, whelp|
+ops|power, help; (plural) riches|
+mūnītus|fortified, strong|
+fugō|put to flight, rout|
+ubīcumque|wherever|
+vīsitātiō|visit, visitation|
+penitus|deep within; utterly|
+āmoveō|move away, remove|
+contemplō|look at, consider|
+cutis|skin|
+expōnō|put out, set forth, explain|
+vastitās|desolation|
+trādūcō|bring across, lead over|
+fūnis|rope, cord|
+pluō|rain|
+septiēs|seven times|
+inundō|overflow, flood|
+stercus|dung, filth|
+spoliō|strip, rob, plunder|
+armiger|armour-bearer|
+spatium|space, distance; time|
+quercus|oak|
+sublevō|lift up, support|
+duodecimus|twelfth|
+ūndecimus|eleventh|
+porticus|porch, colonnade|
+prōtēctor|protector, defender|
+lāmina|thin plate, blade|
+gemitus|groan, sigh|
+merīdiānus|of midday; southern|
+diadēma|crown, diadem|
+praepōnō|set over, put before|
+abōminor|loathe, detest|
+renūntiō|bring word, report; renounce|
+gigās|giant|
+prōspiciō|look out, see from afar; provide for|
+ligneus|wooden|
+rumpō|break, burst|
+cōnfīdenter|boldly, with confidence|
+lēgātus|envoy, messenger|
+totidem|just as many|
+cōnsiliārius|counsellor, adviser|
+exasperō|provoke, make bitter|
+prōgeniēs|offspring, family, generation|
+dēcrētum|decree, decision|
+retorqueō|twist back, turn back|
+miseria|misery, distress|
+intelligentia|understanding|
+nebula|cloud, mist|
+aestus|heat; surge|
+guttur|throat|
+petītiō|petition, request|
+dēcidō|fall down|dēcidō, dēcidere, dēcidī
+vereor|fear, respect|
+condūcō|hire|
+rīpa|bank (of a river)|
+tumulus|mound, burial mound|
+pōmum|fruit; fruit tree|
+armō|arm, equip|
+nepōs|grandson, descendant|
+praecīdō|cut off|
+pestilentia|plague, pestilence|
+rōborō|strengthen|
+nequedum|and not yet|
+vāticinor|prophesy|
+pūrgō|cleanse, make clean|
+operīmentum|covering, garment|
+coccum|scarlet (dye or cloth)|
+māxilla|jaw, cheek|
+occāsus|setting (of the sun), west|
+ungula|hoof|
+condō|store up; hide; bury; found|
+femur|thigh|
+pilus|hair|
+trānsitus|passage, crossing|
+caedēs|slaughter, murder|
+lampas|lamp, torch|
+mactō|slaughter (for sacrifice), kill|
+complaceō|please, be pleasing to|
+pristīnus|former, original|
+figulus|potter|
+secō|cut|
+invādō|attack, come upon, seize|
+cibārium|food, provisions|
+dērīdeō|laugh at, mock|
+flōreō|flourish, blossom|
+portentum|wonder, sign, portent|
+optimās|nobleman, chief man|
+mercēnārius, mercēnāriī|hired worker|
+ārēscō|dry up, wither|
+pestis|plague, destruction|
+cymbalum|cymbal|
+ūnctiō|anointing|
+lōrīca|coat of mail, breastplate|
+ēmineō|stand out, be high|
+ēvertō|overturn, overthrow|
+molestus|troublesome|
+speculātor|watchman, spy, scout|
+atterō|wear down, crush|
+aggravō|make heavy, weigh down|
+sustentō|sustain, support, endure|
+gemma|jewel, gem|
+tūribulum|censer (for incense)|
+modius|bushel (a dry measure)|
+ululātus|howling, wailing|
+scyphus|cup, bowl|
+torqueō|twist; torture|
+inopia|need, poverty|
+convallis|valley|
+contrādictiō|contradiction, opposition|
+hydria|water-jar|
+dētestor|curse; detest|
+morticīnus|dead of itself; (neuter) carcass|
+inops|poor, needy, helpless|
+anathēma|accursed thing, thing devoted to destruction|
+nātus, nātī|son, child|
+nātus, nāta|born; aged|
+coinquinō|defile, pollute|
+equitātus|cavalry, horsemen|
+aptus|fit, suitable|
+amputō|cut off|
+senēscō|grow old|
+praefectus|commander, officer, governor|
+imprūdēns|ignorant, unaware, unwise|
+famula|maidservant|
+crūdēlis|cruel|
+succēdō|come after, succeed; go in|
+vehemēns|violent, strong|
+horreum|barn, storehouse|
+commōtiō|disturbance, commotion|
+concutiō|shake, strike|
+cooperiō|cover|
+abōminābilis|detestable, abominable|
+jūcunditās|pleasantness, joy|
+redēmptor|redeemer|
+sēmentis|sowing; seed|
+negōtiātiō|business, trade|
+ēmundō|cleanse, make clean|
+jactō|throw, toss|
+tympanum|drum, timbrel|
+opportūnus|suitable, at the right time|
+ingēns|huge, great|
+maledictum|curse, insult|
+dēprehendō|catch, find out|
+occumbō|fall, die|
+subtus|below, underneath|
+prīmitīvus|first, first-born; (neuter plural) first fruits|
+flō|blow, breathe|
+obscūrō|darken|
+socrus|mother-in-law|
+lībāmentum|drink-offering, libation|
+incumbō|lean on, press on|
+exūrō|burn up|
+māchina|machine, siege engine|
+exsuriō|be hungry|ēsuriō, ēsurīre, ēsurīvī
+nurus|daughter-in-law|
+perterreō|frighten greatly|
+auricula|ear|
+horribilis|terrible, dreadful|
+auscultō|listen, obey|
+resideō|sit down, settle; remain|
+frīgus|cold|
+pectus|breast, heart|
+caelō|carve, engrave|
+strātum|bed, couch|
+spargō|scatter, sprinkle|
+cervus|deer, stag|
+curvō|bend, bow|
+circumspiciō|look around|
+collīdō|dash together, crush|
+invius|trackless, that cannot be passed|
+cortīna|curtain|
+dēserviō|serve, attend to|
+abūtor|use up; misuse|
+offēnsiō|stumbling, offence|
+vēlō|cover, veil|
+tībia|flute, pipe|
+ōrnāmentum|ornament, jewel; equipment|
+hortor|encourage, urge|
+perpetrō|carry out, commit|
+calumniō|accuse falsely, oppress|calumnior, calumniārī, calumniātus sum
+sordēs|filth, dirt|
+sexus|sex|
+interfectiō|killing, slaughter|
+secūris|axe|
+mōnstrō|show|
+agmen|marching column, troop|
+affor|bring, carry to|afferō, afferre, attulī, allātum
+cingō|gird; surround|
+explōrātor|scout, spy|
+querēla|complaint|
+sacrāmentum|sacred mystery, sacrament; oath|
+pignus|pledge|
+fulgeō|shine, flash|
+superpōnō|place over, lay upon|
+discurrō|run about|
+graviter|heavily, gravely, severely|
+alō|feed, nourish|
+viridis|green, fresh|
+propitiō|be merciful to, atone for|
+compes|shackle, fetter|
+revereor|respect, stand in awe of|
+nāris|nostril; (plural) nose|
+planta|sole of the foot; plant|
+jūrgium|quarrel, strife|
+vīndēmia|grape harvest, vintage|
+egestās|need, poverty|
+obsidiō|siege|
+discernō|distinguish, separate, decide|
+turpis|shameful, ugly|
+vēlāmen|covering, veil, garment|
+mōmentum|moment, instant; small weight|
+virīliter|manfully, bravely|
+propitiātiō|atonement, forgiveness|
+quadrāgēsimus|fortieth|
+integer|whole, complete, sound|
+dēdicātiō|dedication|
+inclūdō|shut in, enclose|
+ērādīcō|root out|
+invalēscō|grow strong, prevail|
+celeber|famous; well attended|
+ēlīdō|throw down, dash to the ground|
+saepēs|hedge, fence|
+cōnficiō|make, prepare, finish|
+statiō|post, garrison|
+animadvertō|notice, pay attention to|
+clāvus|nail|
+vāsum|vessel, container|vās, vāsis (plural vāsa, vāsōrum)
+luxuria|luxury, wantonness|
+maeror|grief, sadness|
+lebēs|cauldron, basin|
+feriō|strike, hit|
+immineō|threaten, be near at hand|
+interneciō|slaughter, utter destruction|
+balteus|belt, girdle|
+innoxius|harmless, innocent|
+festīnus|hasty, in a hurry|
+ācer|sharp, fierce, keen|
+circumstō|stand around, surround|
+comes|companion|
+peregrīnātiō|living as a stranger, sojourn|
+corōnō|crown|
+praecingō|gird|
+angustus|narrow, tight|
+falx|sickle; pruning hook|
+flūxus|flow, flowing|
+comportō|bring together, carry|
+dumtaxat|only, at least|
+campestre|plain, flat country|
+pendō|weigh; pay|
+carbō|coal, glowing coal|
+summittō|let down, lower; let grow|
+clāvis|key|
+alveus|channel, river bed; basin|
+forāmen|hole, opening|
+sacculus|small bag, purse|
+acētābulum|small cup, bowl|
+cōnsecrātiō|consecration|
+c|the letter C (a point in Dante’s figure)|
+sublīmitās|height, loftiness|
+adulter|adulterer|
+stadium|stade (about 185 metres); race course|
+abdūcō|lead away|
+vēnātiō|hunting; game|
+dēnūdō|strip bare, uncover|
+cōnstruō|build, heap up|
+exterreō|terrify|
+nota|mark, sign|
+calor|heat, warmth|
+precor|pray, beg|
+dīnumerō|count|
+forīnsecus|outside, from outside|
+scabellum|footstool|
+concurrō|run together, assemble|
+uulua|womb|vulva, vulvae
+volva|womb|vulva, vulvae
+abscindō|cut off, tear away|
+reclūdō|open; shut up|
+ōlim|once, formerly; one day|
+cōnscendō|climb up, go up|
+tremō|tremble|
+ursus|bear|
+cōnfīgō|pierce, fasten|
+cathedra|chair, seat|
+īnserō|graft in, put in|
+thēsaurizō|store up treasure|
+trānsmigrō|move away, go into exile|
+salūtāris|saving; (neuter) salvation|
+coeō|come together, gather|
+religiō|religious observance, religion|
+dēbilis|weak, crippled|
+difficilis|difficult|
+hebdomada|week|
+clangor|sound, blast (of a trumpet)|
+nervus|sinew|
+adulterium|adultery|
+trānsigō|pass (time), finish|
+attenuō|make thin, weaken|
+quondam|once, formerly|
+calefaciō|warm|
+fēstīvitās|feast, festival|
+mina|mina (a weight or sum of money)|
+umbrāculum|shelter, shady place|
+pulsō|knock, beat|
+damnum|loss, damage|
+sēcrētum|secret|
+fermentō|leaven, make rise|
+coluber|snake|
+sērōtinus|late (rain or crop)|
+līnum|flax, linen|
+praeclārus|splendid, excellent|
+invideō|envy|
+epulae|feast, banquet|
+surdus|deaf|
+procella|storm|
+eugē|well done!|
+crīmen|charge, crime|
+moneō|warn, advise|
+massa|lump, mass|
+mollis|soft|
+solūtiō|release, loosing|
+circumdūcō|lead round|
+sūmptus|cost, expense|
+dījūdicō|judge, discern|
+perspiciō|look into, see clearly|
+extrāneus, extrāneī|stranger, foreigner|
+extrāneus, extrānea|strange, foreign|
+contremīscō|tremble all over|
+exacerbō|provoke, make angry|
+fatīgō|tire, weary|
+trānsfretō|cross the water|
+subtrahō|take away, withdraw|
+texō|weave|
+diffundō|spread, pour out|
+cacūmen|top, peak|
+cultor|farmer, tiller; worshipper|
+spons|free will: sponte = of one’s own accord|
+corrigō|correct, set straight|
+repugnō|fight against, oppose|
+pēra|bag, wallet|
+clam|secretly|
+impingō|stumble, strike against|
+fruor|enjoy|
+vērāx|truthful|
+simulō|pretend|
+mītis|meek, gentle|
+frēnum|bridle, bit|
+scorpiō|scorpion|
+redundō|overflow, abound|
+cicātrīx|scar, wound|
+lūstrō|go round, look over; light up|
+cremō|burn up|
+rīte|duly, in the right way|
+lacerō|tear, mangle|
+zōna|belt, girdle|
+nihilōminus|none the less, likewise|
+dīvīnātiō|divination, fortune-telling|
+niger|black|
+migrō|move away, go|
+lupus|wolf|
+exiguus|small, scanty|
+incendium|fire, burning|
+lāna|wool|
+camīnus|furnace|
+sulphur|brimstone, sulphur|
+vīctus|food, living|
+saturitās|fullness, plenty|
+benēplacitum|good pleasure, favour|beneplacitum, beneplacitī
+repetō|ask back; go back to, repeat|
+maculō|stain, defile|
+pendeō|hang|
+paxillus|peg, tent-pin|
+ūsūra|interest (on a loan)|
+manipulus|sheaf, handful|
+thalamus|bridal chamber, room|
+jūbilō|shout for joy|
+exāctor|taskmaster, tax collector|
+dēserta|deserts, waste places|dēserta, dēsertōrum
+cōgitātus|thought|
+susceptor|helper, protector|
+fraudō|cheat|
+coma|hair|
+ēbrius|drunk|
+damnō|condemn|
+exhortātiō|encouragement, exhortation|
+aemulātor|imitator; zealous follower|
+reficiō|restore, refresh|
+mūsicus|musical; (neuter plural) music|
+dēnūntiō|declare, warn|
+praedor|plunder|
+praeoccupō|come before, take by surprise|
+spondeō|promise, pledge|
+adaequō|make equal, compare|
+cōnfīnium|border|
+dīvulgō|make known, spread abroad|
+personō|sound loudly, resound|
+colōnus|farmer, tenant|
+explōrō|search out, spy out|
+jūnctūra|joint, joining|
+supputō|reckon, count|
+indūmentum|garment|
+sella|seat, chair|
+lactō|give milk to, suckle; entice|
+conticēscō|fall silent|
+magnificus|splendid, glorious|
+cōnstringō|bind tight|
+nefās|wicked deed, abomination|
+dēspērō|despair|
+caulae|sheepfold|
+amiciō|clothe, wrap|
+tardō|delay|
+dēvītō|avoid|
+hospitium|lodging, guest room; hospitality|
+immēnsus|immense, without measure|
+mōlior|labour at, build; plot|
+exuō|take off, strip|
+trīduum|space of three days|
+diū|for a long time|
+exigō|exact, demand; drive out|
+sublīme|on high|
+vāllō|surround, fortify|
+īnstar|likeness: + genitive = like|
+ditiō|power, rule|
+imputō|reckon, charge (to)|
+mola|millstone, mill|
+pulmentum|savoury food, dish|
+accumbō|recline at table|
+certō, certāre|strive, contend|
+vermiculus|scarlet dye; little worm|
+īnfantia|infancy|
+malleus|hammer|
+plaudō|clap|
+grabātus|mat, small bed|
+conversiō|turning, conversion|
+clēmentia|mercy, gentleness|
+gubernātor|helmsman, pilot|
+calvitium|baldness|
+vīndēmiō|gather grapes|
+botrus|bunch of grapes|
+rūminō|chew the cud|
+irriguus|watered, well watered|
+irrigō|water|
+canistrum|basket|
+animans|living creature|
+vagus|wandering|
+aestās|summer|
+praesentia|presence|
+dispēnsātor|steward|
+dēstinō|appoint, intend|
+avārus|greedy|
+reprobus|rejected, worthless|
+benignus|kind|
+prōnūntiō|proclaim, announce|
+perfert|carry through; endure|perferō, perferre, pertulī, perlātum
+ōsculum|kiss|
+trucīdō|slaughter, massacre|
+dōnārium|offering, gift|
+ruber|red|
+memoriāle|memorial, reminder|
+dīreptiō|plunder|
+beō|make happy|
+terō|rub; thresh; tread|
+cuneus|company, crowd; wedge|
+exorior|rise up, arise|
+urgeō|press, urge|
+odiōsus|hateful|
+dēmoror|stay, delay|
+stringō|draw (a sword); bind|
+extrahō|draw out|
+mānsuēscō|become tame; mānsuētus = gentle, meek|
+exsiccō|dry up|
+dēprimō|press down, oppress|
+obruō|cover, overwhelm|
+prōpāgō|shoot, branch|
+torquis|necklace, chain|
+agger|rampart, mound|
+multiplex|manifold, of many kinds|
+labrum|basin, laver; rim|
+assiduus, assidua|constant|
+assiduus, assiduī|constant|
+calamitās|disaster, misfortune|
+pannus|cloth, rag|
+armus|shoulder (of an animal)|
+plācābilis|appeasing, easily appeased|
+prūna|live coal|
+pinguēdō|fat, richness|
+praedicātiō|preaching, proclamation|
+dētrīmentum|loss, harm|
+īnflō|puff up, blow into|
+absens|absent|
+brevis|short; in brevi = soon|
+dissēnsiō|disagreement, dissension|
+nouissime|last of all, lastly|novissimē
+elephantus|elephant|
+compositiō|mixture, making up|
+dēbellō|subdue, conquer|
+cōnsternō|dismay, alarm|cōnsternō, cōnsternāre, cōnsternāvī, cōnsternātum
+dēdicō|dedicate|
+anteā|before, formerly|
+ingressus|entrance, going in|
+aliēnō|estrange, make a stranger|
+cōnscrībō|write down, enrol|
+innovō|renew|
+interpellō|appeal to, intercede; interrupt|
+benignitās|kindness|
+dētineō|hold back, detain|
+commentārius|record, chronicle|
+dēlicātus|delicate, tender|
+dēscrīptiō|description; plan; census|
+probātiō|testing, proof|
+līvor|bruise; envy|
+malefaciō|do evil|
+uoluntarie|willingly, of one’s own will|voluntāriē
+caverna|cave, hole|
+calidus|warm, hot|
+latitō|hide, lie hidden|
+abscīdō|cut off|
+affirmō|assert, confirm|
+crīnis|hair|
+aggredior|attack; undertake|
+cōnfīdentia|confidence, boldness|
+prōmptus|ready|
+amictus|cloak, garment, covering|
+refrīgerō|cool, refresh|
+adhibeō|bring in, use, apply|
+supplicium|punishment|
+haesitō|hesitate, doubt; stick fast|
+sīdus|star, constellation|
+congerō|heap up, gather|
+crepīdō|edge, bank, base|
+caecitās|blindness|
+amplexor|embrace|
+prāvitās|wickedness|
+trabs|beam|
+cōnserō|plant, sow|
+classis|fleet|
+frondōsus|leafy|
+coaequō|make equal, make level|
+fētus, fētūs|young, offspring|
+fētus, fēta|with young, pregnant|
+later|brick|
+conjūrātiō|conspiracy|
+excubō|keep watch|
+vapor|steam, vapour, smoke|
+honōrābilis|honoured, worthy of honour|
+murmur|murmur, muttering|
+siccitās|drought, dryness|
+manna|manna (the bread from heaven)|
+palmes|branch, vine shoot|
+testa|potsherd; clay vessel|
+varietās|variety, embroidery|
+dūritia|hardness|
+trānsmittō|pass across, send across|
+concinnō|prepare, put together|
+acētum|vinegar, sour wine|
+ostēnsiō|showing, proof|
+rigō|water|
+quoadusque|until|
+honestus|honourable, decent|
+convalēscō|recover, grow strong|
+adjungō|join, add|
+obitus|death|
+sagus|cloak; curtain of coarse cloth|sagum, sagī
+sagum|cloak; curtain of coarse cloth|
+sāga|curtain of coarse cloth, cloak|sagum, sagī
+ānus|old woman; seat (of the body)|
+sublīmō|raise up, exalt|
+exacuō|sharpen|
+trānscendō|cross over, climb over|
+coepiō|begin|coepī, coepisse, coeptum
+pȳthō|spirit of divination|
+ēlēctiō|choice, election|
+fābula|story, fable|
+domesticī|members of the household|
+damnātiō|condemnation|
+prīvō|deprive|
+obsequium|obedience, service|
+horror|dread, horror|
+exōrō|pray, win over by prayer|
+excessus|ecstasy; departure, death|
+cohors|cohort, band of soldiers|
+prōsperitās|prosperity, success|
+complector|embrace|
+exsecrātiō|curse|
+comperiō|find out, learn|
+īnstituō|set up, establish; appoint, teach|
+profānus|profane, unholy|
+plānitiēs|plain|
+ēvolvō|unroll; (of time) pass|
+batus|bath (a liquid measure)|
+rubus|bramble bush|
+squāma|scale (of a fish)|
+prōtrahō|draw out, prolong|
+nāzaraeus|Nazirite (one under a vow)|
+prandium|meal, dinner|
+palpō|feel, grope|
+rēctor|ruler, guide|
+expetō|ask for, desire|
+libīdō|desire, lust|
+pusillum|a little|
+maleficus|sorcerer; evildoer|
+patibulum|gallows|
+favīlla|ash, ember|
+strūthiō|ostrich|
+silex|flint, hard stone|
+sterquilīnium|dunghill|
+audītiō|hearing; report, news|
+sindōn|fine linen|
+āmittō|lose|
+mās|male|
+animālis|natural, living; not spiritual|
+commūnicātiō|sharing, fellowship|
+honestās|honour, wealth|
+barbarus|barbarian, foreign|
+perīclitor|be in danger|
+stimulus|goad, sting|
+ingemō|groan|
+succingō|gird|
+aerārium|treasury|
+reminīscō|remember|reminīscor, reminīscī
+reminiscor|remember|reminīscor, reminīscī
+refulgeō|shine brightly|
+superbe|proudly|
+apparātus|preparation, equipment|
+īnsequor|pursue, follow|
+ēnūntiō|tell, speak out|
+portus|harbour|
+obeō|die|
+acquīsītiō|gaining, possession|
+obmūtēscō|become silent|
+murmurātiō|grumbling|
+īnfēlīx|unhappy, unfortunate|
+subeō|go under; come up to|
+obvius|in the way: + dative = meeting|
+placitum|decision, what is pleasing|
+palmus|palm’s breadth, hand’s breadth|
+tenuis|thin, slight|
+celeriter|quickly|
+dure|harshly, roughly|dūrē
+vergō|slope, decline (of the day)|
+abigō|drive away|
+vicissitūdō|change, turn|
+coarctō|press, hem in|
+circumveniō|surround; cheat|
+percussor|striker, violent man|
+dēstituō|forsake, leave|
+cursor|runner, messenger|
+agitō|drive, shake|
+mōnstrum|monster; portent|
+conquīrō|search for; discuss|
+praeceps, praecipitis|steep place: in praeceps = headlong|
+praeceps|headlong, steep|
+praevāricātor|transgressor|
+rotundus|round|
+pincerna|cupbearer|
+comitātus|company, retinue|
+specula|watchtower|
+dēvoveō|vow, curse|
+sincērus|pure, sincere|
+hiems|winter; storm|
+rōbīgō|rust, blight|
+āversiō|turning away, rebellion|
+pugillus|handful|
+fossa|ditch, trench|
+aura|breeze, breath|
+arātrum|plough|
+dēmittō|let down, lower|
+flātus|breath, blast|
+inquinō|stain, defile|
+mistus|mixed; (neuter) mixed wine|mistus, mista, mistum
+mysta|mixed|mistus, mista, mistum
+harundō|reed|
+mitra|headdress, turban|
+attrahō|draw to oneself|
+sūgō|suck|
+daemōn|demon, spirit|
+oppōnō|set against, oppose|
+propinquō|draw near|
+ēructō|pour out, utter|
+musca|fly|
+cēnsus|tax, tribute; census|
+dēterior|worse|
+indulgeō|be kind to, grant, forgive|
+sartāgō|frying pan|
+minō|drive (animals)|
+cōnstitūtiō|foundation, setting up|
+dīgerō|set in order; digest|
+aperte|openly, plainly|
+truncus|trunk|
+afflīctus|afflicted, distressed|afflīctus, afflīcta, afflīctum
+vīlis|worthless, cheap|
+īnsidiātor|one who lies in wait|
+praefīniō|appoint beforehand|
+patrius|of one’s father(s), ancestral|
+sēdō|calm, settle|
+exstō|be, stand out|
+quīnquāgēnārius|captain of fifty; of fifty|
+torculārius|wine-press|torcular, torculāris
+disceptō|dispute|
+asper|rough, harsh|
+monīle|necklace|
+distillō|drip, drop|
+blandior|flatter, coax|
+praefor|say before: praefātus = aforesaid|
+saliō, salīre, salsum|leap, jump|
+saliō, salīre, salīvī|salt|
+conditiō|condition, state; creation|
+taedium|weariness, grief|
+conturbātiō|trouble, confusion|
+ductilis|of beaten metal|
+polymitus|woven of many colours|
+mītigō|soften, soothe|
+maledicus|abusive; (noun) reviler|
+cultūra|worship; tilling|
+temperō|temper, mix, moderate|
+sollicitō|disturb, trouble; incite|
+dēpraedor|plunder|
+bālō|bleat|
+expedītus|lightly armed|
+exagitō|trouble, torment|
+funda|sling|
+ultrō|of one’s own accord|
+tandem|at last|
+langueō|be weak, be sick|
+dubius|doubtful|
+studeō|be eager, strive|
+execrābilis|accursed, hateful|
+nūtus|nod, will|
+igniō|heat red-hot; purify by fire|
+prōcūrātor|steward, governor|
+adnuo|nod to, grant|annuō, annuere, annuī
+annuō|nod to, grant|
+intestīnus|within, inner; (neuter plural) entrails|
+intestīnī|entrails|intestīna, intestīnōrum
+armātūra|armour|
+commoneō|remind, warn|
+ingrātus|ungrateful|
+plectō|plait, weave; punish|
+cohaereō|hold together, cling|
+claudicō|limp, be lame|
+cataracta|floodgate, waterfall|
+incola|inhabitant, stranger living in a land|
+caracter|mark, stamp|charactēr, charactēris
+aestuō|be hot, burn|
+assiduitās|constant practice|
+cōnsortium|fellowship, company|
+pābulum|fodder, food|
+hāmus|hook|
+rēticulus|caul, membrane (over the liver); net|
+rēticulum|caul, membrane (over the liver); net|
+pūbertās|youth|
+tribulus|thistle|
+vernāculus|born in the house (a slave); native|
+profugiō|flee|
+ēlanguēscō|grow weak|
+strīdor|gnashing; harsh noise|
+trānsgressiō|transgression|
+īnfluō|flow into|
+reprehendō|blame, find fault with|
+ērogō|pay out, spend|
+prōcreō|beget|
+affīnitās|relationship by marriage|
+exedra|chamber, side room|
+lyra|lyre, harp|
+manubiae|spoils of war|
+īnstaurātiō|repair, renewal|
+administrō|serve, manage|
+subjectiō|submission|
+irreprehēnsibilis|blameless|
+acceptus|acceptable, welcome|
+conventiō|agreement|
+supportō|bear with|
+aerumna|hardship, trouble|
+decōrum|beauty, grace; what is fitting|
+aerārius|coppersmith|
+remisse|gently, mildly|
+accessus|approach|
+nūper|lately|
+rudis, rude|new, unused, rough|
+pigmentārius|maker of perfumes|
+obdūcō|cover over|
+vīnitor|vine-dresser|
+frequentia|crowd, gathering|
+subigō|subdue|
+culter|knife|
+plōrātus|weeping|
+tueor, tuērī|protect, guard; look at|
+tueor|safe|tūtus, tūta, tūtum
+cohibeō|hold back, restrain|
+frustum|piece, bit|
+interrumpō|break through|
+praeficiō|put in charge|
+exspīrō|breathe one’s last|
+assignō|assign, show|
+peragō|finish, complete|
+pungō|pierce, prick|
+rhomphaea|sword|
+dēfectiō|falling away; fainting|
+occultum|secret, hidden place|
+prōmoveō|move forward, advance|
+obfirmō|harden, make firm|
+dēspectus, dēspectūs|contempt|
+dēspectus, dēspecta|despised|
+incurrō|run into, fall into|
+pūpilla|pupil of the eye; orphan girl|
+īnstanter|earnestly|
+condiō|embalm; season|
+praecordia|breast, heart|
+mānsuētus|gentle, meek|
+prōdō|betray, make known|
+reclīnō|lay down, lean|
+sciniphes|gnats|
+maleficium|evil deed; sorcery|
+solidus, solida|solid, firm|
+stuprum|fornication, rape|
+īnstitor|merchant, pedlar|
+obvolvō|wrap up|
+festūca|splinter, straw|
+sextārius|pint (a liquid measure)|
+lībum|drink-offering|lībāmen, lībāminis
+spectāculum|sight, show|
+sincēritās|sincerity, purity|
+ēbriōsus|given to drink; drunkard|
+subjectus|subject, obedient|
+subjectus, subjectī|subject, obedient|subjectus, subjecta, subjectum
+ictus|blow; in ictu oculi = in the twinkling of an eye|
+largus|plentiful, generous|
+virgultum|bush, shoot|
+collīsiō|clash, dashing together|
+cōnfīnis|bordering, near|
+lascīviō|play, sport|
+torta|round loaf|
+commissūra|joint, patch|
+dētractiō|slander|
+perturbātiō|trouble, alarm|
+faenus|interest, usury|
+vāllum|rampart|
+conglūtinō|join closely, bind together|
+satelles|attendant, guard|
+extimēscō|be very afraid|
+ēmorior|die|
+incitō|stir up, urge on|
+assequor|attain, follow closely|
+verbōsus|talkative|
+expoliō|strip, take off|
+oblectātiō|pleasure|
+prōvehō|carry forward: prōvectus = advanced (in age)|
+cruciātus|torture|
+verber|blow, lash|
+superdūcō|bring upon|
+intolerābilis|unbearable|
+domicilium|dwelling|
+adjaceō|lie near, be at hand|
+dēbilitō|weaken|
+collātiō|contribution, gift|
+congruus|fitting|
+intexō|weave in|
+expendō|weigh out; spend|
+minimus|smallest, least|
+strātus|bed, couch|
+ēlegāns|handsome, fine|
+vigeō|be strong, be alive|
+importūnus|troublesome, unreasonable|
+prandeō|dine, eat|
+impendeō|spend; hang over|
+trītūra|threshing|
+trulla|ladle, pan; mason’s trowel|
+cōnstantia|steadfastness, boldness|
+accurrō|run up|
+turbātiō|disturbance|
+pēnis|in the house of, with|penes
+penes|in the power of, with|
+inventiō|finding, discovery|
+vexātiō|distress, trouble|
+nempe|surely, indeed|
+prōmō|bring out: prōmptus = ready|
+mediocris|ordinary, middling|
+lēnitās|mildness, gentleness|
+receptāculum|container; refuge|
+praecipuus|chief, special|
+dēspōnsor|betroth, promise in marriage|dēspōnsō, dēspōnsāre, dēspōnsāvī, dēspōnsātum
+mulceō|stroke, soothe|
+compescō|restrain, check|
+ēdisserō|explain|
+liqueō|be clear; be liquid|
+dēclārātiō|making clear|
+refōrmō|form anew, transform|
+coruscō|flash, glitter|
+prīvātus|private; one’s own|
+intrōductiō|bringing in|
+līmō|polish, file|
+repudiō|divorce, reject|
+paucitās|small number|
+prōlixus|long, abundant|
+frūstrō|disappoint, make vain|
+discus|dish, plate|
+inconveniēns|out of harmony|
+dērīsor|mocker, scoffer|
+framea|sword, spear|
+dēturpō|disfigure, dishonour|
+ignōbilitās|dishonour, low birth|
+formīdulōsus|fearful, timid|
+incessus|walk, gait|
+focus|hearth, fire|
+exequor|carry out, perform|
+angulāris|of the corner|angulāris, angulāre
+ēbulliō|boil up, break out|
+index|sign, one who shows|
+adnumerō|count, reckon among|
+ignōminiōsus|shameful, disgraced|
+furō|rage, be mad|
+sagittārius|archer|
+vindex|avenger|
+contumēliōsus|insulting, abusive|
+luxuriō|live wantonly|
+dēfōrmō|engrave, shape|
+dissolūtiō|dissolving, weakness|
+īnstitūtum|custom, ordinance|
+dēsignō|mark out, appoint|
+ferōx|fierce|
+flāgitium|crime, shameful deed|
+celebritās|solemnity, celebration|
+interpōnō|put between|
+epistȳlium|capital, top of a column|
+armāmentārium|armoury|
+captiō|catching, snare|
+rutilō|glow red|
+ēgressus|going out, exit|
+laquear|panelled ceiling|
+studiose|eagerly, carefully|
+cāmus|bridle, muzzle|
+pigmentum|spice, perfume|
+vulgō|the common people; commonly|
+dogma|decree, teaching|
+quōminus|so as not to|
+astringo|bind, bind fast|astringō, astringere, astrīnxī, astrictum
+vitrum|glass|
+lavācrum|washing, bath|
+luō|pay for, suffer (a penalty)|
+leviter|lightly|
+sectātor|follower, zealous one|
+venustus|beautiful, graceful|
+fictiō|pretence, deceit; shaping|
+fastīdium|loathing|
+contextus|woven work|
+castrum|fortress; (plural) camp|
+pōmārius|orchard|pōmārium, pōmāriī
+suppliciter|humbly, as a suppliant|
+stimulō|goad, drive on|
+sūdō|sweat, toil|
+ingruō|rush on, threaten|
+nūtō|stagger, nod|
+lentus|slow|
+lentis|lentil|lēns, lentis
+circumligō|bind around|
+investīgābilis|unsearchable, that cannot be traced|
+ampliō|enlarge|
+rēmex|rower|
+ergastulum|prison for slaves|
+arduus|steep, high|
+sērus|late|
+magnanimus|great-hearted, brave|
+inglōrius|without glory|
+prōcessus|progress; course|
+noxa|harm; crime|
+micō|flash|
+cyathus|cup, ladle|
+proprietās|proper nature, property|
+īnferī|the world below, hell|
+ēricius|hedgehog|
+trāmes|path|
+mediō|be in the middle, be half over|
+īnscrūtābilis|that cannot be searched out|
+propinquitās|kinship, nearness|
+chīrographus|handwritten note, bond|
+abortīvus|untimely birth|
+castīgātiō|chastisement|
+decuriō|leader of ten|
+obsequor|yield to, obey|
+ambitiō|great display, pomp|
+assīdō|sit down beside|
+reparō|repair, renew|
+peribolus|outer wall, enclosure|
+optiō|choice|
+pecūlium|private property|
+renō|be born again|renāscor, renāscī, renātus sum
+calx|heel; hoof|calx, calcis
+calcis|heel; hoof|calx, calcis
+natis|buttock|natis, natis
+natēs|buttock|natis, natis
+arātor|ploughman|
+clīvus|slope|
+trīclīnium|dining room|
+lenticula|small flask, vial|
+foederātus|allied, joined by treaty|
+tridēns|three-pronged fork|
+collābor|fall down, collapse|
+corporālis|bodily|
+idōneus|fit, able|
+supplēmentum|what fills up a need|
+onerōsus|burdensome|
+aboleō|destroy, abolish|
+effluō|flow away; run out|
+peragrō|travel through|
+circumfundō|pour around, surround|
+continēns|unbroken; close by|
+distringō|draw (a sword)|
+rūmor|rumour, report|
+ēlātiō|pride; lifting up|
+mature|quickly, early|
+convulsus|torn apart|
+recognōscō|recognise, find out|
+prōmiscuus|mixed, common|
+incutiō|strike into|
+austēritās|harshness, severity|
+statuārius|of a sculptor|
+concha|basin; shell|
+novissimī|last|
+late|far and wide|
+saeptum|enclosure|
+praescrībō|order, write before|
+pūnctum|point, moment|
+replicō|repeat, unroll|
+cōnsors|sharer, partner|
+conglobō|gather into a band|
+pāpiliō|tent|
+maciēs|leanness|
+tālāris|reaching to the ankles|
+īnsīdō|settle on, lie upon|
+discessiō|falling away, revolt|
+sēductiō|deceiving, leading astray|
+probābilis|approved, worthy|
+protervus|shameless, headstrong|
+īnstitūtiō|teaching, manner of life|
+dependentia|hanging work|dēpendeō, dēpendēre
+habēna|rein|
+coctiō|cooking; pottage|
+globus|troop, band|
+pācō|make peaceful|
+stibium|antimony (eye paint)|
+attrectō|touch, handle|
+fervō|be hot, burn: fervēns = fervent|
+prōcumbō|fall on one’s knees|
+explētiō|completion|
+ērūca|caterpillar|
+ēmissiō|sending out; shoot, plant|
+celeritās|speed|
+nexus|joint, bond|
+perplexus|tangled, wrapped together|
+frutex|shrub, bush|
+honōrificus|honourable; (comparative adverb) more honourably|
+adrogō|claim: arrogāns = proud|
+extrīcō|clear away, free|
+prōmereor|win favour, deserve|
+capāx|spacious, that can hold|
+vigil|watcher; watchful|
+dēfīnītiō|decision, thing determined|
+contiō|assembly|
+scelerō|defile: scelerātus = wicked|
+augur|soothsayer|
+adjūdicō|condemn, assign by judgement|
+foeditās|foulness|
+crassus, Crassī|thick, fat|crassus, crassa, crassum
+moderor|control, restrain|
+prōfundō|pour out|
+incautus|careless, off guard|
+obstinātus|determined, stubborn|
+manica|handcuff, shackle|
+cōnspīrō|agree together, plot|
+insidio|lie in wait|īnsidior, īnsidiārī, īnsidiātus sum
+exaestuō|boil up, burn|
+ēmendō|correct, chastise|
+mysticus|mystical, secret|
+excolō|adorn, care for|
+acciō|send for, summon|
+discrīmen|danger; difference|
+pīlum|pestle|
+casia|cassia (a spice)|
+opertōrium|covering|
+palō|stake, post|
+pālō|stagger, waver; pālātum = palate|
+ātrāmentārium|inkhorn|
+temperāmentum|mixture, mortar|
+oppositus|set against, in the way|
+attonō|strike with amazement: attonitus = astonished|
+lāneus|woollen|
+auguror|tell the future, divine|
+cōnfirmātiō|confirmation|
+trānslātiō|change, transfer|
+refrēnō|bridle, restrain|
+scōpa|broom|
+dissipātiō|scattering, waste|
+servitium|service, slavery|
+īnsultō|mock, triumph over|
+molliō|soften|
+calumniātor|false accuser, oppressor|
+vīllula|village, small farm|
+vīlicus|steward|vīlicus, vīlicī
+perditus|lost, ruined|
+īnflīgō|inflict|
+refectiō|refreshment; guest room|
+angariō|force to go, press into service|
+portendō|be a sign, foretell|
+efficācia|power, effect|
+excors|foolish|
+imbēcillitās|weakness|
+veterānus|aged, old|
+allocūtiō|comfort, speaking to|
+dēlectāmentum|delight|
+religiōsitās|piety|
+obductiō|cloud, time of trouble|
+convīcium|reproach, insult|
+prōventus|outcome, issue|
+citharīzō|play the harp|
+tegumentum|covering|
+lōricātus|wearing a breastplate|
+jaculus|that is thrown; (neuter) dart|
+accepta|received, accepted|acceptus, accepta, acceptum
+opertus|covered, clothed|
+honōrificus, honōrifica|honourable|
+indolēs|nature, character|
+impendium|expense|
+partītiō|division|
+cellula|small room|
+rūsticus|countryman, farmer|rūsticus, rūsticī
+attente|carefully, earnestly|
+angō|vex, trouble|
+aemulus|rival|
+sēcrētus|hidden, private|
+hariolor|divine, tell fortunes|
+spurius|illegitimate, bastard|spurius, spuria, spurium
+percussus|struck|percussus, percussa, percussum
+sīstrum|rattle (a musical instrument)|
+obnīxus|earnest, resolute|
+pervius|that can be passed through|
+malitiōsus|wicked|
+singultus|sobbing|
+acceptum|acceptable|acceptus, accepta, acceptum
+rejiciō|throw away, reject|
+utpote|as, since|
+dēceptus|deceived|dēceptus, dēcepta, dēceptum
+prōcurrō|run out, run forward|
+moleste|with annoyance|
+congressiō|encounter, battle|
+carnifex|executioner, torturer|
+mediterrāneus|inland|
+humane|kindly, humanely|
+tenāx|clinging, holding fast|
+prōvolvō|fall down before|
+effrēnō|unbridle, let loose|
+illaesus|unhurt|
+hostīlīs|hostile, enemy|hostīlis, hostīle
+clādēs|disaster, slaughter|
+continentia|self-control|
+repandus|turned outwards|
+augustus|holy, venerable|
+prīma|chief, first|
+cōnsonus|sounding together|
+crepō|burst, break|
+contignātiō|flooring, joists|
+dēlābor|slip down, come down|
+perniciēs|ruin, destruction|
+inviolātus|unharmed, without blame|
+compār|companion, fellow|
+concertātiō|strife|
+ōstiārius, ōstiāria|doorkeeper|
+adscrībō|ascribe, write to someone’s name|
+typus|pattern, mould|
+retractō|call back, think over|
+palpitō|throb, quiver|
+compendium|short way, short cut|
+octōgēnārius|eighty years old|
+muliercula|weak woman|
+garriō|chatter, prate|
+illiquō|that; he|ille, illa, illud
+quācumque|wherever|
+docilis|ready to learn|
+indictiō|levy, tax|
+coclea|spiral staircase; snail|
+hāmula|pot, basin|
+alacer|cheerful, eager|
+scrūta|wares, trinkets|
+frendō|gnash the teeth|
+sēdulus|careful, diligent|
+clūsor|metalworker, smith|
+frāctiō|breaking|
+caliga|sandal, shoe|
+aviditās|eagerness|
+redargūtiō|disrepute, refutation|
+obtentus|pretence, pretext|
+prōra|bow of a ship, prow|
+pyra|fire, bonfire|
+īnsigne|sign, badge; figurehead|
+apertūra|opening, breach|
+dēcerpō|pluck, pick|
+conjūnctiō|joining, ligament|
+cyprus|henna; cypress|
+flōridus|covered with flowers|
+grānātus|pomegranate: mālum grānātum|
+dērīvō|draw off, lead away (water)|
+disterminō|divide, form a border|
+plantārium|seedling, young plant|
+lībrātiō|weighing, levelling|
+cautiō|bond, written bill|
+completus|complete, finished|
+cantilēna|song|
+cōnfōrmō|shape to the same pattern|
+accipitrō|hawk|accipiter, accipitris
+porphyriō|purple gallinule (a water bird)|
+upupa|hoopoe (a bird)|
+cōnfingō|invent, make up|
+sūra|calf of the leg|
+subolēs|offspring|
+prōveniō|come about, happen|
+trivium|crossroads, street|
+litūra|daubing, plaster|
+placatus|calm, appeased|
+īnsomnis|sleepless|
+praetexō|cover, spread over|
+fungus|tassel, small ornament|
+mollēscō|grow soft, faint|
+bacillum|small pole|
+alumnus|foster-child, offspring|
+ignāvia|laziness, cowardice|
+sēminārium|kind, stock; seed-bed|
+speror|unexpectedly|īnspērātē
+pertināx|stubborn|
+concussiō|shaking, violence|
+nīmīrum|no doubt, surely|
+pinna|pinnacle; wing; fin|
+īnfatuō|make foolish|
+familiāriter|in a friendly way|
+pompa|procession, show|
+perpetuō|for ever|
+inchoo|begin|incohō, incohāre, incohāvī, incohātum
+incohō|begin|
+remissus|slack, left to himself|
+prīmārius|chief, principal|
+contemplātiō|looking, gazing|
+āerius|sky-blue, of the air|
+hilarus|cheerful, merry|
+solitum|usual; custom|solitus, solita, solitum
+solitum, solitī|usual; custom|solitus, solita, solitum
+solitō|usual; custom|solitus, solita, solitum
+ostentum|wonder, sign|
+muscus|fly|musca, muscae
+vēsīca|blister; bladder|
+as|small coin, farthing|
+convictus|proved guilty, convicted|convictus, convicta, convictum
+labiō|lip; edge, rim|labium, labiī
+subvehō|carry|
+cavus, cavī|hollow, hole|
+textūra|weaving|
+circumdatī|set round, surrounded|circumdatus, circumdata, circumdatum
+ligūrius|ligure (a precious stone)|
+nūtrīmentum|fuel; food|
+adamās|adamant, hardest stone|
+trepidus|trembling, alarmed|
+contāminātus|polluted, defiled|
+nāta|daughter|
+conjiciō|cast, throw; guess|
+struō|pile, heap|struēs, struis
+multifārius|in many ways|
+percellō|strike down, dismay|
+incultus|uncultivated, desert|
+catus|every: cata māne = every morning|cata
+culīna|kitchen|
+subintroeo|come in secretly|subintroeō, subintroīre, subintroiī
+versātilis|turning every way|
+subjungō|add, join on|
+assentior|agree|
+infodiō|bury|
+īnfodiō|bury|
+solitō, solitāre|usual; custom|solitus, solita, solitum
+obstupefaciō|astonish|
+īnfēnsus|hostile, angry|
+expers|without a share in, unskilled|
+sānctimōnia|holiness|
+pectorālis|(neuter) band worn on the breast|
+decimātiō|tenth part|
+hinnus|neigh|hinniō, hinnīre
+tortuōsus|twisting|
+interruptiō|breach, gap|
+quassō|bruise, shake|
+attrītus|worn, hard|
+inveterō|grow old|
+satietās|fill, satisfaction|
+putrefaciō|make rot|
+funditus|from the foundations, utterly|
+ācriter|fiercely|
+līcium|thread; web|
+reprehēnsiō|blame|
+cubiculārius|chamberlain|
+īnfremō|groan deeply|
+intinguo|dip in|intingō, intingere, intīnxī, intīnctum
+incingō|dip in|intingō, intingere, intīnxī, intīnctum
+īnsulsus|tasteless, without salt|
+exhorrēscō|shudder at|
+squāleō|be filthy, be waste|
+simulātor|hypocrite, pretender|
+dūrō|harden|
+vagō|wander|
+molāris, molāris|molar tooth|
+molāris, molāre|of a mill; (noun) millstone|
+exūberō|overflow|
+turbidus|muddy, troubled|
+probātor|tester|
+obductō|draw over, cover|obdūcō, obdūcere, obdūxī, obductum
+nitidus|bright, shining|
+prōcūrō|govern, manage|
+catīnus|dish, plate|
+mōrus|mulberry tree|mōrus, mōrī
+umerāle|shoulder garment (of the priest)|
+prōfluvium|flow|
+incestus|incest|
+phantasma|ghost|
+sēcessūs|drain, latrine|
+catellus|little dog, puppy|
+nimietās|excess|
+procāciter|insolently|
+interveniō|come in, happen|
+lūnāticus|lunatic, epileptic|
+puellāris|of a girl|
+sēpia|hedge|saepēs, saepis
+blandīmentum|flattery|
+magniloquus|boastful|
+susceptiō|protection, upholding|
+flūctuātiō|tossing, wavering|
+compūnctiō|stupor, stinging grief|
+malevolus|spiteful, wishing evil|
+honestō|honour, enrich|
+impotēns|powerless; violent|
+vacuitās|emptiness, idle time|
+īnspectiō|looking, oversight|
+prōspector|one who provides|
+ēnārrātiō|telling, discourse|
+commissiō|bout, contest|
+cholera|bilious sickness|
+moderō|with moderation|moderātē
+gelō|freeze|
+praeditus|endowed with|
+conquīsītor|disputer, inquirer|
+pūrgāmentum|refuse, filth|
+expūrgō|clean out|
+lībertus|freedman|
+macellum|meat market|
+inhonestus|without honour|
+gubernātiō|government, guiding|
+perperam|wrongly|
+dējectiō|low condition, dejection|
+scutula|small shield, ornament|
+dictō|dictate, draw up|
+paralysis|paralysis|
+congressus|encounter|
+mūnīmen|fortress|
+dēprecātōrius|of entreaty|
+praestātiō|payment due|
+restaurō|repair|
+sequestrō|set apart|
+Salō|sale: Salo (a name)|
+carpentārius|carpenter|
+caesum|slain|caesus, caesa, caesum
+spectābilis|remarkable, worth seeing|
+missus|sent|missus, missa, missum
+dētrectō|speak against, slander|
+appetītor|one who covets|
+commūnicātor|partaker, sharer|
+nummus|coin|
+extālis|gut, rectum|
+sportula|small basket|
+ambiguitās|double meaning; doubt|
+arctos|narrow; tight place|
+incānēscō|turn grey|
+cassis|helmet|
+appāritor|officer, attendant|
+opācus|shady|
+silenter|quietly|
+aberrō|stray, go astray|
+castus, castūs|chaste, pure|castus, casta, castum
+clārescet|shine, be bright|clārēscō, clārēscere, clāruī
+obtundō|dull, make blunt|
+administrātiō|service, ministry|
+abdicō|renounce|
+mortificātiō|dying, putting to death|
+immēnsum|beyond measure|
+exsecūtiō|carrying out|
+trepidātiō|trembling, alarm|
+dēlātor|informer|
+incentor|instigator|
+palaestra|wrestling ground|
+trirēmis|galley with three banks of oars|
+occursō|meet, run to meet|
+fērior|keep a holy day, be at rest|fērior, fēriārī, fēriātus sum
+conditus|stored up; ancient|
+flāgitiōsus|shameful, wicked|
+coēmptiō|buying up|
+thyrsus|branch, leafy staff|
+macer|thin, lean|
+pactiō|agreement|
+īnfēlīcitō|misfortune|īnfēlīcitās, īnfēlīcitātis
+aggestus|heap|
+sacrilegus, sacrilegī|robber of temples|
+nancīscor|obtain, get|
+exsanguis|bloodless, pale|
+dēmentiō|foolish, senseless|dēmēns, dēmentis
+dīnumerātiō|counting|
+ēcontrā|on the other side|
+pēnsitātiō|payment, pension|
+prosēlytus|convert, stranger among the Jews|
+ēmolliō|soften|
+cacō|cooking pot|cācabus, cācabī
+compitum|crossroads|
+compitus|crossroads|compitum, compitī
+congeminō|redouble, repeat|
+būbulus|of beef|
+scurra|buffoon|
+tribūtus|tribute|tribūtum, tribūtī
+foedō|defile, disgrace|
+concieō|stir up: concitus = hurried|
+strātōrium|bedding|
+cicer|chick pea|
+illōtus|unwashed|
+intōnsus|uncut (of hair)|
+grassor|rage, attack|
+inordinate|in a disorderly way|
+incōnfūsibilis|that need not be ashamed|
+cancer|cancer, spreading sore|
+resipīscō|come to one’s senses|
+dēlībō|pour out as an offering|
+resolūtiō|release, departure|
+bāsium|base|
+lora|strap, thong|lōrum, lōrī
+rotunditās|roundness|
+fulcrum|support, prop|
+pūrum|clean, thoroughly|pūrus, pūra, pūrum
+utcumque|however|
+strāgulum|blanket, covering|
+connumerō|number with|
+definitus|fixed, determined|
+audenter|boldly|
+cōnsolidō|make firm|
+restitūtiō|restoration|
+professiō|registration, declaration|
+magīa|magic|
+contiōnor|make a public speech|
+conquīsītiō|dispute, inquiry|
+revincō|refute|
+dealbātus|whitewashed|
+attineō|belong to, concern|
+typhonicus|like a whirlwind|
+armāmenta|ship’s tackle|
+artemōn|foresail|
+sarmentum|stick, brushwood|
+laqueātus|panelled|
+pompaticē|with pomp|
+vellicō|pluck, pick|
+sulphureus|of brimstone|
+commandūcō|gnaw|
+sordēscō|be filthy|
+tūtor, tūtārī|protect|
+fuscus|dark|
+dēcolōrō|darken, change the colour of|
+stīpō|surround, prop up|
+virgula|thin column, little rod|
+ferculum|litter, carried couch|
+tōnsa|shorn|tōnsus, tōnsa, tōnsum
+conclūsus|enclosed, shut|
+distīnctus|set with, adorned|distīnctus, distīncta, distīnctum
+botrys|bunch of grapes|botrus, botrī
+malleolus|firebrand, kindling|
+sarabala|loose trousers|
+lacrimābilis|tearful|
+summātim|briefly|
+perstringō|touch on briefly|
+interclūdō|shut off, stop|
+nimium, nimiī|too great, too much|nimius, nimia, nimium
+cognitor|one who knows|
+interō|crumble into|
+subterō|wear out underneath|
+dipsas|thirst-snake (a viper)|
+pygargus|a white-rumped antelope|
+lepor|hare|lepus, leporis
+subrēpō|creep in|
+alliciō|entice|
+ventriculus|stomach|
+injungō|lay upon, order|
+vēnditō|sell|
+foede|shamefully|
+īnfōrmis|unshaped, rough|
+secundae|afterbirth|
+largitās|plenty, bounty|
+distendō|stretch, strain|
+distentiō|busy care, distraction|
+grātificor|show favour to|
+coaedificō|build together|
+circumventiō|cunning, trickery|
+cōnexum|joined together|cōnexus, cōnexa, cōnexum
+scurrīlitās|coarse joking|
+commistim|mixed together|
+commixtim|mixed together|
+neglegenter|carelessly|
+inhibeō|stop, forbid|
+dēfervēscō|cool down|
+cōnātus|attempt|
+dēlātiō|information against someone|
+lacerātiō|tearing|
+ostentātiō|show, display|
+ancillula|little maidservant|
+exanimō|faint, deprive of breath|
+cunīculus|secret trick; tunnel|
+adminiculō|support, help|
+vāgiō|cry (of a baby)|
+hospita|hostess, woman of the house|
+impedītus|hindered; slow (of speech)|
+folliculus|husk, pod|
+strēnuus|vigorous, able|
+inclārēscō|become clear (of the day)|
+īnsertō|put in|
+carpentārius, carpentāria|of a carpenter|
+crystallion|crystal, ice|crystallum, crystallī
+jūstum|just|jūstus, jūsta, jūstum
+volūbilis|rolling, turning|
+ductus|leading|
+māla|bad, evil|malus, mala, malum
+irrevocābilis|that cannot be called back|
+profor|profane, unholy|profānus, profāna, profānum
+vectō|ride, be carried|
+exuviae|garments taken off|
+trānstrum|rower’s bench|
+involūcrum|wrapping, bale|
+pollīnctor|one who buries the dead|
+trānsvādor|cross by wading|
+coaetāneus|one of the same age|
+reprehēnsibilis|blameworthy|
+superōrdinō|add to|
+āctor|steward, trustee|
+perizōma|apron, loincloth|
+vegetō|give life to|
+vetulus|old|
+asperum|harsh, hard to bear|asper, aspera, asperum
+dēsternō|unsaddle, unload|
+jocor|play, make merry|
+germānus, germānī|brother|
+germānus, germāna|true, genuine|
+cōpula|bond, marriage|
+praeripiō|snatch away|
+strāmentum|straw; saddle gear|
+crēdulus|easily believing|
+obēsus|fat, stout|
+virēctum|green place|
+squālor|filth, wretchedness|
+torpeō|be stiff, be listless|
+retentō|hold back|
+immūnītus|unfortified|
+obtendō|put forward as an excuse|
+subvectiō|carrying|
+quantōcius|as soon as possible|
+superstes|surviving|
+ingravēscō|grow heavy, grow worse|
+rīdiculus|laughing-stock|
+differēns|different; more excellent|
+posthāc|afterwards|
+ostentus|show, mockery|
+īnsolūbilis|that cannot end|
+reprobātiō|setting aside|
+prōpalō|make known|
+dēstitūtiō|removal, setting aside|
+provocātiō|stirring up, challenge|
+subtractiō|drawing back|
+distineō|stretch, rack|distendō, distendere, distendī, distentum
+caprīnus|of a goat|
+pācō|make peaceful|
+tractābilis|that can be touched|
+beneficentia|doing good|
+incēnsus|incense|incēnsum, incēnsī
+titiō|burning stick, firebrand|
+dēnsitās|thickness, thicket|
+ganniō|chatter, chirp|
+condēnsō|dense; (neuter plural) thickets|condēnsus, condēnsa, condēnsum
+additāmentum|addition|
+papȳrus|papyrus, bulrush|
+immātūrus|unripe|
+dīvellō|tear apart|
+flacceō|droop, be weak|
+dēpopulātor|plunderer|
+gallīnāceus|of poultry: gallus gallīnāceus = cock|
+sphaera|ball; circle|
+migma|mixed fodder|
+vectīgālis|paying tribute|
+palpātiō|groping; bare place|
+turbulentus|troublesome, stormy|
+apertō|open|aperiō, aperīre, aperuī, apertum
+līmus, līma|file (a tool)|līma, līmae
+zāmia|of clay, earthenware|samius, samia, samium
+strūctor|builder|
+appendix|weighing out; something added|
+aedificātor|builder|
+omnimodus|of every kind|
+lectīca|litter|
+īnsitus|implanted|
+īnsūmō|spend|
+testāceus|of brick, of clay|
+afflīctor|oppressor|
+poples|knee|
+bullō|boss, round ornament|bulla, bullae
+certātim|eagerly, in rivalry|
+latrōcinor|rob, be a brigand|
+incrēbrēscō|spread, become common|
+putāmen|twisted flax; chip, shell|
+dēclīvis|sloping|
+cōnstrictus|bound|
+cōpiōsē|plentifully|
+discrīminō|part (the hair)|
+gentīlitās|paganism|
+inquiētūdō|disturbance|
+honōrificentia|honour|
+coutor|have dealings with|
+pisticus|pure, genuine|
+ōstiāria|doorkeeper (a woman)|
+pulmentārium|something to eat with bread, fish|
+fatīscō|weary, tired|fessus, fessa, fessum
+inhorreō|stand on end, shudder|
+pertrahō|drag along|
+ēbibō|drink up|
+raptim|hastily|
+scirpus|bulrush|
+vēcordia|folly, madness|
+ūmectus|moist|
+dēfodiō|dig in, bury|
+vacuēfaciō|empty out|
+excavō|hollow out|
+alluviō|flood|
+quīvīs|any you like|
+inedia|hunger, lack of food|
+inultus|unpunished|
+spīrāmentum|breath|
+mustus|new wine|mustum, mustī
+cordātus|wise, sensible|
+sorbeō|swallow, drink|
+inaccessus|unapproachable|
+gurgustium|hut; fish-trap|
+cohaerentia|joining, holding together|
+praestābilis|ready to relent, excellent|
+marceō|be slack, be faint|
+potissimum|above all, rather|
+cōnstuprō|violate|
+novō|make new, break up (land)|
+ēvulsiō|plucking out|
+raptō|carry off, whirl away|
+prōjectus|thrown out|
+madidus|wet, drunken|
+praedātor|plunderer|
+stipulātiō|contract, terms|
+comprehēnsiō|capture|
+prūnum|live coal|prūna, prūnae
+scalpellus|penknife|
+crypta|vault, underground passage|
+concitus|stirred up, hurried|
+ōrdinātor|arranger, one who orders|
+strātor|one who lays out, leveller|
+viduātus|widowed, forsaken|viduātus, viduāta, viduātum
+conturbātus|troubled|
+croceus|scarlet, purple; saffron|
+sistō|present, place; stop|
+subdūcō|draw up (a ship)|
+cōnfricō|rub|
+dēspoliō|strip, rob|
+improbitās|shameless insistence|
+dīvīsor|one who divides|
+honoratus|honoured|
+agōnia|agony, great struggle|
+dēlīrāmentum|nonsense, idle talk|
+compositum|laid in order|compositus, composita, compositum
+calida|hot|calidus, calida, calidum
+subūcula|undergarment|
+inolēscō|grow in, be long-standing|
+īnfectus|infected, tainted|
+nūbilis|ready for marriage|
+pultō|porridge, parched grain|puls, pultis
+irrogō|inflict|
+tuo|your|tuus, tua, tuum
+affīnis|related by marriage|
+dēcumbō|lie down, lie ill|
+assūmentum|patch|
+assuō|sew on|
+rescindō|make void, cancel|
+pastinō|dig, plant|
+sēditiōsus|rebellious|
+nebulōsus|dark, misty|
+claustra|bar, bolt; gate|
+temptator|tempter|
+supersubstantialis|beyond ordinary substance: (panis) supersubstantialis = daily bread|
+recubitus|place at table|
+nūptus|marriage: in nuptum = in marriage|
+eximō|draw out|
+geniculus|knee|
+excubitor|guard, watchman|
+mancipō|hand over, assign|
+acinus|grape, grape-stone|
+acinos|grape, grape-stone|acinus, acinī
+commūne|common, for all|commūnis, commūne
+nausea|nausea, loathing|
+suffundō|fill with shame, blush|
+opertum|covered|
+tritē|worn, trodden|trītus, trīta, trītum
+uoto|vow, prayer|vōtum, vōtī
+nauseō|feel sick, loathe|
+genitālis|(neuter plural) genitals|
+obstringō|bind (by an oath)|
+subsidium|help, refuge|
+offēnsa|offence|
+captus|caught|captus, capta, captum
+clāmōsus|noisy, shouting|
+sectātiō|following after|
+incōnsīderātus|thoughtless|
+novālis|newly ploughed field|
+versūtus|crafty|
+tumultuōsus|riotous, noisy|
+symbola|share of a common meal|
+suppetō|be enough, be at hand|
+īnspector|one who looks into|
+servātor|keeper, one who guards|
+dispendium|loss|
+necessāria|necessary; (neuter plural) needs|necessārius, necessāria, necessārium
+intercīdō|cut through, divide|
+abūsiō|contempt; misuse|
+concaleō|grow hot|
+dēpellō|drive away|
+canticus|song|canticum, canticī
+litterātūra|letters, learning|
+merus|unmixed (wine)|
+incursus|attack|
+corneus|of horn|
+impulsus|pushed, driven|impulsus, impulsa, impulsum
+novella|young shoot, young plant|
+prōmptuārium|store-room|
+incompositus|disloyal, disorderly|
+subintrō|come in alongside|
+dēlībātiō|first portion offered|
+arcārius|treasurer|
+conjugālis|of marriage|
+cessiō|giving up (a right)|
+accersiō|send for, summon|
+dīrae|dreadful|dīrus, dīra, dīrum
+spurium|illegitimate|spurius, spuria, spurium
+īnfirmīs|weakly|īnfirmiter
+lānūgō|down, fluff|
+ingeniōsus|clever, gifted|
+casa|hut|
+necātor|murderer|
+trādux|vine shoot; origin|
+vortex|knot (in wood); whirlpool|
+acerbō|bitter|acerbus, acerba, acerbum
+eximius|outstanding, excellent|
+ēlabōrō|work carefully|
+prōditiō|betrayal, giving up|
+spissus|thick, dense|
+populāris, populāris|one of the common people|
+īnsimulātus|unfeigned, sincere|
+rogātiō|request|
+acidus|sour; acidē = with displeasure|
+pigeō|(it) grieves, one is slow to|
+cōmō|adorn: cōmptus = well dressed|
+invīsus|hated|
+molestō|trouble, annoy|
+reciperātiō|recovery|
+reciperātor|one who recovers|
+sollertia|cleverness, skill|
+lascīvus|wanton, foolish|
+prōcessiō|success, going forward|
+scius|knowing|
+aspernātiō|contempt|
+caementa|rubble, small stones|
+creātus|created|
+dētentiō|dwelling, staying|
+asser|beam, board|
+necessitūdō|need, obligation|
+dignātiō|honour, favour|
+trīcō|dawdle, delay|
+phantasia|fancy, vision|
+irreligiōsus|ungodly|
+trājectiō|crossing, trade abroad|
+inhonestō|dishonour|
+fīnītiō|end|
+gravida|pregnant|
+ligātūra|binding, band|
+alacritās|readiness, eagerness|
+retegō|cover|contegō, contegere, contēxī, contēctum
+pernīx|enemy, destroyer|perniciēs, perniciēī
+conciliō|reconcile, win over|
+caudex|book|cōdex, cōdicis
+ervum|rescue, pull out|ēruō, ēruere, ēruī, ērutum
+comparātē|get, obtain|comparō, comparāre, comparāvī, comparātum
+vēsānus|raging, mad|
+nūgae|trifler, worthless fellow|
+vāniloquus|empty talker|
+coinquinatus|defiled, polluted|
+exenterō|gut, clean (a fish)|
+cōpulātiō|union, marriage|
+cōnsōlātōrius|comforting|
+mēnsor|measurer|
+hem|Hem (a name)|
+sēparātor|one born of a mixed union|
+fretus, fretūs|strait, sea|fretum, fretī
+sūcidus|cut off, felled|
+occultō|hide|
+vulgō, vulgāre|spread abroad, make known|
+perpetuō, perpetuāre|continue, make last|
+mūsicus, mūsicī|musician|
+luxuriōsus|riotous, wanton|

@@ -1,0 +1,10 @@
+# word number | Latin | English | place | book | chapter : examples that replace the one chosen by s-scripts, where that one uses a different word of the same spelling
+1281|Nam nec glorificatum est, quod claruit in hac parte, propter excellentem gloriam.|For even that which was glorious in this part was not glorified by reason of the glory that excelleth.|2 Corinthians 3:10|2Cor|3
+1298|Divina gloria per universum penetrat et resplendet.||Letters|Epi|
+1434|Sic dicetis ei: Quia Dominus operam ejus desiderat.|You shall say thus unto him: Because the Lord hath need of his service.|Luke 19:31|Lc|19
+1499|Civium jura destituens, prava instituta sanciebat.|He disannulled the lawful ordinances of the citizens, and brought in fashions that were perverse.|2 Maccabees 4:11|2Mcc|4
+1755|Surge, comede: grandis enim tibi restat via.|Arise, eat: for thou hast yet a great way to go.|3 Kings 19:7|3Rg|19
+1835|Nec advertitis dominantem cupidinem, quia ceci estis.||Letters|Epi|
+2101|Maluimus mittere ad vos renovare fraternitatem et amicitiam.|We chose rather to send to you to renew the brotherhood and friendship.|1 Maccabees 12:10|1Mcc|12
+2067|Et horum quedam silvestria, quedam urbana.||De vulgari eloquentia|DVE|
+2090|Sed tunc genus humanum maxime est unum, quando totum unitur in uno.||Monarchia|Mon|

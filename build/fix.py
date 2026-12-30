@@ -9,6 +9,7 @@ GR = {('a2',6,1):'n-p---fn',('a2',9,3):'n-s---fn',('a3',4,1):('p-s---fn','ūnus,
 def nfc(s): return unicodedata.normalize('NFC', s)
 def bare(s): return ''.join(c for c in unicodedata.normalize('NFD', s) if not unicodedata.combining(c)).lower()
 H = {  # id: headword, label or None, meaning or None
+ 157:('surgō, surgere, surrēxī, surrēctum',),729:('prophētō, prophētāre, prophētāvī, prophētātum',),739:('ō','exclamation'),2064:('heu','exclamation'),
  60:('ajō (ait, ajunt)',),74:('nē','conjunction'),122:('contrā','preposition'),151:('exeō, exīre, exiī, exitum',),178:('abeō, abīre, abiī, abitum',),
  196:('occīdō, occīdere, occīdī, occīsum',None,'kill'),218:('trānseō, trānsīre, trānsiī, trānsitum',),225:('intrō, intrāre, intrāvī, intrātum',),
  314:('pereō, perīre, periī, peritum',),344:('ējiciō, ējicere, ējēcī, ējectum',),369:('ēdūcō, ēdūcere, ēdūxī, ēductum',None,'lead out, bring out'),372:('suprā','preposition'),
@@ -67,6 +68,8 @@ N = {  # a line about spelling or look-alikes, shown once the answer is known
  1706:'*Suprēmus* means highest or last.',
  25:'Written *ā* before most consonants.',
  49:'Often shortened to *nec*.',
+ 1721:'The short form of *neque*.',
+ 319:'The same word as *sē, suī*, met here in joined forms: *sēcum* with himself, *sēmetipsum* himself.',
  108:'Often shortened to *ac*.',
  1162:'The command *mementō* means remember!',
  364:'Common forms: *quemquam*, *cujusquam*.',
@@ -230,7 +233,7 @@ def main():
         d=json.load(open(fn)); relink(fn,d); fix(d['l']); json.dump(d,open(fn,'w'),ensure_ascii=False,separators=(',',':'))
     for k,(b,dn) in seen.items():
         if not b+dn: print('spelling not found',k,ALT[k])
-        w='Also written' if b and dn else 'The Bible here writes' if b else 'Dante also writes'
+        w='The Bible here also writes' if k in (543,1013,1429) else 'Also written' if b and dn else 'The Bible here writes' if b else 'Dante also writes'
         where[k]=f'{w} *{ALT[k]}*.'
     for s in range(1,6):
         L=json.load(open(f'data/w{s}.json'))

@@ -1,0 +1,75 @@
+# name as it stands in the library | right Latin name | English (empty: keep it)
+Exlīō|Ēliās, Ēliae|
+Elia, eliae|Ēliās, Ēliae|
+Ēlias, Ēliadis|Ēliās, Ēliae|
+Abnō|Abner|
+Levitās, levitātis|Lēvīta, Lēvītae|Levite
+Lēvītis|Lēvīta, Lēvītae|Levite
+Leui|Levi|
+Semejō|Semeiās, Semeiae|
+Caurus, Cōrī|Core|
+Corē, corae|Core|
+Corē|Core|
+Cusus, Cusī|Chusi|
+Mūsium, Mūsī|Musi|
+Cāreum, cāreī|Caree|
+Asum, Asī|Asom|
+Sēbum, sēbī|Seba|
+Persideō, persēdī, persessum|Persis, Persidis|
+Bārium, Bāriī|Baria|
+Ōsus, ōsī|Hosa|
+Hōrus, Hōrī|Hori|
+Mellum, mellī|Mello|
+Macātus, Macātī|Machati|
+Hērē, Hērēs|Herem|
+Aris, aridis|Harim|
+Adōnium, adōnī|Adōniās, Adōniae|
+Acis, acidis|Achis|
+Marum, marī|Mara|
+Anas, anatis|Ana|
+Jorās|Joram|
+Sūnium, Sūnī|Suni|
+Echis, echis|Echi|
+Sīnum, sīnī|Sina|
+Jassus, Jāsī|Jasi|
+Assis, assis|Assem|
+Arbis, arbis|Arbi|
+Ammōnius, Ammōnī|Ammoni|
+Aros, arī|Arum|
+Hebrus, Hebrī|Hebri|
+Mōrion, mōrī|Moria|
+Thala, thalae|Thale|
+Thasus, Thasī|Thasi|
+Arēus, Arēa, Arēum|Aree|
+Plēi+as, Plēi+adum|Plēiades, Plēiadum|
+Malacia, malaciae|Malachiās, Malachiae|
+Ūrion, ūrī|Uria|
+Azānius, Azānium|Azaniās, Azaniae|
+Ēvergō|Evergetēs, Evergetae|
+Galilaeī, Galilaeōrum|Galilaeī, Galilaeōrum|Galileans
+Galīlaeus, Galīlaeī|Galilaeus, Galilaeī|Galilean
+Sīon, Sīī|Sīōn|
+Dīnē, dīnae|Dīna, Dīnae|
+Priscillā|Priscilla, Priscillae|
+Persā|Persa, Persae|
+Mosā|Mosa|
+Līō|Lia|
+Le|Lecum|
+Che|Chene|
+Nēma|Noema|
+Neman|Noeman|
+Urus|Uri|
+Efrem|Ephrem|
+Sefor|Sephor|
+Sychem|Sichem|
+Aphya|Aphia|
+Ælam|Aelam|
+Ælath|Aelath|
+Ælamitae|Aelamitae|
+Ænnon|Aennon|
+Ængannim|Aengannim|
+Æthiopam|Aethiopia, Aethiopiae|
+Æthopiam|Aethiopia, Aethiopiae|
+Æthiopi|Aethiops, Aethiopis|
+Æthiopissam|Aethiopissa, Aethiopissae|
+Archelāus, Archelāī|Archelāus, Archelāī|Archelaus

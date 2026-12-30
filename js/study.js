@@ -16,7 +16,7 @@ export function begin(p) {
     const g = p.fresh.slice(i, i + 5);
     q.push(...g.map(id => ({ t: 'w', id, mode: 'new' })), ...shuffle(g).map(id => ({ t: 'w', id, mode: 'first' })));
   }
-  at = 0; tot = { new: 0, rev: 0, right: 0, wrong: 0, g: 0 }; live = true;
+  at = 0; tot = { new: 0, rev: 0, right: 0, wrong: 0, g: 0 }; live = true; told = false;
   if (!keys) addEventListener('keydown', keys = key);
   step();
 }
@@ -34,7 +34,8 @@ function frame(html, cls = '') {
 const focus = s => $(s)?.focus({ preventScroll: true });
 const secs = () => { const s = Math.min(90, Math.round((Date.now() - shown) / 1000)); if (s > 0) d.log(4, s); };
 function next() { secs(); at++; step(); }
-const say = id => { if (d.pref('auto', 1)) sound(() => audio.word(id)); };
+let told = false; // one message a session is enough when words cannot be played by themselves
+const say = id => { if (d.pref('auto', 1)) (told ? f => f().catch(() => {}) : f => sound(f).then(ok => { if (ok === false && !navigator.onLine) told = true; }))(() => audio.word(id)); };
 
 function step() {
   shown = Date.now(); audio.stop();
@@ -72,11 +73,11 @@ function options(list, right, done) {
 function choose(it, kind) {
   const w = d.words[it.id], list = shuffle([w, ...d.decoys(w, 3)]), right = list.indexOf(w), first = head(w);
   const ask = kind === 'la' ? `<p class="cue">What does it mean?</p><div class="big"><h1 lang="la">${esc(first)}</h1>${wordBtn(w.id, first)}</div>`
-    : kind === 'hear' ? `<p class="cue">Listen. What does it mean?</p><div class="big ear">${wordBtn(w.id, 'the word')}</div><button class="link" data-show>I can’t listen now</button>`
+    : kind === 'hear' ? `<h1 class="vh">Listen. What does it mean?</h1><p class="cue" aria-hidden="true">Listen. What does it mean?</p><div class="big ear">${wordBtn(w.id, 'the word')}</div><button class="link" data-show>I can’t listen now</button>`
       : `<p class="cue">Which is the Latin word?</p><div class="big"><h1>${esc(w.g)}</h1></div>`;
   frame(`${ask}<div class="opts">${list.map((x, i) => `<button data-k="${i}"${kind === 'en' ? ' lang="la"' : ''}>${esc(kind === 'en' ? head(x) : x.g)}</button>`).join('')}</div><div class="after"></div>`);
   if (kind !== 'en') say(w.id);
-  const sh = $('[data-show]'); if (sh) sh.onclick = () => { const h = document.createElement('h1'); h.lang = 'la'; h.textContent = first; $('.big').prepend(h); sh.remove(); };
+  const sh = $('[data-show]'); if (sh) sh.onclick = () => { const h = document.createElement('h1'); h.lang = 'la'; h.textContent = first; $('.big').prepend(h); $('h1.vh').remove(); sh.remove(); };
   options(list, right, ok => after(it, ok, kind !== 'la'));
 }
 function typed(it) {

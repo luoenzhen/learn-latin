@@ -18,7 +18,7 @@ export const wordBtn = (id, label) => playBtn('w' + Math.floor(id / 100), id % 1
 let gone = 0;
 export function toast(t) { const e = $('#toast'); e.textContent = t; e.hidden = false; clearTimeout(gone); gone = setTimeout(() => { e.hidden = true; }, 4200); }
 export async function sound(f) {
-  try { return await f(); } catch { toast('The recording could not be loaded. Check your connection and tap again.'); return false; }
+  try { return await f(); } catch { toast(navigator.onLine ? 'The recording could not be loaded. Check your connection and tap again.' : 'You are offline, and this recording is not saved on this device yet.'); return false; }
 }
 document.addEventListener('click', e => {
   audio.unlock();

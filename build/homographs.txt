@@ -1,0 +1,218 @@
+# form | headword it was given | right headword | tag (empty: worked out from the form) | only in these places (or - and the places to leave alone)
+regi|regō|rēx|n-s---md
+regis|regō|rēx|n-s---mg
+regi|rēgius|rēx|n-s---md
+cepit|coepiō|capiō|v3sria
+cepitque|coepiō|capiō|v3sria
+coepisti|coepiō|coepī|v2sria
+coeperimus|coepiō|coepī|v1ptia
+coepimus|coepiō|coepī|v1pria
+coepi|coepiō|coepī|v1sria
+cecidit|caedō|cadō|v3sria
+ceciderunt|caedō|cadō|v3pria|Act 9:18
+fortes|fors|fortis|a-p---mn
+fortium|fors|fortis|a-p---mg
+fortibus|fors|fortis|a-p---mb
+alienis|aliēnum|aliēnus|a-p---mb
+altaria|altārium|altāre|n-p---na
+altari|altārium|altāre|n-s---nb
+altaris|altārium|altāre|n-s---ng
+qua|quārē|quī|p-s---fb
+tubis|tubus|tuba|n-p---fb
+buccinis|būcinus|būcina|n-p---fb
+buccinis|būcinum|būcina|n-p---fb
+buccina|būcinum|būcina|n-s---fb
+torrentis|torreō|torrēns|n-s---mg
+abite|ābītō|abeō|v2ppma
+abitte|ābītō|abeō|v2ppma
+malo|mālō|malus|a-s---nb|-Ct 8:5
+malo|mālō|mālus|n-s---fb|Ct 8:5
+malorum|malus|malum|n-p---ng|Pr 1:33,Sir 11:27,Jac 1:13
+considerate|cōnsīderātē|cōnsīderō|v2ppma
+superexaltate|superexaltō|superexaltō|v2ppma
+annuntiate|adnuntio|annūntiō|v2ppma
+annuntiate|annuntio|annūntiō|v2ppma
+parce|parce|parcō|v2spma|-2Cor 9:6,Sir 11:18
+congrega|congregus|congregō|v2spma
+adversus|advertō|adversus|r
+adversum|advertō|adversus|r
+adversum|adversus|adversus|r
+adversus|adversus|adversus|r
+adversum|adversum|adversus|r
+adverso|adversus|adversum|n-s---nb
+sancta|sanciō|sānctus|
+sanctae|sanciō|sānctus|
+sanctas|sanciō|sānctus|
+sanctam|sanciō|sānctus|
+sanctis|sanciō|sānctus|
+sancti|sanciō|sānctus|
+sanctarum|sanciō|sānctus|
+sanctius|sanciō|sānctus|
+sanctissimus|sanciō|sānctus|
+sanctissimae|sanciō|sānctus|
+sanctissima|sanciō|sānctus|
+sanctissimis|sanciō|sānctus|
+sanctissimum|sanciō|sānctus|
+sanctissimas|sanciō|sānctus|
+sanctorum|sānctor|sānctus|a-p---mg
+excelsa|excellō|excelsus|
+excelsi|excellō|excelsus|
+excelsam|excellō|excelsus|
+excelsum|excellō|excelsus|
+excelso|excellō|excelsus|
+excelsos|excellō|excelsus|
+excelsorum|excellō|excelsus|
+excelsas|excellō|excelsus|
+excelsis|excellō|excelsus|
+excelsae|excellō|excelsus|
+excelsior|excellō|excelsus|a-s---mnc
+excelsiorem|excellō|excelsus|a-s---mac
+mutuo|mūtuō, mūtuāre|mūtuō|d
+spera|spera|spērō|v2spma
+parere|pāreō|pariō|v--pna|-2Mcc 2:28
+basi|bāsium|basis|n-s---fb
+impio|impiō|impius|a-s---md
+electorum|ēlēctor|ēligō|v-prppmg
+electis|ēlēcta|ēligō|v-prppmb
+electus|ēlēctus|ēligō|v-srppmn
+accensus|accēnsus|accendō|v-srppmn
+interfectorum|interfector|interficiō|v-prppmg
+occisorum|occīsor|occīdō|v-prppmg
+ave|avus|avē|e
+ave|aveō|avē|e
+cori|corium|corus|n-s---mg
+lineo|līneō|līneus|a-s---nb
+erui|ervum|ēruō|v--pnp
+attuli|attulō|afferō|v1sria
+ulula|ulula|ululō|v2spma
+viris|vīs|vir|n-p---mb
+cubitos|cubō|cubitus|n-p---ma
+cubitis|cubō|cubitus|n-p---mb
+sacerdoti|sacerdōtium|sacerdōs|n-s---md
+vallis|vāllum|vallis|n-s---fg
+aves|aveō|avis|n-p---fa
+pacti|pacīscor|pactum|n-s---ng
+salvet|salveō|salvō|v3spsa
+dedit|dēdō|dō|v3sria
+vectes|vectō|vectis|n-p---ma
+sacco|saccō|saccus|n-s---mb
+cunctas|cūnctō|cūnctus|p-p---fa
+cuncto|cūnctō|cūnctus|p-s---mb
+humo|humō|humus|n-s---fb
+captivas|captīvō|captīvus|a-p---fa
+viduas|viduō|vidua|n-p---fa
+famulas|famulō|famula|n-p---fa
+torcularia|torculārius|torcular|n-p---na
+vivatis|vīvātus|vīvō|v2ppsa
+superbis|superbiō|superbus|a-p---md
+profundi|prōfundō|profundum|n-s---ng
+profundo|prōfundō|profundum|n-s---nd
+substiterant|substituō|subsistō|v3plia
+possidentes|possīdō|possideō|v-pppamn
+possidet|possīdō|possideō|v3spia
+possidere|possīdō|possideō|v--pna
+referte|referciō|referō|v2ppma
+caveam|cavea|caveō|v1spsa
+foederis|foedō|foedus|n-s---ng
+domui|domō|domus|n-s---fd
+victimas|victimō|victima|n-p---fa
+decimas|decimō|decima|n-p---fa
+merces|merx|mercēs|n-s---fn
+sagittas|sagittō|sagitta|n-p---fa
+des|dēsum|dō|v2spsa
+capiti|capītum|caput|n-s---nd
+comedi|comedus|comedō|v1sria
+pacificas|pācificō|pācificus|a-p---fa
+pacifico|pācificō|pācificus|a-s---md
+liberi|libet|līber|a-p---mn
+humeris|ūmeō|umerus|n-p---mb
+aliquam|aliquamdiū|aliquis|p-s---fa
+venis|vēna|veniō|v2spia
+gyro|gȳrō|gȳrus|n-s---mb
+pelles|pellō|pellis|n-p---fa
+pelle|pellō|pellis|n-s---fb
+operari|operārius|operor|v--pnp
+femur|for|femur|n-s---na
+aequa|aequō|aequus|a-s---fn
+vesci|vescus|vēscor|v--pnp
+sonum|sōnus|sonus|n-s---ma
+volueritis|volvō|volō|v2ptia
+restitit|restō|resistō|v3sria|2Tim 4:15
+portentum|portendō|portentum|n-s---na
+marito|marītō|marītus|n-s---mb
+voto|vetō|vōtum|n-s---nb
+pilo|pīlō|pilus|n-s---mb
+morere|moror|morior|v2spmp
+jugi|jugō|jūgis|a-s---mb
+exemplari|exemplō|exemplar|n-s---nb
+hircis|hirtus|hircus|n-p---mb
+nato|natō|nāscor|v-srppmb
+multiplica|multiplicus|multiplicō|v2spma
+laetifica|laetificus|laetificō|v2spma
+ducenti|dūcō|ducentī|a-p---mn
+diis|dīvus|Deus|n-p---mb
+diis|dīus|Deus|n-p---mb
+auream|aurea|aureus|a-s---fa
+opera|opera|opus|n-p---na
+intra|intrō|intrā|r|-Is 47:5,Jdc 4:18,Mt 25:21,Mt 25:23
+fame|fāma|famēs|n-s---fb
+universum|ūniversum|ūniversus|a-s---ma
+universo|ūniversum|ūniversus|a-s---mb
+notas|notō|nōtus|a-p---fa
+rectorum|rēctor|rēctus|a-p---mg
+arcum|arx|arcus|n-s---ma
+auri|auris|aurum|n-s---ng
+loci|loquor|locus|n-s---mg
+alias|aliās|alius|p-p---fa|-Act 13:35,Gn 20:12
+ora|ōrā|ōrō|v2spma
+rem|rem|rēs|n-s---fa
+re|re|rēs|n-s---fb
+vi|ui|vīs|n-s---fb
+sublatum|suffero|tollō|v-srppnn
+sublata|suffero|tollō|v-srppfb
+illo|illo|ille|p-s---mb|-Mt 2:22
+sectantes|secto|sector|v-pppamn
+castrametabuntur|castrametor|castramētor|v3pfip
+stipula|stipulus|stipula|n-s---fb
+retenta|retendō|retineō|v-prppnn
+retentum|retendō|retineō|v-srppna
+mara|mās|Mara|n
+vis|vīs|volō|v2spia|Mt 20:21
+vellent|vellō|volō|v3pisa
+lauda|laus|laudō|v2spma
+universi|ūniversum|ūniversus|a-s---ng|1Mcc 3:27
+universi|ūniversum|ūniversus|a-s---mg|1Rg 18:5,2Par 29:24,Bar 1:3
+universi|ūniversum|ūniversus|a-p---mn|Esr 2:42,Ez 38:15,Ez 39:23,Is 64:6,Ps 21:28
+universis|ūniversum|ūniversus|a-p---mb|Ex 33:10
+universis|ūniversum|ūniversus|a-p---fb|Ez 14:11
+universis|ūniversum|ūniversus|a-p---nb|Ez 27:22,Nm 3:41
+universa|ūniversum|ūniversus|a-p---na|Neh 13:20
+universa|ūniversum|ūniversus|a-p---nn|Sir 39:21
+hinni|hinniō|hinniō|v2spma|
+eruis|ēruō|ēruō|v2spia|
+solito|solitus|solitus|a-s---nb|
+mista|mistus|mistus|a-s---fn|Apc 8:7
+mista|mistus|mistus|a-p---nn|Ex 9:24
+pultes|puls|puls|n-p---fa|
+succidi|sūcidus|succīdō|v1sria|
+solitis|solitus|solitus|a-p---mb|
+ligones|ligō|ligō, ligōnis|n-p---ma|
+ligonem|ligō|ligō, ligōnis|n-s---ma|
+unionem|ūniō|ūniō, ūniōnis|n-s---fa|
+illique|ille|ille|p-s---md|
+suavior|suāvis|suāvis|a-s---mnc|
+profane|profānus|profānus|a-s---mv|
+agressus|aggredior|aggredior|v-srppmn|
+ariolatus|hariolor|hariolor|v-srppmn|
+venundati|vēnumdō|vēnumdō|v-prppmn|
+venumdatus|vēnumdō|vēnumdō|v-srppmn|
+laevigatis|lēvigō|lēvigō|v-prppnb|
+mulctato|mulctō|mulctō|v-srppmb|
+foenerati|faeneror|faeneror|v-prppmn|
+trices|trīcō|trīcō|v2spsa|
+colluctata|colluctor|colluctor|v-srppfn|
+dependentia|dēpendeō|dēpendeō|v-pppann|
+execratis|execror|execror|v-prppmd|
+vepres|veprēs|veprēs|n-p---ma|Gn 22:13
+sculpturae|sculpō|sculptūra|n-s---fg|Act 17:29
+divinum|dīvīnus|dīvīnus|a-s---na|Act 17:29

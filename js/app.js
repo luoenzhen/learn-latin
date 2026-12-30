@@ -154,15 +154,15 @@ function applyPrefs() { audio.opts.speed = d.pref('speed', 1); }
 function sources() {
   main.innerHTML = `<article class="lesson"><h1>Sources</h1><p class="lead">What this course is built from, and how far to trust it.</p>
   <h2>Texts</h2><p>The Bible is the Clementine Vulgate from the <a href="https://vulsearch.sourceforge.net/" target="_blank" rel="noopener">Clementine Text Project</a>. The English is the Douay-Rheims version in Bishop Challoner’s revision, taken from <a href="https://www.gutenberg.org/ebooks/8300" target="_blank" rel="noopener">Project Gutenberg</a>. Both are in the public domain. The English was made in the eighteenth century from an older printing of the Vulgate, so now and then a verse does not match the Latin word for word.</p><p>Dante’s Latin works come from <a href="https://github.com/UniversalDependencies/UD_Latin-UDante" target="_blank" rel="noopener">UDante</a>, and part of the New Testament analysis from <a href="https://github.com/UniversalDependencies/UD_Latin-PROIEL" target="_blank" rel="noopener">PROIEL</a>. Both are shared under <a href="https://creativecommons.org/licenses/by-nc-sa/3.0/" target="_blank" rel="noopener">CC BY-NC-SA 3.0</a>: free to share and change with credit, not for sale, and under the same terms.</p>
-  <h2>Word notes</h2><p>In Dante and in much of the New Testament, scholars parsed each word by hand, and the note says so. Elsewhere a program trained on their work chose the parsing. On sample pages it found the right dictionary word about 99 times in 100 and the right form about 94 times in 100, though those pages were of the same kind it learned from, so expect somewhat more slips in the Old Testament.</p><p>Meanings of rarer words come from Whitaker’s Words. Vowel lengths come from the data of <a href="https://github.com/Alatius/latin-macronizer" target="_blank" rel="noopener">latin-macronizer</a> (GPL 3).</p>
-  <h2>Lessons and translations</h2><p>The grammar lessons, the easy readings, the meanings of the course words and the translations of Dante were written by Claude for this course. No Latin teacher has checked them.</p>
+  <h2>Word notes</h2><p>In Dante and in much of the New Testament, scholars parsed each word by hand, and the note says so. Elsewhere a program trained on their work chose the parsing. On sample pages it found the right dictionary word about 99 times in 100 and the right form about 94 times in 100, though those pages were of the same kind it learned from, so expect somewhat more slips in the Old Testament.</p><p>Meanings of rarer words come from Whitaker’s Words. Claude corrected about 1,900 that did not fit the Bible and wrote those that were missing. Vowel lengths come from the data of <a href="https://github.com/Alatius/latin-macronizer" target="_blank" rel="noopener">latin-macronizer</a> (GPL 3).</p>
+  <h2>Lessons and translations</h2><p>The grammar lessons, the easy readings, the meanings of the course words and the translations of Dante, example sentences included, were written by Claude for this course. No Latin teacher has checked them.</p>
   <h2>Voice</h2><p>The recordings are made with a synthetic Italian voice, Paola from the <a href="https://github.com/rhasspy/piper" target="_blank" rel="noopener">Piper</a> project, following the rules of church pronunciation. The whole Vulgate and Dante’s complete works are read by your device’s Italian voice instead, if it has one.</p></article>`;
 }
 
 // ---- sync, routes
 function syncText() {
   const s = store.sync, t = s.blocked ? 'Not being saved' : { local: '', connecting: '', saving: 'Saving', synced: 'Saved', error: 'Saved on this device' }[s.state]; $('#sync').textContent = t || '';
-  const w = $('#where'); if (w) w.textContent = s.blocked ? 'This browser does not let the page store anything, so progress is lost when you close it. Save a backup before you go.' : s.state === 'synced' || s.state === 'saving' ? 'Your progress is saved to your account and follows you to your other devices. Only you can see it.' : 'Your progress is saved in this browser.' + (s.state === 'error' ? ' It could not reach your account just now and will try again.' : window.claude?.use ? '' : ' To move it to another device, save a backup here and restore it there.');
+  const w = $('#where'); if (w) w.textContent = s.blocked ? 'This browser does not let the page store anything, so progress is lost when you close it. Save a backup before you go.' : s.state === 'synced' || s.state === 'saving' ? 'Your progress is saved to your account and follows you to your other devices. Only you can see it.' : `Your progress is saved in this ${pwa.installed() ? 'app' : 'browser'}.` + (s.state === 'error' ? ' It could not reach your account just now and will try again.' : window.claude?.use ? '' : ' To move it to another device, save a backup here and restore it there.');
 }
 let turn = 0, busy = false;
 const TITLES = { today: 'Today', sounds: 'Sounds', words: 'Words', grammar: 'Grammar', read: 'Read', bible: 'The Vulgate', dante: 'Dante', progress: 'Progress', prefs: 'Preferences', sources: 'Sources', lesson: 'Study', test: 'Test' };
@@ -195,8 +195,13 @@ let shownPlan = '';
 const planKey = () => { const p = d.plan(); return [srs.dayKey(Date.now()), p.reviews.length, p.fresh.length, p.lesson, when(d.nextDue())].join(); };
 function refresh() { if (!d.idx || busy || document.hidden || dlg.open || document.body.dataset.page !== 'today' || planKey() === shownPlan) return; today(); }
 setInterval(refresh, 20000); document.addEventListener('visibilitychange', refresh);
+function ahead() { // recordings for the next lesson, text and words
+  const p = d.plan(), nt = d.nextText(), nl = d.nextLesson(), of = id => 'w' + Math.floor(id / 100);
+  const list = [...p.fresh.map(of), ...p.reviews.filter(r => r.t === 'w').map(r => of(r.id)), nl >= 0 && 'g' + Math.floor(nl / 10), nt && 't-' + nt.id].filter(Boolean);
+  pwa.ahead([...new Set(list)]);
+}
 async function open() {
   try { await d.boot(); } catch (e) { console.error(e); main.innerHTML = '<p class="loading">The course could not be loaded. Check your connection.</p><button class="btn">Try again</button>'; $('button', main).onclick = open; return; }
-  applyPrefs(); route(); store.connect(); pwa.start(() => !busy && !dlg.open && !['t', 'b', 'g'].includes(document.body.dataset.page));
+  applyPrefs(); route(); store.connect(); pwa.start(() => !busy && !dlg.open && !['t', 'b', 'g'].includes(document.body.dataset.page)); setTimeout(ahead, 5000);
 }
 open();

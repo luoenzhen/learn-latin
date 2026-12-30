@@ -43,11 +43,11 @@ function wire(src, lines, id) {
   const playLine = i => { $('.line.now')?.classList.remove('now'); $$('.line', box)[i].classList.add('now'); return id ? sound(() => audio.line(id, i)) : audio.speak(lines[i][1]); };
   const all = $('#all');
   const playAll = async () => {
-    const me = ++run; all.textContent = 'Stop';
+    const me = ++run; all.textContent = 'Stop'; all.classList.add('on');
     for (let i = 0; i < lines.length && me === run; i++) { const l = $$('.line', box)[i], r = l.getBoundingClientRect(); if (r.top < 90 || r.bottom > innerHeight - 120) l.scrollIntoView({ block: 'center', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }); if (!await playLine(i)) break; }
-    if (me === run) run++; if (all.isConnected) { all.textContent = 'Play all'; $('.line.now')?.classList.remove('now'); }
+    if (me === run) run++; if (all.isConnected) { all.textContent = 'Play all'; all.classList.remove('on'); $('.line.now')?.classList.remove('now'); }
   };
-  if (all) all.onclick = () => { if (all.textContent === 'Stop') { silence(); all.textContent = 'Play all'; } else playAll(); };
+  if (all) all.onclick = () => { if (all.textContent === 'Stop') { silence(); all.textContent = 'Play all'; all.classList.remove('on'); } else playAll(); };
   const tap = w => { ws.forEach(x => { x.tabIndex = -1; }); w.tabIndex = 0; $('.w.on')?.classList.remove('on'); w.classList.add('on'); gloss(src, +w.dataset.q, w.textContent, box); };
   box.onclick = async e => {
     const w = e.target.closest('.w'); if (w) return tap(w);
@@ -63,15 +63,16 @@ function wire(src, lines, id) {
     const x = ws[ws.indexOf(w) + step]; if (x) { e.preventDefault(); w.tabIndex = -1; x.tabIndex = 0; x.focus(); }
   };
 }
+const isName = l => l[2] < 0 && (l[1] === 'name' || l[1].startsWith('name: ')); // “name: Moses” gives the name in the English text
 function gloss(src, q, form, box) {
   const x = q >= 0 ? src.a[q] : null, l = x && src.l[x[0]];
   const draw = () => {
     if (!l) { panel.innerHTML = `<div class="g"><p class="gw"><b lang="la">${esc(form)}</b></p><p>No analysis for this word. It is usually a foreign word or a quotation.</p><button class="btn quiet small" data-x>Close</button></div>`; panel.hidden = false; return; }
-    const [h, g, id] = l, name = g === 'name', o = { key: d.ownKey(h), h, g }, mine = id < 0 && store.get('own', o.key), c = id >= 0 ? d.card(id) : mine && mine[0] >= 0 ? mine : null;
+    const [h, g, id] = l, name = isName(l), o = { key: d.ownKey(h), h, g }, mine = id < 0 && store.get('own', o.key), c = id >= 0 ? d.card(id) : mine && mine[0] >= 0 ? mine : null;
     panel.innerHTML = `<div class="g"><p class="gw"><b lang="la">${esc(form)}</b><span>${esc(parse(x[1]))}</span></p>
-    <p class="gh"><b lang="la">${esc(h)}</b> ${name ? 'a name' : esc(g || 'not in the dictionary')}</p>
+    <p class="gh"><b lang="la">${esc(h)}</b> ${name ? 'a name' + (g === 'name' ? '' : g.slice(4) === ': ' + h ? '' : '. In English' + esc(g.slice(4))) : esc(g || 'not in the dictionary')}</p>
     <p class="meta">${x[2] ? 'Parsed by scholars.' : 'Parsed automatically, so it can be wrong.'}${id >= 0 ? ` Stage ${ROMAN[d.stageOf(id)]}. ${status(c)}.` : mine ? ` ${status(c)}.` : ''}</p>
-    <div class="row">${id >= 0 ? wordBtn(id, h) + '<button class="btn quiet small" data-full>Full entry</button>' : ''}${!c && !name && g ? '<button class="btn small" data-add>Add to my reviews</button>' : ''}<button class="btn quiet small" data-x>Close</button></div></div>`;
+    <div class="row">${id >= 0 ? wordBtn(id, h) + '<button class="btn quiet small" data-full>Full entry</button>' : ''}${!c && !name && g && !g.startsWith('a word in Italian') ? '<button class="btn small" data-add>Add to my reviews</button>' : ''}<button class="btn quiet small" data-x>Close</button></div></div>`;
     panel.hidden = false;
     const re = () => { if (id >= 0 && d.knows(id)) $$('.w.new', box).forEach(w => { if (src.l[src.a[w.dataset.q]?.[0]]?.[2] === id) w.classList.remove('new'); }); draw(); };
     const a = $('[data-add]', panel); if (a) a.onclick = () => { const k = srs.learn(Date.now()); if (id >= 0) d.setCard(id, k); else d.setOwn(o, k); toast('Added. The first review comes in 10 minutes.'); re(); };
@@ -122,7 +123,7 @@ export function dante() {
   <ul class="works">${DAN().map(w => `<li><a href="#b-${w.k}"><b lang="la">${esc(w.t)}</b><span>${esc(w.desc)}</span></a></li>`).join('')}</ul>
   <h2>Passages with a translation</h2><ul class="texts">${d.texts.filter(t => t.k === 'dante').map(t => `<li class="${d.isRead(t.id) ? 'had' : ''}"><a href="#t-${t.id}"><b>${esc(t.t)}</b><span>${md(t.d)}</span></a><em>${pct(d.coverage(t))}</em></li>`).join('')}</ul>`;
 }
-const chCover = (bk, ch) => { let k = 0, n = 0; for (const v of ch[1]) for (const q of v[3]) { if (q < 0) { n++; continue; } const l = bk.l[bk.a[q][0]]; if (l[1] === 'name') continue; n++; if (l[2] >= 0 && d.knows(l[2])) k++; } return n ? k / n : 0; };
+const chCover = (bk, ch) => { let k = 0, n = 0; for (const v of ch[1]) for (const q of v[3]) { if (q < 0) { n++; continue; } const l = bk.l[bk.a[q][0]]; if (isName(l)) continue; n++; if (l[2] >= 0 && d.knows(l[2])) k++; } return n ? k / n : 0; };
 export async function book(id, ch, still) {
   const b = d.idx.b.find(x => x[0] === id), w = DAN().find(x => x.k === id); if (!b && !w) return bible();
   main.innerHTML = '<p class="loading">Opening the book…</p>';

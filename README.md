@@ -40,7 +40,8 @@ Since then the files in `data/` are corrected in place, so `s1.py` to `s9.py` mu
   3. `build/tags.py`: notes that chose the wrong word (`homographs.txt`, `samehead.txt`) or a form the word cannot have.
   4. `build/passages.py`: copies those notes to the course passages.
   5. `build/count.py`: how often each course word occurs, and the percentages shown.
-- `build/examples.py`: example sentences that replace a wrong one (`examples.txt`) and the English of the Dante examples (`dante_en.txt`).
+- `build/tidy.py`: removes printing slips from the English Bible.
+- `build/examples.py`: the example sentence of every course word (`examples.txt`), each one read against the word's meaning, with the word marked in the Latin and in the English.
 - `build/english.py`: the English Bible.
 - `build/clips.py`: finds the recordings that a corrected headword needs made again, and packs them.
 

@@ -7,18 +7,22 @@ let offer = null, reg = null;
 addEventListener('beforeinstallprompt', e => { e.preventDefault(); offer = e; prefs(); });
 addEventListener('appinstalled', () => { offer = null; prefs(); });
 
-// A new version is taken over while the app is out of sight or has just come back, and never in the middle of a session, a text or a download.
+// A new version is taken over while the app is out of sight, has just come back, or was opened and not touched yet, and never in the middle of a session, a text or a download.
 export function start(quiet) {
   if (!able()) return;
   const sw = navigator.serviceWorker, idle = () => quiet() && !loading;
-  let ours = !!sw.controller, old = false, back = 0, asked = Date.now();
+  let ours = !!sw.controller, old = false, back = 0, used = false, asked = Date.now();
   const turn = () => { // phones freeze a hidden page at once, so the reload may have to wait until it is seen again
     if (!idle()) return;
-    if (old) { if (document.hidden || Date.now() - back < 3000) location.reload(); } else if (document.hidden) reg?.waiting?.postMessage('update');
+    if (old) { if (document.hidden || !used || Date.now() - back < 3000) location.reload(); } else if (ours && (document.hidden || !used)) reg?.waiting?.postMessage('update');
   };
+  for (const e of ['pointerdown', 'keydown', 'wheel']) addEventListener(e, () => { used = true; }, { capture: true, passive: true });
   sw.addEventListener('controllerchange', () => { if (ours) { old = true; turn(); } else { ours = true; prefs(); } });
-  sw.register('sw.js', { updateViaCache: 'none' }).then(r => { reg = r; }).catch(() => {}); // blocked: the site still works online
-  document.addEventListener('visibilitychange', () => { if (!document.hidden) back = Date.now(); turn(); if (!document.hidden && Date.now() - asked > 3600e3) { asked = Date.now(); reg?.update().catch(() => {}); } });
+  sw.register('sw.js', { updateViaCache: 'none' }).then(r => {
+    reg = r; turn();
+    r.addEventListener('updatefound', () => { const w = r.installing; w?.addEventListener('statechange', () => { if (w.state === 'installed') turn(); }); });
+  }).catch(() => {}); // blocked: the site still works online
+  document.addEventListener('visibilitychange', () => { if (!document.hidden) { back = Date.now(); used = false; } turn(); if (!document.hidden && Date.now() - asked > 3600e3) { asked = Date.now(); reg?.update().catch(() => {}); } });
 }
 // In the installed app the recordings that today's study needs are put away as soon as there is a connection.
 export async function ahead(packs) {

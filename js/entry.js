@@ -11,13 +11,11 @@ export function forms(w) {
   return `<table class="forms"><thead><tr><th scope="col">Present</th><th scope="col">Singular</th><th scope="col">Plural</th></tr></thead><tbody>${['1st person', '2nd person', '3rd person'].map((c, i) => `<tr><th scope="row">${c}</th>${cell(f[i])}${cell(f[i + 3])}</tr>`).join('')}</tbody></table>
   <table class="forms"><tbody>${f.slice(6).map((x, i) => `<tr><th scope="row">${PLACES[i + 6]}</th>${cell(x)}</tr>`).join('')}</tbody></table>`;
 }
-const bare = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/j/g, 'i');
+const marks = s => s.split('*').map((t, i) => i % 2 ? `<mark>${esc(t)}</mark>` : esc(t)).join('');
 export function example(w, link = true) {
   if (!w.e) return '';
-  const [la, en, ref, bk, ch] = w.e, stems = new Set([...w.h.split(/[,;()/\s]+/), ...(w.f || [])].map(bare).filter(x => x.length > 1));
-  const roots = [head(w), ...(w.x || '').split('*').filter((_, i) => i % 2)].map(x => bare(x).slice(0, Math.max(3, bare(x).length - 2))).filter(x => x.length > 3);
-  const line = la.replace(/\s*\/\s*/g, ' ').split(/([\p{L}]+)/u).map(t => /\p{L}/u.test(t) && (stems.has(bare(t)) || (w.l !== 'preposition' && roots.some(x => bare(t).startsWith(x)))) ? `<mark>${esc(t)}</mark>` : esc(t)).join('');
-  return `<figure class="ex"><blockquote lang="la">${line}</blockquote>${en ? `<p>${esc(en)}</p>` : ''}<figcaption>${link ? `<a href="#b-${esc(bk)}${ch ? '-' + ch : ''}" data-close>${esc(ref)}</a>` : esc(ref)}</figcaption></figure>`;
+  const [la, en, ref, bk, ch] = w.e;
+  return `<figure class="ex"><blockquote lang="la">${marks(la)}</blockquote><p>${marks(en)}</p><figcaption>${link ? `<a href="#b-${esc(bk)}${ch ? '-' + ch : ''}" data-close>${esc(ref)}</a>` : esc(ref)}</figcaption></figure>`;
 }
 export const status = c => !c || c[0] < 0 ? 'Not started' : c[0] >= srs.DONE ? 'Known' : `Step ${c[0] + 1} of 9, next review ${when(c[1])}`;
 export function when(s) {

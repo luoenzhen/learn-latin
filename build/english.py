@@ -62,14 +62,8 @@ for bi, b, d in books:
             V[3][2] += ' ' + V[4][2]; m = re.match(r'(And Raguel went .*?), said: (.*)', V[7][2])
             V[4][2], V[5][2], V[6][2], V[7][2] = V[5][2], V[6][2], m[1], 'Said: ' + m[2]
     json.dump(d, open(f'data/b/{b}.json', 'w'), ensure_ascii=False, separators=(',', ':'))
-# the same verses appear as examples and as passages
+# the same verses appear as passages; run tidy.py next, and examples.py for the examples
 E = {(b, c, v[0]): v for _, b, d in books for c, vs in d['ch'] for v in vs}
-for k in range(1, 6):
-    L = json.load(open(f'data/w{k}.json')); T = {}
-    for r in L:
-        e = r[5]
-        if e and e[4] != '': e[1] = E[e[3], e[4], int(e[2].split(':')[1])][2]
-    json.dump(L, open(f'data/w{k}.json', 'w'), ensure_ascii=False, separators=(',', ':'))
 P = json.load(open('data/passages.json'))
 for t in P.values():
     if t['k'] == 'bible':
